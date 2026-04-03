@@ -1,16 +1,16 @@
 streamlit==1.55.0
 scikit-learn==1.6.1
-pandas
-numpy
-matplotlib
-seaborn
-plotly
-pydeck
-statsmodels
-nltk
-joblib
-folium
-geopandas
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.6.0
+pydeck==0.9.1
+statsmodels==0.14.6
+nltk==3.9.3
+joblib==1.5.3
+folium==0.20.0
+geopandas==1.1.3
 
 
 
