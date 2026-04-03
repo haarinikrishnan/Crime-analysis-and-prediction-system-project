@@ -1,0 +1,4861 @@
+year,region_type,region_name,crime_head,cases
+2015,STATE,Andhra Pradesh,Murder,1099.0
+2015,STATE,Arunachal Pradesh,Murder,57.0
+2015,STATE,Assam,Murder,1343.0
+2015,STATE,Bihar,Murder,3178.0
+2015,STATE,Chhattisgarh,Murder,929.0
+2015,STATE,Goa,Murder,31.0
+2015,STATE,Gujarat,Murder,1150.0
+2015,STATE,Haryana,Murder,1002.0
+2015,STATE,Himachal Pradesh,Murder,106.0
+2015,STATE,Jammu & Kashmir,Murder,133.0
+2015,STATE,Jharkhand,Murder,1536.0
+2015,STATE,Karnataka,Murder,1557.0
+2015,STATE,Kerala,Murder,334.0
+2015,STATE,Madhya Pradesh,Murder,2339.0
+2015,STATE,Maharashtra,Murder,2509.0
+2015,STATE,Manipur,Murder,81.0
+2015,STATE,Meghalaya,Murder,149.0
+2015,STATE,Mizoram,Murder,36.0
+2015,STATE,Nagaland,Murder,51.0
+2015,STATE,Odisha,Murder,1473.0
+2015,STATE,Punjab,Murder,701.0
+2015,STATE,Rajasthan,Murder,1569.0
+2015,STATE,Sikkim,Murder,17.0
+2015,STATE,Tamil Nadu,Murder,1748.0
+2015,STATE,Telangana,Murder,1188.0
+2015,STATE,Tripura,Murder,144.0
+2015,STATE,Uttar Pradesh,Murder,4732.0
+2015,STATE,Uttarakhand,Murder,192.0
+2015,STATE,West Bengal,Murder,2096.0
+2015,STATE,A & N Islands,Murder,19.0
+2015,STATE,Chandigarh,Murder,20.0
+2015,STATE,D&N Haveli,Murder,10.0
+2015,STATE,Daman & Diu,Murder,4.0
+2015,STATE,Delhi UT,Murder,570.0
+2015,STATE,Lakshadweep,Murder,0.0
+2015,STATE,Puducherry,Murder,24.0
+2015,STATE,Andhra Pradesh,Robbery,384.0
+2015,STATE,Arunachal Pradesh,Robbery,75.0
+2015,STATE,Assam,Robbery,928.0
+2015,STATE,Bihar,Robbery,1640.0
+2015,STATE,Chhattisgarh,Robbery,358.0
+2015,STATE,Goa,Robbery,17.0
+2015,STATE,Gujarat,Robbery,992.0
+2015,STATE,Haryana,Robbery,935.0
+2015,STATE,Himachal Pradesh,Robbery,5.0
+2015,STATE,Jammu & Kashmir,Robbery,63.0
+2015,STATE,Jharkhand,Robbery,474.0
+2015,STATE,Karnataka,Robbery,1906.0
+2015,STATE,Kerala,Robbery,767.0
+2015,STATE,Madhya Pradesh,Robbery,1836.0
+2015,STATE,Maharashtra,Robbery,8561.0
+2015,STATE,Manipur,Robbery,7.0
+2015,STATE,Meghalaya,Robbery,89.0
+2015,STATE,Mizoram,Robbery,5.0
+2015,STATE,Nagaland,Robbery,40.0
+2015,STATE,Odisha,Robbery,1787.0
+2015,STATE,Punjab,Robbery,140.0
+2015,STATE,Rajasthan,Robbery,1227.0
+2015,STATE,Sikkim,Robbery,11.0
+2015,STATE,Tamil Nadu,Robbery,1763.0
+2015,STATE,Telangana,Robbery,377.0
+2015,STATE,Tripura,Robbery,34.0
+2015,STATE,Uttar Pradesh,Robbery,3637.0
+2015,STATE,Uttarakhand,Robbery,126.0
+2015,STATE,West Bengal,Robbery,508.0
+2015,STATE,A & N Islands,Robbery,2.0
+2015,STATE,Chandigarh,Robbery,75.0
+2015,STATE,D&N Haveli,Robbery,3.0
+2015,STATE,Daman & Diu,Robbery,6.0
+2015,STATE,Delhi UT,Robbery,7407.0
+2015,STATE,Lakshadweep,Robbery,0.0
+2015,STATE,Puducherry,Robbery,3.0
+2015,STATE,Andhra Pradesh,Criminal Trespass/Burglary,4658.0
+2015,STATE,Arunachal Pradesh,Criminal Trespass/Burglary,265.0
+2015,STATE,Assam,Criminal Trespass/Burglary,5021.0
+2015,STATE,Bihar,Criminal Trespass/Burglary,4518.0
+2015,STATE,Chhattisgarh,Criminal Trespass/Burglary,3301.0
+2015,STATE,Goa,Criminal Trespass/Burglary,185.0
+2015,STATE,Gujarat,Criminal Trespass/Burglary,4281.0
+2015,STATE,Haryana,Criminal Trespass/Burglary,6653.0
+2015,STATE,Himachal Pradesh,Criminal Trespass/Burglary,674.0
+2015,STATE,Jammu & Kashmir,Criminal Trespass/Burglary,1435.0
+2015,STATE,Jharkhand,Criminal Trespass/Burglary,1298.0
+2015,STATE,Karnataka,Criminal Trespass/Burglary,6086.0
+2015,STATE,Kerala,Criminal Trespass/Burglary,2855.0
+2015,STATE,Madhya Pradesh,Criminal Trespass/Burglary,11316.0
+2015,STATE,Maharashtra,Criminal Trespass/Burglary,16581.0
+2015,STATE,Manipur,Criminal Trespass/Burglary,84.0
+2015,STATE,Meghalaya,Criminal Trespass/Burglary,212.0
+2015,STATE,Mizoram,Criminal Trespass/Burglary,632.0
+2015,STATE,Nagaland,Criminal Trespass/Burglary,61.0
+2015,STATE,Odisha,Criminal Trespass/Burglary,4046.0
+2015,STATE,Punjab,Criminal Trespass/Burglary,2812.0
+2015,STATE,Rajasthan,Criminal Trespass/Burglary,6224.0
+2015,STATE,Sikkim,Criminal Trespass/Burglary,98.0
+2015,STATE,Tamil Nadu,Criminal Trespass/Burglary,5131.0
+2015,STATE,Telangana,Criminal Trespass/Burglary,5039.0
+2015,STATE,Tripura,Criminal Trespass/Burglary,183.0
+2015,STATE,Uttar Pradesh,Criminal Trespass/Burglary,6683.0
+2015,STATE,Uttarakhand,Criminal Trespass/Burglary,337.0
+2015,STATE,West Bengal,Criminal Trespass/Burglary,352.0
+2015,STATE,A & N Islands,Criminal Trespass/Burglary,59.0
+2015,STATE,Chandigarh,Criminal Trespass/Burglary,102.0
+2015,STATE,D&N Haveli,Criminal Trespass/Burglary,14.0
+2015,STATE,Daman & Diu,Criminal Trespass/Burglary,27.0
+2015,STATE,Delhi UT,Criminal Trespass/Burglary,12862.0
+2015,STATE,Lakshadweep,Criminal Trespass/Burglary,5.0
+2015,STATE,Puducherry,Criminal Trespass/Burglary,33.0
+2015,STATE,Andhra Pradesh,Criminal Breach of Trust,815.0
+2015,STATE,Arunachal Pradesh,Criminal Breach of Trust,42.0
+2015,STATE,Assam,Criminal Breach of Trust,1917.0
+2015,STATE,Bihar,Criminal Breach of Trust,1368.0
+2015,STATE,Chhattisgarh,Criminal Breach of Trust,178.0
+2015,STATE,Goa,Criminal Breach of Trust,56.0
+2015,STATE,Gujarat,Criminal Breach of Trust,1051.0
+2015,STATE,Haryana,Criminal Breach of Trust,1035.0
+2015,STATE,Himachal Pradesh,Criminal Breach of Trust,123.0
+2015,STATE,Jammu & Kashmir,Criminal Breach of Trust,106.0
+2015,STATE,Jharkhand,Criminal Breach of Trust,515.0
+2015,STATE,Karnataka,Criminal Breach of Trust,457.0
+2015,STATE,Kerala,Criminal Breach of Trust,328.0
+2015,STATE,Madhya Pradesh,Criminal Breach of Trust,483.0
+2015,STATE,Maharashtra,Criminal Breach of Trust,2042.0
+2015,STATE,Manipur,Criminal Breach of Trust,51.0
+2015,STATE,Meghalaya,Criminal Breach of Trust,48.0
+2015,STATE,Mizoram,Criminal Breach of Trust,23.0
+2015,STATE,Nagaland,Criminal Breach of Trust,11.0
+2015,STATE,Odisha,Criminal Breach of Trust,513.0
+2015,STATE,Punjab,Criminal Breach of Trust,305.0
+2015,STATE,Rajasthan,Criminal Breach of Trust,516.0
+2015,STATE,Sikkim,Criminal Breach of Trust,4.0
+2015,STATE,Tamil Nadu,Criminal Breach of Trust,252.0
+2015,STATE,Telangana,Criminal Breach of Trust,632.0
+2015,STATE,Tripura,Criminal Breach of Trust,43.0
+2015,STATE,Uttar Pradesh,Criminal Breach of Trust,3656.0
+2015,STATE,Uttarakhand,Criminal Breach of Trust,123.0
+2015,STATE,West Bengal,Criminal Breach of Trust,1855.0
+2015,STATE,A & N Islands,Criminal Breach of Trust,2.0
+2015,STATE,Chandigarh,Criminal Breach of Trust,28.0
+2015,STATE,D&N Haveli,Criminal Breach of Trust,6.0
+2015,STATE,Daman & Diu,Criminal Breach of Trust,1.0
+2015,STATE,Delhi UT,Criminal Breach of Trust,615.0
+2015,STATE,Lakshadweep,Criminal Breach of Trust,0.0
+2015,STATE,Puducherry,Criminal Breach of Trust,18.0
+2015,STATE,Andhra Pradesh,Cheating,5532.0
+2015,STATE,Arunachal Pradesh,Cheating,123.0
+2015,STATE,Assam,Cheating,4069.0
+2015,STATE,Bihar,Cheating,6410.0
+2015,STATE,Chhattisgarh,Cheating,982.0
+2015,STATE,Goa,Cheating,137.0
+2015,STATE,Gujarat,Cheating,1725.0
+2015,STATE,Haryana,Cheating,3260.0
+2015,STATE,Himachal Pradesh,Cheating,395.0
+2015,STATE,Jammu & Kashmir,Cheating,524.0
+2015,STATE,Jharkhand,Cheating,2654.0
+2015,STATE,Karnataka,Cheating,7513.0
+2015,STATE,Kerala,Cheating,4720.0
+2015,STATE,Madhya Pradesh,Cheating,1895.0
+2015,STATE,Maharashtra,Cheating,10490.0
+2015,STATE,Manipur,Cheating,124.0
+2015,STATE,Meghalaya,Cheating,194.0
+2015,STATE,Mizoram,Cheating,71.0
+2015,STATE,Nagaland,Cheating,50.0
+2015,STATE,Odisha,Cheating,2925.0
+2015,STATE,Punjab,Cheating,3768.0
+2015,STATE,Rajasthan,Cheating,21898.0
+2015,STATE,Sikkim,Cheating,37.0
+2015,STATE,Tamil Nadu,Cheating,4580.0
+2015,STATE,Telangana,Cheating,8000.0
+2015,STATE,Tripura,Cheating,118.0
+2015,STATE,Uttar Pradesh,Cheating,9343.0
+2015,STATE,Uttarakhand,Cheating,592.0
+2015,STATE,West Bengal,Cheating,6761.0
+2015,STATE,A & N Islands,Cheating,70.0
+2015,STATE,Chandigarh,Cheating,336.0
+2015,STATE,D&N Haveli,Cheating,12.0
+2015,STATE,Daman & Diu,Cheating,30.0
+2015,STATE,Delhi UT,Cheating,5990.0
+2015,STATE,Lakshadweep,Cheating,0.0
+2015,STATE,Puducherry,Cheating,77.0
+2015,STATE,Andhra Pradesh,Forgery,235.0
+2015,STATE,Arunachal Pradesh,Forgery,19.0
+2015,STATE,Assam,Forgery,693.0
+2015,STATE,Bihar,Forgery,1157.0
+2015,STATE,Chhattisgarh,Forgery,32.0
+2015,STATE,Goa,Forgery,11.0
+2015,STATE,Gujarat,Forgery,337.0
+2015,STATE,Haryana,Forgery,739.0
+2015,STATE,Himachal Pradesh,Forgery,43.0
+2015,STATE,Jammu & Kashmir,Forgery,46.0
+2015,STATE,Jharkhand,Forgery,387.0
+2015,STATE,Karnataka,Forgery,351.0
+2015,STATE,Kerala,Forgery,260.0
+2015,STATE,Madhya Pradesh,Forgery,166.0
+2015,STATE,Maharashtra,Forgery,1011.0
+2015,STATE,Manipur,Forgery,20.0
+2015,STATE,Meghalaya,Forgery,52.0
+2015,STATE,Mizoram,Forgery,12.0
+2015,STATE,Nagaland,Forgery,30.0
+2015,STATE,Odisha,Forgery,25.0
+2015,STATE,Punjab,Forgery,36.0
+2015,STATE,Rajasthan,Forgery,4612.0
+2015,STATE,Sikkim,Forgery,4.0
+2015,STATE,Tamil Nadu,Forgery,290.0
+2015,STATE,Telangana,Forgery,300.0
+2015,STATE,Tripura,Forgery,32.0
+2015,STATE,Uttar Pradesh,Forgery,1426.0
+2015,STATE,Uttarakhand,Forgery,326.0
+2015,STATE,West Bengal,Forgery,706.0
+2015,STATE,A & N Islands,Forgery,4.0
+2015,STATE,Chandigarh,Forgery,7.0
+2015,STATE,D&N Haveli,Forgery,0.0
+2015,STATE,Daman & Diu,Forgery,3.0
+2015,STATE,Delhi UT,Forgery,470.0
+2015,STATE,Lakshadweep,Forgery,0.0
+2015,STATE,Puducherry,Forgery,4.0
+2015,STATE,Andhra Pradesh,Counterfeiting,87.0
+2015,STATE,Arunachal Pradesh,Counterfeiting,4.0
+2015,STATE,Assam,Counterfeiting,54.0
+2015,STATE,Bihar,Counterfeiting,38.0
+2015,STATE,Chhattisgarh,Counterfeiting,23.0
+2015,STATE,Goa,Counterfeiting,9.0
+2015,STATE,Gujarat,Counterfeiting,91.0
+2015,STATE,Haryana,Counterfeiting,23.0
+2015,STATE,Himachal Pradesh,Counterfeiting,3.0
+2015,STATE,Jammu & Kashmir,Counterfeiting,13.0
+2015,STATE,Jharkhand,Counterfeiting,10.0
+2015,STATE,Karnataka,Counterfeiting,65.0
+2015,STATE,Kerala,Counterfeiting,52.0
+2015,STATE,Madhya Pradesh,Counterfeiting,42.0
+2015,STATE,Maharashtra,Counterfeiting,190.0
+2015,STATE,Manipur,Counterfeiting,6.0
+2015,STATE,Meghalaya,Counterfeiting,2.0
+2015,STATE,Mizoram,Counterfeiting,11.0
+2015,STATE,Nagaland,Counterfeiting,5.0
+2015,STATE,Odisha,Counterfeiting,26.0
+2015,STATE,Punjab,Counterfeiting,25.0
+2015,STATE,Rajasthan,Counterfeiting,45.0
+2015,STATE,Sikkim,Counterfeiting,1.0
+2015,STATE,Tamil Nadu,Counterfeiting,186.0
+2015,STATE,Telangana,Counterfeiting,47.0
+2015,STATE,Tripura,Counterfeiting,4.0
+2015,STATE,Uttar Pradesh,Counterfeiting,120.0
+2015,STATE,Uttarakhand,Counterfeiting,23.0
+2015,STATE,West Bengal,Counterfeiting,415.0
+2015,STATE,A & N Islands,Counterfeiting,1.0
+2015,STATE,Chandigarh,Counterfeiting,1.0
+2015,STATE,D&N Haveli,Counterfeiting,0.0
+2015,STATE,Daman & Diu,Counterfeiting,0.0
+2015,STATE,Delhi UT,Counterfeiting,69.0
+2015,STATE,Lakshadweep,Counterfeiting,0.0
+2015,STATE,Puducherry,Counterfeiting,10.0
+2015,STATE,Andhra Pradesh,Arson,516.0
+2015,STATE,Arunachal Pradesh,Arson,32.0
+2015,STATE,Assam,Arson,826.0
+2015,STATE,Bihar,Arson,448.0
+2015,STATE,Chhattisgarh,Arson,382.0
+2015,STATE,Goa,Arson,22.0
+2015,STATE,Gujarat,Arson,273.0
+2015,STATE,Haryana,Arson,234.0
+2015,STATE,Himachal Pradesh,Arson,84.0
+2015,STATE,Jammu & Kashmir,Arson,148.0
+2015,STATE,Jharkhand,Arson,100.0
+2015,STATE,Karnataka,Arson,464.0
+2015,STATE,Kerala,Arson,562.0
+2015,STATE,Madhya Pradesh,Arson,834.0
+2015,STATE,Maharashtra,Arson,1299.0
+2015,STATE,Manipur,Arson,75.0
+2015,STATE,Meghalaya,Arson,34.0
+2015,STATE,Mizoram,Arson,17.0
+2015,STATE,Nagaland,Arson,7.0
+2015,STATE,Odisha,Arson,505.0
+2015,STATE,Punjab,Arson,80.0
+2015,STATE,Rajasthan,Arson,472.0
+2015,STATE,Sikkim,Arson,4.0
+2015,STATE,Tamil Nadu,Arson,677.0
+2015,STATE,Telangana,Arson,436.0
+2015,STATE,Tripura,Arson,25.0
+2015,STATE,Uttar Pradesh,Arson,396.0
+2015,STATE,Uttarakhand,Arson,9.0
+2015,STATE,West Bengal,Arson,503.0
+2015,STATE,A & N Islands,Arson,4.0
+2015,STATE,Chandigarh,Arson,7.0
+2015,STATE,D&N Haveli,Arson,2.0
+2015,STATE,Daman & Diu,Arson,4.0
+2015,STATE,Delhi UT,Arson,224.0
+2015,STATE,Lakshadweep,Arson,5.0
+2015,STATE,Puducherry,Arson,0.0
+2016,STATE,Andhra Pradesh,Murder,1123.0
+2016,STATE,Arunachal Pradesh,Murder,46.0
+2016,STATE,Assam,Murder,1149.0
+2016,STATE,Bihar,Murder,2581.0
+2016,STATE,Chhattisgarh,Murder,957.0
+2016,STATE,Goa,Murder,30.0
+2016,STATE,Gujarat,Murder,1120.0
+2016,STATE,Haryana,Murder,1057.0
+2016,STATE,Himachal Pradesh,Murder,101.0
+2016,STATE,Jammu & Kashmir,Murder,142.0
+2016,STATE,Jharkhand,Murder,1514.0
+2016,STATE,Karnataka,Murder,1573.0
+2016,STATE,Kerala,Murder,305.0
+2016,STATE,Madhya Pradesh,Murder,2004.0
+2016,STATE,Maharashtra,Murder,2299.0
+2016,STATE,Manipur,Murder,78.0
+2016,STATE,Meghalaya,Murder,108.0
+2016,STATE,Mizoram,Murder,29.0
+2016,STATE,Nagaland,Murder,36.0
+2016,STATE,Odisha,Murder,1328.0
+2016,STATE,Punjab,Murder,771.0
+2016,STATE,Rajasthan,Murder,1551.0
+2016,STATE,Sikkim,Murder,17.0
+2016,STATE,Tamil Nadu,Murder,1603.0
+2016,STATE,Telangana,Murder,1046.0
+2016,STATE,Tripura,Murder,145.0
+2016,STATE,Uttar Pradesh,Murder,4889.0
+2016,STATE,Uttarakhand,Murder,194.0
+2016,STATE,West Bengal,Murder,2044.0
+2016,STATE,A&N Islands,Murder,14.0
+2016,STATE,Chandigarh,Murder,26.0
+2016,STATE,D&N Haveli,Murder,5.0
+2016,STATE,Daman &Diu,Murder,4.0
+2016,STATE,Delhi UT,Murder,528.0
+2016,STATE,Lakshadweep,Murder,0.0
+2016,STATE,Puducherry,Murder,33.0
+2016,STATE,Andhra Pradesh,Rape,994.0
+2016,STATE,Arunachal Pradesh,Rape,92.0
+2016,STATE,Assam,Rape,1779.0
+2016,STATE,Bihar,Rape,1008.0
+2016,STATE,Chhattisgarh,Rape,1626.0
+2016,STATE,Goa,Rape,61.0
+2016,STATE,Gujarat,Rape,982.0
+2016,STATE,Haryana,Rape,1187.0
+2016,STATE,Himachal Pradesh,Rape,252.0
+2016,STATE,Jammu & Kashmir,Rape,256.0
+2016,STATE,Jharkhand,Rape,1109.0
+2016,STATE,Karnataka,Rape,1655.0
+2016,STATE,Kerala,Rape,1656.0
+2016,STATE,Madhya Pradesh,Rape,4882.0
+2016,STATE,Maharashtra,Rape,4189.0
+2016,STATE,Manipur,Rape,55.0
+2016,STATE,Meghalaya,Rape,190.0
+2016,STATE,Mizoram,Rape,23.0
+2016,STATE,Nagaland,Rape,26.0
+2016,STATE,Odisha,Rape,1983.0
+2016,STATE,Punjab,Rape,838.0
+2016,STATE,Rajasthan,Rape,3656.0
+2016,STATE,Sikkim,Rape,92.0
+2016,STATE,Tamil Nadu,Rape,319.0
+2016,STATE,Telangana,Rape,1278.0
+2016,STATE,Tripura,Rape,207.0
+2016,STATE,Uttar Pradesh,Rape,4816.0
+2016,STATE,Uttarakhand,Rape,336.0
+2016,STATE,West Bengal,Rape,1110.0
+2016,STATE,A&N Islands,Rape,30.0
+2016,STATE,Chandigarh,Rape,68.0
+2016,STATE,D&N Haveli,Rape,14.0
+2016,STATE,Daman &Diu,Rape,12.0
+2016,STATE,Delhi UT,Rape,2155.0
+2016,STATE,Lakshadweep,Rape,5.0
+2016,STATE,Puducherry,Rape,6.0
+2016,STATE,Andhra Pradesh,Robbery,315.0
+2016,STATE,Arunachal Pradesh,Robbery,63.0
+2016,STATE,Assam,Robbery,940.0
+2016,STATE,Bihar,Robbery,1410.0
+2016,STATE,Chhattisgarh,Robbery,379.0
+2016,STATE,Goa,Robbery,14.0
+2016,STATE,Gujarat,Robbery,1155.0
+2016,STATE,Haryana,Robbery,734.0
+2016,STATE,Himachal Pradesh,Robbery,11.0
+2016,STATE,Jammu & Kashmir,Robbery,59.0
+2016,STATE,Jharkhand,Robbery,551.0
+2016,STATE,Karnataka,Robbery,2157.0
+2016,STATE,Kerala,Robbery,908.0
+2016,STATE,Madhya Pradesh,Robbery,1602.0
+2016,STATE,Maharashtra,Robbery,6030.0
+2016,STATE,Manipur,Robbery,15.0
+2016,STATE,Meghalaya,Robbery,87.0
+2016,STATE,Mizoram,Robbery,4.0
+2016,STATE,Nagaland,Robbery,32.0
+2016,STATE,Odisha,Robbery,2012.0
+2016,STATE,Punjab,Robbery,147.0
+2016,STATE,Rajasthan,Robbery,970.0
+2016,STATE,Sikkim,Robbery,5.0
+2016,STATE,Tamil Nadu,Robbery,1680.0
+2016,STATE,Telangana,Robbery,671.0
+2016,STATE,Tripura,Robbery,22.0
+2016,STATE,Uttar Pradesh,Robbery,4502.0
+2016,STATE,Uttarakhand,Robbery,128.0
+2016,STATE,West Bengal,Robbery,472.0
+2016,STATE,A&N Islands,Robbery,5.0
+2016,STATE,Chandigarh,Robbery,54.0
+2016,STATE,D&N Haveli,Robbery,1.0
+2016,STATE,Daman &Diu,Robbery,2.0
+2016,STATE,Delhi UT,Robbery,4761.0
+2016,STATE,Lakshadweep,Robbery,0.0
+2016,STATE,Puducherry,Robbery,8.0
+2016,STATE,Andhra Pradesh,Theft,13856.0
+2016,STATE,Arunachal Pradesh,Theft,510.0
+2016,STATE,Assam,Theft,12955.0
+2016,STATE,Bihar,Theft,22228.0
+2016,STATE,Chhattisgarh,Theft,5450.0
+2016,STATE,Goa,Theft,463.0
+2016,STATE,Gujarat,Theft,13791.0
+2016,STATE,Haryana,Theft,21741.0
+2016,STATE,Himachal Pradesh,Theft,480.0
+2016,STATE,Jammu & Kashmir,Theft,1820.0
+2016,STATE,Jharkhand,Theft,7285.0
+2016,STATE,Karnataka,Theft,20687.0
+2016,STATE,Kerala,Theft,3936.0
+2016,STATE,Madhya Pradesh,Theft,28663.0
+2016,STATE,Maharashtra,Theft,59097.0
+2016,STATE,Manipur,Theft,801.0
+2016,STATE,Meghalaya,Theft,871.0
+2016,STATE,Mizoram,Theft,961.0
+2016,STATE,Nagaland,Theft,478.0
+2016,STATE,Odisha,Theft,9044.0
+2016,STATE,Punjab,Theft,5982.0
+2016,STATE,Rajasthan,Theft,27406.0
+2016,STATE,Sikkim,Theft,93.0
+2016,STATE,Tamil Nadu,Theft,12128.0
+2016,STATE,Telangana,Theft,12634.0
+2016,STATE,Tripura,Theft,244.0
+2016,STATE,Uttar Pradesh,Theft,56550.0
+2016,STATE,Uttarakhand,Theft,1823.0
+2016,STATE,West Bengal,Theft,19902.0
+2016,STATE,A&N Islands,Theft,64.0
+2016,STATE,Chandigarh,Theft,918.0
+2016,STATE,D&N Haveli,Theft,29.0
+2016,STATE,Daman &Diu,Theft,42.0
+2016,STATE,Delhi UT,Theft,130928.0
+2016,STATE,Lakshadweep,Theft,8.0
+2016,STATE,Puducherry,Theft,536.0
+2016,STATE,Andhra Pradesh,Cheating,4877.0
+2016,STATE,Arunachal Pradesh,Cheating,107.0
+2016,STATE,Assam,Cheating,4171.0
+2016,STATE,Bihar,Cheating,5889.0
+2016,STATE,Chhattisgarh,Cheating,1068.0
+2016,STATE,Goa,Cheating,141.0
+2016,STATE,Gujarat,Cheating,1693.0
+2016,STATE,Haryana,Cheating,3155.0
+2016,STATE,Himachal Pradesh,Cheating,346.0
+2016,STATE,Jammu & Kashmir,Cheating,538.0
+2016,STATE,Jharkhand,Cheating,2254.0
+2016,STATE,Karnataka,Cheating,7117.0
+2016,STATE,Kerala,Cheating,4623.0
+2016,STATE,Madhya Pradesh,Cheating,1957.0
+2016,STATE,Maharashtra,Cheating,9792.0
+2016,STATE,Manipur,Cheating,88.0
+2016,STATE,Meghalaya,Cheating,197.0
+2016,STATE,Mizoram,Cheating,71.0
+2016,STATE,Nagaland,Cheating,57.0
+2016,STATE,Odisha,Cheating,3197.0
+2016,STATE,Punjab,Cheating,3947.0
+2016,STATE,Rajasthan,Cheating,18602.0
+2016,STATE,Sikkim,Cheating,52.0
+2016,STATE,Tamil Nadu,Cheating,3093.0
+2016,STATE,Telangana,Cheating,8394.0
+2016,STATE,Tripura,Cheating,79.0
+2016,STATE,Uttar Pradesh,Cheating,10553.0
+2016,STATE,Uttarakhand,Cheating,888.0
+2016,STATE,West Bengal,Cheating,6893.0
+2016,STATE,A&N Islands,Cheating,76.0
+2016,STATE,Chandigarh,Cheating,188.0
+2016,STATE,D&N Haveli,Cheating,13.0
+2016,STATE,Daman &Diu,Cheating,21.0
+2016,STATE,Delhi UT,Cheating,5396.0
+2016,STATE,Lakshadweep,Cheating,1.0
+2016,STATE,Puducherry,Cheating,77.0
+2016,STATE,Andhra Pradesh,Forgery,228.0
+2016,STATE,Arunachal Pradesh,Forgery,24.0
+2016,STATE,Assam,Forgery,515.0
+2016,STATE,Bihar,Forgery,1358.0
+2016,STATE,Chhattisgarh,Forgery,40.0
+2016,STATE,Goa,Forgery,15.0
+2016,STATE,Gujarat,Forgery,364.0
+2016,STATE,Haryana,Forgery,760.0
+2016,STATE,Himachal Pradesh,Forgery,38.0
+2016,STATE,Jammu & Kashmir,Forgery,19.0
+2016,STATE,Jharkhand,Forgery,565.0
+2016,STATE,Karnataka,Forgery,372.0
+2016,STATE,Kerala,Forgery,277.0
+2016,STATE,Madhya Pradesh,Forgery,344.0
+2016,STATE,Maharashtra,Forgery,1056.0
+2016,STATE,Manipur,Forgery,24.0
+2016,STATE,Meghalaya,Forgery,55.0
+2016,STATE,Mizoram,Forgery,11.0
+2016,STATE,Nagaland,Forgery,59.0
+2016,STATE,Odisha,Forgery,88.0
+2016,STATE,Punjab,Forgery,17.0
+2016,STATE,Rajasthan,Forgery,4550.0
+2016,STATE,Sikkim,Forgery,3.0
+2016,STATE,Tamil Nadu,Forgery,185.0
+2016,STATE,Telangana,Forgery,193.0
+2016,STATE,Tripura,Forgery,33.0
+2016,STATE,Uttar Pradesh,Forgery,1141.0
+2016,STATE,Uttarakhand,Forgery,195.0
+2016,STATE,West Bengal,Forgery,797.0
+2016,STATE,A&N Islands,Forgery,1.0
+2016,STATE,Chandigarh,Forgery,0.0
+2016,STATE,D&N Haveli,Forgery,0.0
+2016,STATE,Daman &Diu,Forgery,2.0
+2016,STATE,Delhi UT,Forgery,392.0
+2016,STATE,Lakshadweep,Forgery,0.0
+2016,STATE,Puducherry,Forgery,8.0
+2016,STATE,Andhra Pradesh,Counterfeiting,62.0
+2016,STATE,Arunachal Pradesh,Counterfeiting,3.0
+2016,STATE,Assam,Counterfeiting,66.0
+2016,STATE,Bihar,Counterfeiting,20.0
+2016,STATE,Chhattisgarh,Counterfeiting,35.0
+2016,STATE,Goa,Counterfeiting,4.0
+2016,STATE,Gujarat,Counterfeiting,76.0
+2016,STATE,Haryana,Counterfeiting,24.0
+2016,STATE,Himachal Pradesh,Counterfeiting,4.0
+2016,STATE,Jammu & Kashmir,Counterfeiting,7.0
+2016,STATE,Jharkhand,Counterfeiting,8.0
+2016,STATE,Karnataka,Counterfeiting,96.0
+2016,STATE,Kerala,Counterfeiting,43.0
+2016,STATE,Madhya Pradesh,Counterfeiting,26.0
+2016,STATE,Maharashtra,Counterfeiting,124.0
+2016,STATE,Manipur,Counterfeiting,7.0
+2016,STATE,Meghalaya,Counterfeiting,9.0
+2016,STATE,Mizoram,Counterfeiting,6.0
+2016,STATE,Nagaland,Counterfeiting,2.0
+2016,STATE,Odisha,Counterfeiting,22.0
+2016,STATE,Punjab,Counterfeiting,22.0
+2016,STATE,Rajasthan,Counterfeiting,31.0
+2016,STATE,Sikkim,Counterfeiting,0.0
+2016,STATE,Tamil Nadu,Counterfeiting,99.0
+2016,STATE,Telangana,Counterfeiting,60.0
+2016,STATE,Tripura,Counterfeiting,4.0
+2016,STATE,Uttar Pradesh,Counterfeiting,159.0
+2016,STATE,Uttarakhand,Counterfeiting,45.0
+2016,STATE,West Bengal,Counterfeiting,327.0
+2016,STATE,A&N Islands,Counterfeiting,0.0
+2016,STATE,Chandigarh,Counterfeiting,0.0
+2016,STATE,D&N Haveli,Counterfeiting,0.0
+2016,STATE,Daman &Diu,Counterfeiting,0.0
+2016,STATE,Delhi UT,Counterfeiting,80.0
+2016,STATE,Lakshadweep,Counterfeiting,0.0
+2016,STATE,Puducherry,Counterfeiting,5.0
+2016,STATE,Andhra Pradesh,Arson,519.0
+2016,STATE,Arunachal Pradesh,Arson,31.0
+2016,STATE,Assam,Arson,664.0
+2016,STATE,Bihar,Arson,472.0
+2016,STATE,Chhattisgarh,Arson,341.0
+2016,STATE,Goa,Arson,17.0
+2016,STATE,Gujarat,Arson,242.0
+2016,STATE,Haryana,Arson,1070.0
+2016,STATE,Himachal Pradesh,Arson,94.0
+2016,STATE,Jammu & Kashmir,Arson,268.0
+2016,STATE,Jharkhand,Arson,143.0
+2016,STATE,Karnataka,Arson,471.0
+2016,STATE,Kerala,Arson,554.0
+2016,STATE,Madhya Pradesh,Arson,800.0
+2016,STATE,Maharashtra,Arson,1338.0
+2016,STATE,Manipur,Arson,59.0
+2016,STATE,Meghalaya,Arson,29.0
+2016,STATE,Mizoram,Arson,27.0
+2016,STATE,Nagaland,Arson,3.0
+2016,STATE,Odisha,Arson,524.0
+2016,STATE,Punjab,Arson,78.0
+2016,STATE,Rajasthan,Arson,370.0
+2016,STATE,Sikkim,Arson,17.0
+2016,STATE,Tamil Nadu,Arson,513.0
+2016,STATE,Telangana,Arson,451.0
+2016,STATE,Tripura,Arson,34.0
+2016,STATE,Uttar Pradesh,Arson,1325.0
+2016,STATE,Uttarakhand,Arson,9.0
+2016,STATE,West Bengal,Arson,523.0
+2016,STATE,A&N Islands,Arson,9.0
+2016,STATE,Chandigarh,Arson,8.0
+2016,STATE,D&N Haveli,Arson,2.0
+2016,STATE,Daman &Diu,Arson,2.0
+2016,STATE,Delhi UT,Arson,183.0
+2016,STATE,Lakshadweep,Arson,5.0
+2016,STATE,Puducherry,Arson,1.0
+2016,STATE,Andhra Pradesh,Dowry Deaths,193.0
+2016,STATE,Arunachal Pradesh,Dowry Deaths,1.0
+2016,STATE,Assam,Dowry Deaths,157.0
+2016,STATE,Bihar,Dowry Deaths,987.0
+2016,STATE,Chhattisgarh,Dowry Deaths,84.0
+2016,STATE,Goa,Dowry Deaths,2.0
+2016,STATE,Gujarat,Dowry Deaths,12.0
+2016,STATE,Haryana,Dowry Deaths,260.0
+2016,STATE,Himachal Pradesh,Dowry Deaths,3.0
+2016,STATE,Jammu & Kashmir,Dowry Deaths,6.0
+2016,STATE,Jharkhand,Dowry Deaths,278.0
+2016,STATE,Karnataka,Dowry Deaths,234.0
+2016,STATE,Kerala,Dowry Deaths,25.0
+2016,STATE,Madhya Pradesh,Dowry Deaths,629.0
+2016,STATE,Maharashtra,Dowry Deaths,248.0
+2016,STATE,Manipur,Dowry Deaths,0.0
+2016,STATE,Meghalaya,Dowry Deaths,0.0
+2016,STATE,Mizoram,Dowry Deaths,0.0
+2016,STATE,Nagaland,Dowry Deaths,1.0
+2016,STATE,Odisha,Dowry Deaths,397.0
+2016,STATE,Punjab,Dowry Deaths,80.0
+2016,STATE,Rajasthan,Dowry Deaths,462.0
+2016,STATE,Sikkim,Dowry Deaths,0.0
+2016,STATE,Tamil Nadu,Dowry Deaths,58.0
+2016,STATE,Telangana,Dowry Deaths,254.0
+2016,STATE,Tripura,Dowry Deaths,19.0
+2016,STATE,Uttar Pradesh,Dowry Deaths,2473.0
+2016,STATE,Uttarakhand,Dowry Deaths,57.0
+2016,STATE,West Bengal,Dowry Deaths,535.0
+2016,STATE,A&N Islands,Dowry Deaths,0.0
+2016,STATE,Chandigarh,Dowry Deaths,4.0
+2016,STATE,D&N Haveli,Dowry Deaths,0.0
+2016,STATE,Daman &Diu,Dowry Deaths,0.0
+2016,STATE,Delhi UT,Dowry Deaths,162.0
+2016,STATE,Lakshadweep,Dowry Deaths,0.0
+2016,STATE,Puducherry,Dowry Deaths,0.0
+2017,STATE,Andhra Pradesh,Murder,1054.0
+2017,STATE,Arunachal Pradesh,Murder,79.0
+2017,STATE,Assam,Murder,1144.0
+2017,STATE,Bihar,Murder,2803.0
+2017,STATE,Chhattisgarh,Murder,919.0
+2017,STATE,Goa,Murder,31.0
+2017,STATE,Gujarat,Murder,970.0
+2017,STATE,Haryana,Murder,1046.0
+2017,STATE,Himachal Pradesh,Murder,99.0
+2017,STATE,Jammu &Kashmir,Murder,152.0
+2017,STATE,Jharkhand,Murder,1487.0
+2017,STATE,Karnataka,Murder,1384.0
+2017,STATE,Kerala,Murder,305.0
+2017,STATE,Madhya Pradesh,Murder,1908.0
+2017,STATE,Maharashtra,Murder,2103.0
+2017,STATE,Manipur,Murder,63.0
+2017,STATE,Meghalaya,Murder,87.0
+2017,STATE,Mizoram,Murder,21.0
+2017,STATE,Nagaland,Murder,36.0
+2017,STATE,Odisha,Murder,1267.0
+2017,STATE,Punjab,Murder,659.0
+2017,STATE,Rajasthan,Murder,1473.0
+2017,STATE,Sikkim,Murder,13.0
+2017,STATE,Tamil Nadu,Murder,1560.0
+2017,STATE,Telangana,Murder,805.0
+2017,STATE,Tripura,Murder,124.0
+2017,STATE,Uttar Pradesh,Murder,4324.0
+2017,STATE,Uttarakhand,Murder,181.0
+2017,STATE,West Bengal,Murder,2001.0
+2017,STATE,A&N Islands,Murder,9.0
+2017,STATE,Chandigarh,Murder,25.0
+2017,STATE,D&N Haveli,Murder,3.0
+2017,STATE,Daman &Diu,Murder,6.0
+2017,STATE,Delhi UT,Murder,487.0
+2017,STATE,Lakshadweep,Murder,0.0
+2017,STATE,Puducherry,Murder,25.0
+2017,STATE,Andhra Pradesh,Rape,988.0
+2017,STATE,Arunachal Pradesh,Rape,59.0
+2017,STATE,Assam,Rape,1772.0
+2017,STATE,Bihar,Rape,605.0
+2017,STATE,Chhattisgarh,Rape,1908.0
+2017,STATE,Goa,Rape,76.0
+2017,STATE,Gujarat,Rape,477.0
+2017,STATE,Haryana,Rape,1099.0
+2017,STATE,Himachal Pradesh,Rape,249.0
+2017,STATE,Jammu &Kashmir,Rape,296.0
+2017,STATE,Jharkhand,Rape,914.0
+2017,STATE,Karnataka,Rape,546.0
+2017,STATE,Kerala,Rape,2003.0
+2017,STATE,Madhya Pradesh,Rape,5562.0
+2017,STATE,Maharashtra,Rape,1933.0
+2017,STATE,Manipur,Rape,40.0
+2017,STATE,Meghalaya,Rape,119.0
+2017,STATE,Mizoram,Rape,25.0
+2017,STATE,Nagaland,Rape,10.0
+2017,STATE,Odisha,Rape,2070.0
+2017,STATE,Punjab,Rape,530.0
+2017,STATE,Rajasthan,Rape,3305.0
+2017,STATE,Sikkim,Rape,17.0
+2017,STATE,Tamil Nadu,Rape,283.0
+2017,STATE,Telangana,Rape,552.0
+2017,STATE,Tripura,Rape,95.0
+2017,STATE,Uttar Pradesh,Rape,4246.0
+2017,STATE,Uttarakhand,Rape,374.0
+2017,STATE,West Bengal,Rape,1084.0
+2017,STATE,A&N Islands,Rape,13.0
+2017,STATE,Chandigarh,Rape,65.0
+2017,STATE,D&N Haveli,Rape,1.0
+2017,STATE,Daman &Diu,Rape,7.0
+2017,STATE,Delhi UT,Rape,1229.0
+2017,STATE,Lakshadweep,Rape,0.0
+2017,STATE,Puducherry,Rape,7.0
+2017,STATE,Andhra Pradesh,Robbery,340.0
+2017,STATE,Arunachal Pradesh,Robbery,58.0
+2017,STATE,Assam,Robbery,1092.0
+2017,STATE,Bihar,Robbery,1594.0
+2017,STATE,Chhattisgarh,Robbery,356.0
+2017,STATE,Goa,Robbery,27.0
+2017,STATE,Gujarat,Robbery,1277.0
+2017,STATE,Haryana,Robbery,572.0
+2017,STATE,Himachal Pradesh,Robbery,8.0
+2017,STATE,Jammu &Kashmir,Robbery,57.0
+2017,STATE,Jharkhand,Robbery,526.0
+2017,STATE,Karnataka,Robbery,2152.0
+2017,STATE,Kerala,Robbery,807.0
+2017,STATE,Madhya Pradesh,Robbery,1581.0
+2017,STATE,Maharashtra,Robbery,6451.0
+2017,STATE,Manipur,Robbery,8.0
+2017,STATE,Meghalaya,Robbery,64.0
+2017,STATE,Mizoram,Robbery,5.0
+2017,STATE,Nagaland,Robbery,30.0
+2017,STATE,Odisha,Robbery,2048.0
+2017,STATE,Punjab,Robbery,122.0
+2017,STATE,Rajasthan,Robbery,972.0
+2017,STATE,Sikkim,Robbery,3.0
+2017,STATE,Tamil Nadu,Robbery,1841.0
+2017,STATE,Telangana,Robbery,790.0
+2017,STATE,Tripura,Robbery,17.0
+2017,STATE,Uttar Pradesh,Robbery,4089.0
+2017,STATE,Uttarakhand,Robbery,253.0
+2017,STATE,West Bengal,Robbery,369.0
+2017,STATE,A&N Islands,Robbery,8.0
+2017,STATE,Chandigarh,Robbery,54.0
+2017,STATE,D&N Haveli,Robbery,4.0
+2017,STATE,Daman &Diu,Robbery,1.0
+2017,STATE,Delhi UT,Robbery,3147.0
+2017,STATE,Lakshadweep,Robbery,1.0
+2017,STATE,Puducherry,Robbery,18.0
+2017,STATE,Andhra Pradesh,Theft,13303.0
+2017,STATE,Arunachal Pradesh,Theft,581.0
+2017,STATE,Assam,Theft,14298.0
+2017,STATE,Bihar,Theft,27207.0
+2017,STATE,Chhattisgarh,Theft,6727.0
+2017,STATE,Goa,Theft,468.0
+2017,STATE,Gujarat,Theft,15322.0
+2017,STATE,Haryana,Theft,26264.0
+2017,STATE,Himachal Pradesh,Theft,594.0
+2017,STATE,Jammu &Kashmir,Theft,1845.0
+2017,STATE,Jharkhand,Theft,8841.0
+2017,STATE,Karnataka,Theft,21211.0
+2017,STATE,Kerala,Theft,3844.0
+2017,STATE,Madhya Pradesh,Theft,31043.0
+2017,STATE,Maharashtra,Theft,86756.0
+2017,STATE,Manipur,Theft,785.0
+2017,STATE,Meghalaya,Theft,876.0
+2017,STATE,Mizoram,Theft,931.0
+2017,STATE,Nagaland,Theft,386.0
+2017,STATE,Odisha,Theft,9083.0
+2017,STATE,Punjab,Theft,6929.0
+2017,STATE,Rajasthan,Theft,27573.0
+2017,STATE,Sikkim,Theft,79.0
+2017,STATE,Tamil Nadu,Theft,15422.0
+2017,STATE,Telangana,Theft,12568.0
+2017,STATE,Tripura,Theft,272.0
+2017,STATE,Uttar Pradesh,Theft,60434.0
+2017,STATE,Uttarakhand,Theft,2133.0
+2017,STATE,West Bengal,Theft,17012.0
+2017,STATE,A&N Islands,Theft,48.0
+2017,STATE,Chandigarh,Theft,1460.0
+2017,STATE,D&N Haveli,Theft,38.0
+2017,STATE,Daman &Diu,Theft,59.0
+2017,STATE,Delhi UT,Theft,173996.0
+2017,STATE,Lakshadweep,Theft,18.0
+2017,STATE,Puducherry,Theft,652.0
+2017,STATE,Andhra Pradesh,Riots,510.0
+2017,STATE,Arunachal Pradesh,Riots,20.0
+2017,STATE,Assam,Riots,1246.0
+2017,STATE,Bihar,Riots,11698.0
+2017,STATE,Chhattisgarh,Riots,664.0
+2017,STATE,Goa,Riots,121.0
+2017,STATE,Gujarat,Riots,1740.0
+2017,STATE,Haryana,Riots,2408.0
+2017,STATE,Himachal Pradesh,Riots,338.0
+2017,STATE,Jammu &Kashmir,Riots,1486.0
+2017,STATE,Jharkhand,Riots,1791.0
+2017,STATE,Karnataka,Riots,5377.0
+2017,STATE,Kerala,Riots,4689.0
+2017,STATE,Madhya Pradesh,Riots,1741.0
+2017,STATE,Maharashtra,Riots,7743.0
+2017,STATE,Manipur,Riots,109.0
+2017,STATE,Meghalaya,Riots,5.0
+2017,STATE,Mizoram,Riots,2.0
+2017,STATE,Nagaland,Riots,5.0
+2017,STATE,Odisha,Riots,2407.0
+2017,STATE,Punjab,Riots,1.0
+2017,STATE,Rajasthan,Riots,345.0
+2017,STATE,Sikkim,Riots,2.0
+2017,STATE,Tamil Nadu,Riots,1935.0
+2017,STATE,Telangana,Riots,542.0
+2017,STATE,Tripura,Riots,125.0
+2017,STATE,Uttar Pradesh,Riots,8990.0
+2017,STATE,Uttarakhand,Riots,622.0
+2017,STATE,West Bengal,Riots,2067.0
+2017,STATE,A&N Islands,Riots,7.0
+2017,STATE,Chandigarh,Riots,38.0
+2017,STATE,D&N Haveli,Riots,9.0
+2017,STATE,Daman &Diu,Riots,7.0
+2017,STATE,Delhi UT,Riots,50.0
+2017,STATE,Lakshadweep,Riots,1.0
+2017,STATE,Puducherry,Riots,39.0
+2017,STATE,Andhra Pradesh,Cheating,4377.0
+2017,STATE,Arunachal Pradesh,Cheating,64.0
+2017,STATE,Assam,Cheating,3734.0
+2017,STATE,Bihar,Cheating,4050.0
+2017,STATE,Chhattisgarh,Cheating,958.0
+2017,STATE,Goa,Cheating,86.0
+2017,STATE,Gujarat,Cheating,1966.0
+2017,STATE,Haryana,Cheating,2553.0
+2017,STATE,Himachal Pradesh,Cheating,267.0
+2017,STATE,Jammu &Kashmir,Cheating,324.0
+2017,STATE,Jharkhand,Cheating,1920.0
+2017,STATE,Karnataka,Cheating,5840.0
+2017,STATE,Kerala,Cheating,3930.0
+2017,STATE,Madhya Pradesh,Cheating,1634.0
+2017,STATE,Maharashtra,Cheating,8548.0
+2017,STATE,Manipur,Cheating,136.0
+2017,STATE,Meghalaya,Cheating,203.0
+2017,STATE,Mizoram,Cheating,55.0
+2017,STATE,Nagaland,Cheating,27.0
+2017,STATE,Odisha,Cheating,2834.0
+2017,STATE,Punjab,Cheating,2483.0
+2017,STATE,Rajasthan,Cheating,12645.0
+2017,STATE,Sikkim,Cheating,18.0
+2017,STATE,Tamil Nadu,Cheating,2752.0
+2017,STATE,Telangana,Cheating,8437.0
+2017,STATE,Tripura,Cheating,59.0
+2017,STATE,Uttar Pradesh,Cheating,8530.0
+2017,STATE,Uttarakhand,Cheating,298.0
+2017,STATE,West Bengal,Cheating,7308.0
+2017,STATE,A&N Islands,Cheating,17.0
+2017,STATE,Chandigarh,Cheating,72.0
+2017,STATE,D&N Haveli,Cheating,14.0
+2017,STATE,Daman &Diu,Cheating,67.0
+2017,STATE,Delhi UT,Cheating,2976.0
+2017,STATE,Lakshadweep,Cheating,0.0
+2017,STATE,Puducherry,Cheating,52.0
+2017,STATE,Andhra Pradesh,Forgery,300.0
+2017,STATE,Arunachal Pradesh,Forgery,27.0
+2017,STATE,Assam,Forgery,728.0
+2017,STATE,Bihar,Forgery,1791.0
+2017,STATE,Chhattisgarh,Forgery,91.0
+2017,STATE,Goa,Forgery,8.0
+2017,STATE,Gujarat,Forgery,273.0
+2017,STATE,Haryana,Forgery,524.0
+2017,STATE,Himachal Pradesh,Forgery,71.0
+2017,STATE,Jammu &Kashmir,Forgery,193.0
+2017,STATE,Jharkhand,Forgery,643.0
+2017,STATE,Karnataka,Forgery,354.0
+2017,STATE,Kerala,Forgery,269.0
+2017,STATE,Madhya Pradesh,Forgery,231.0
+2017,STATE,Maharashtra,Forgery,729.0
+2017,STATE,Manipur,Forgery,63.0
+2017,STATE,Meghalaya,Forgery,28.0
+2017,STATE,Mizoram,Forgery,7.0
+2017,STATE,Nagaland,Forgery,15.0
+2017,STATE,Odisha,Forgery,23.0
+2017,STATE,Punjab,Forgery,53.0
+2017,STATE,Rajasthan,Forgery,4639.0
+2017,STATE,Sikkim,Forgery,0.0
+2017,STATE,Tamil Nadu,Forgery,324.0
+2017,STATE,Telangana,Forgery,749.0
+2017,STATE,Tripura,Forgery,26.0
+2017,STATE,Uttar Pradesh,Forgery,3730.0
+2017,STATE,Uttarakhand,Forgery,217.0
+2017,STATE,West Bengal,Forgery,812.0
+2017,STATE,A&N Islands,Forgery,1.0
+2017,STATE,Chandigarh,Forgery,0.0
+2017,STATE,D&N Haveli,Forgery,0.0
+2017,STATE,Daman &Diu,Forgery,4.0
+2017,STATE,Delhi UT,Forgery,384.0
+2017,STATE,Lakshadweep,Forgery,0.0
+2017,STATE,Puducherry,Forgery,7.0
+2017,STATE,Andhra Pradesh,Counterfeiting,57.0
+2017,STATE,Arunachal Pradesh,Counterfeiting,2.0
+2017,STATE,Assam,Counterfeiting,134.0
+2017,STATE,Bihar,Counterfeiting,16.0
+2017,STATE,Chhattisgarh,Counterfeiting,35.0
+2017,STATE,Goa,Counterfeiting,2.0
+2017,STATE,Gujarat,Counterfeiting,73.0
+2017,STATE,Haryana,Counterfeiting,21.0
+2017,STATE,Himachal Pradesh,Counterfeiting,7.0
+2017,STATE,Jammu &Kashmir,Counterfeiting,11.0
+2017,STATE,Jharkhand,Counterfeiting,1.0
+2017,STATE,Karnataka,Counterfeiting,40.0
+2017,STATE,Kerala,Counterfeiting,25.0
+2017,STATE,Madhya Pradesh,Counterfeiting,34.0
+2017,STATE,Maharashtra,Counterfeiting,81.0
+2017,STATE,Manipur,Counterfeiting,1.0
+2017,STATE,Meghalaya,Counterfeiting,2.0
+2017,STATE,Mizoram,Counterfeiting,12.0
+2017,STATE,Nagaland,Counterfeiting,3.0
+2017,STATE,Odisha,Counterfeiting,14.0
+2017,STATE,Punjab,Counterfeiting,33.0
+2017,STATE,Rajasthan,Counterfeiting,50.0
+2017,STATE,Sikkim,Counterfeiting,1.0
+2017,STATE,Tamil Nadu,Counterfeiting,53.0
+2017,STATE,Telangana,Counterfeiting,39.0
+2017,STATE,Tripura,Counterfeiting,0.0
+2017,STATE,Uttar Pradesh,Counterfeiting,180.0
+2017,STATE,Uttarakhand,Counterfeiting,38.0
+2017,STATE,West Bengal,Counterfeiting,141.0
+2017,STATE,A&N Islands,Counterfeiting,0.0
+2017,STATE,Chandigarh,Counterfeiting,0.0
+2017,STATE,D&N Haveli,Counterfeiting,0.0
+2017,STATE,Daman &Diu,Counterfeiting,0.0
+2017,STATE,Delhi UT,Counterfeiting,65.0
+2017,STATE,Lakshadweep,Counterfeiting,0.0
+2017,STATE,Puducherry,Counterfeiting,0.0
+2017,STATE,Andhra Pradesh,Arson,426.0
+2017,STATE,Arunachal Pradesh,Arson,35.0
+2017,STATE,Assam,Arson,571.0
+2017,STATE,Bihar,Arson,375.0
+2017,STATE,Chhattisgarh,Arson,336.0
+2017,STATE,Goa,Arson,34.0
+2017,STATE,Gujarat,Arson,200.0
+2017,STATE,Haryana,Arson,388.0
+2017,STATE,Himachal Pradesh,Arson,99.0
+2017,STATE,Jammu &Kashmir,Arson,183.0
+2017,STATE,Jharkhand,Arson,92.0
+2017,STATE,Karnataka,Arson,409.0
+2017,STATE,Kerala,Arson,405.0
+2017,STATE,Madhya Pradesh,Arson,833.0
+2017,STATE,Maharashtra,Arson,1184.0
+2017,STATE,Manipur,Arson,40.0
+2017,STATE,Meghalaya,Arson,71.0
+2017,STATE,Mizoram,Arson,18.0
+2017,STATE,Nagaland,Arson,6.0
+2017,STATE,Odisha,Arson,604.0
+2017,STATE,Punjab,Arson,86.0
+2017,STATE,Rajasthan,Arson,477.0
+2017,STATE,Sikkim,Arson,8.0
+2017,STATE,Tamil Nadu,Arson,402.0
+2017,STATE,Telangana,Arson,430.0
+2017,STATE,Tripura,Arson,32.0
+2017,STATE,Uttar Pradesh,Arson,604.0
+2017,STATE,Uttarakhand,Arson,16.0
+2017,STATE,West Bengal,Arson,640.0
+2017,STATE,A&N Islands,Arson,4.0
+2017,STATE,Chandigarh,Arson,13.0
+2017,STATE,D&N Haveli,Arson,2.0
+2017,STATE,Daman &Diu,Arson,6.0
+2017,STATE,Delhi UT,Arson,148.0
+2017,STATE,Lakshadweep,Arson,5.0
+2017,STATE,Puducherry,Arson,4.0
+2017,STATE,Andhra Pradesh,Dowry Deaths,152.0
+2017,STATE,Arunachal Pradesh,Dowry Deaths,0.0
+2017,STATE,Assam,Dowry Deaths,171.0
+2017,STATE,Bihar,Dowry Deaths,1081.0
+2017,STATE,Chhattisgarh,Dowry Deaths,74.0
+2017,STATE,Goa,Dowry Deaths,1.0
+2017,STATE,Gujarat,Dowry Deaths,9.0
+2017,STATE,Haryana,Dowry Deaths,245.0
+2017,STATE,Himachal Pradesh,Dowry Deaths,3.0
+2017,STATE,Jammu &Kashmir,Dowry Deaths,8.0
+2017,STATE,Jharkhand,Dowry Deaths,248.0
+2017,STATE,Karnataka,Dowry Deaths,206.0
+2017,STATE,Kerala,Dowry Deaths,12.0
+2017,STATE,Madhya Pradesh,Dowry Deaths,632.0
+2017,STATE,Maharashtra,Dowry Deaths,233.0
+2017,STATE,Manipur,Dowry Deaths,0.0
+2017,STATE,Meghalaya,Dowry Deaths,1.0
+2017,STATE,Mizoram,Dowry Deaths,0.0
+2017,STATE,Nagaland,Dowry Deaths,0.0
+2017,STATE,Odisha,Dowry Deaths,326.0
+2017,STATE,Punjab,Dowry Deaths,68.0
+2017,STATE,Rajasthan,Dowry Deaths,457.0
+2017,STATE,Sikkim,Dowry Deaths,0.0
+2017,STATE,Tamil Nadu,Dowry Deaths,48.0
+2017,STATE,Telangana,Dowry Deaths,251.0
+2017,STATE,Tripura,Dowry Deaths,33.0
+2017,STATE,Uttar Pradesh,Dowry Deaths,2524.0
+2017,STATE,Uttarakhand,Dowry Deaths,60.0
+2017,STATE,West Bengal,Dowry Deaths,499.0
+2017,STATE,A&N Islands,Dowry Deaths,1.0
+2017,STATE,Chandigarh,Dowry Deaths,1.0
+2017,STATE,D&N Haveli,Dowry Deaths,0.0
+2017,STATE,Daman &Diu,Dowry Deaths,0.0
+2017,STATE,Delhi UT,Dowry Deaths,120.0
+2017,STATE,Lakshadweep,Dowry Deaths,0.0
+2017,STATE,Puducherry,Dowry Deaths,2.0
+2018,STATE,Andhra Pradesh,Murder,935.0
+2018,STATE,Arunachal Pradesh,Murder,62.0
+2018,STATE,Assam,Murder,1241.0
+2018,STATE,Bihar,Murder,2934.0
+2018,STATE,Chhattisgarh,Murder,917.0
+2018,STATE,Goa,Murder,29.0
+2018,STATE,Gujarat,Murder,1072.0
+2018,STATE,Haryana,Murder,1104.0
+2018,STATE,Himachal Pradesh,Murder,99.0
+2018,STATE,Jharkhand,Murder,181.0
+2018,STATE,Karnataka,Murder,1712.0
+2018,STATE,Kerala,Murder,1334.0
+2018,STATE,Madhya Pradesh,Murder,292.0
+2018,STATE,Maharashtra,Murder,1879.0
+2018,STATE,Manipur,Murder,2199.0
+2018,STATE,Meghalaya,Murder,52.0
+2018,STATE,Mizoram,Murder,95.0
+2018,STATE,Nagaland,Murder,27.0
+2018,STATE,Odisha,Murder,31.0
+2018,STATE,Punjab,Murder,1378.0
+2018,STATE,Rajasthan,Murder,684.0
+2018,STATE,Sikkim,Murder,1508.0
+2018,STATE,Tamil Nadu,Murder,12.0
+2018,STATE,Telangana,Murder,1569.0
+2018,STATE,Tripura,Murder,786.0
+2018,STATE,Uttar Pradesh,Murder,137.0
+2018,STATE,Uttarakhand,Murder,4018.0
+2018,STATE,West Bengal,Murder,211.0
+2018,STATE,A&N Islands,Murder,1933.0
+2018,STATE,Chandigarh,Murder,11.0
+2018,STATE,D&N Haveli,Murder,20.0
+2018,STATE,Daman & Diu,Murder,7.0
+2018,STATE,Delhi UT,Murder,5.0
+2018,STATE,Jammu & Kashmir,Murder,513.0
+2018,STATE,Lakshadweep,Murder,1.0
+2018,STATE,Puducherry,Murder,29.0
+2018,STATE,Andhra Pradesh,Rape,971.0
+2018,STATE,Arunachal Pradesh,Rape,67.0
+2018,STATE,Assam,Rape,1648.0
+2018,STATE,Bihar,Rape,651.0
+2018,STATE,Chhattisgarh,Rape,2091.0
+2018,STATE,Goa,Rape,61.0
+2018,STATE,Gujarat,Rape,553.0
+2018,STATE,Haryana,Rape,1296.0
+2018,STATE,Himachal Pradesh,Rape,344.0
+2018,STATE,Jharkhand,Rape,320.0
+2018,STATE,Karnataka,Rape,1090.0
+2018,STATE,Kerala,Rape,492.0
+2018,STATE,Madhya Pradesh,Rape,1945.0
+2018,STATE,Maharashtra,Rape,5433.0
+2018,STATE,Manipur,Rape,2142.0
+2018,STATE,Meghalaya,Rape,52.0
+2018,STATE,Mizoram,Rape,87.0
+2018,STATE,Nagaland,Rape,50.0
+2018,STATE,Odisha,Rape,10.0
+2018,STATE,Punjab,Rape,918.0
+2018,STATE,Rajasthan,Rape,831.0
+2018,STATE,Sikkim,Rape,4335.0
+2018,STATE,Tamil Nadu,Rape,16.0
+2018,STATE,Telangana,Rape,331.0
+2018,STATE,Tripura,Rape,606.0
+2018,STATE,Uttar Pradesh,Rape,97.0
+2018,STATE,Uttarakhand,Rape,3946.0
+2018,STATE,West Bengal,Rape,561.0
+2018,STATE,A&N Islands,Rape,1069.0
+2018,STATE,Chandigarh,Rape,30.0
+2018,STATE,D&N Haveli,Rape,86.0
+2018,STATE,Daman & Diu,Rape,7.0
+2018,STATE,Delhi UT,Rape,3.0
+2018,STATE,Jammu & Kashmir,Rape,1215.0
+2018,STATE,Lakshadweep,Rape,2.0
+2018,STATE,Puducherry,Rape,0.0
+2018,STATE,Andhra Pradesh,Robbery,252.0
+2018,STATE,Arunachal Pradesh,Robbery,63.0
+2018,STATE,Assam,Robbery,1501.0
+2018,STATE,Bihar,Robbery,1731.0
+2018,STATE,Chhattisgarh,Robbery,420.0
+2018,STATE,Goa,Robbery,18.0
+2018,STATE,Gujarat,Robbery,1483.0
+2018,STATE,Haryana,Robbery,502.0
+2018,STATE,Himachal Pradesh,Robbery,9.0
+2018,STATE,Jharkhand,Robbery,83.0
+2018,STATE,Karnataka,Robbery,557.0
+2018,STATE,Kerala,Robbery,2024.0
+2018,STATE,Madhya Pradesh,Robbery,867.0
+2018,STATE,Maharashtra,Robbery,1361.0
+2018,STATE,Manipur,Robbery,7430.0
+2018,STATE,Meghalaya,Robbery,6.0
+2018,STATE,Mizoram,Robbery,56.0
+2018,STATE,Nagaland,Robbery,5.0
+2018,STATE,Odisha,Robbery,17.0
+2018,STATE,Punjab,Robbery,2125.0
+2018,STATE,Rajasthan,Robbery,131.0
+2018,STATE,Sikkim,Robbery,1022.0
+2018,STATE,Tamil Nadu,Robbery,8.0
+2018,STATE,Telangana,Robbery,2295.0
+2018,STATE,Tripura,Robbery,576.0
+2018,STATE,Uttar Pradesh,Robbery,25.0
+2018,STATE,Uttarakhand,Robbery,3218.0
+2018,STATE,West Bengal,Robbery,180.0
+2018,STATE,A&N Islands,Robbery,291.0
+2018,STATE,Chandigarh,Robbery,2.0
+2018,STATE,D&N Haveli,Robbery,58.0
+2018,STATE,Daman & Diu,Robbery,1.0
+2018,STATE,Delhi UT,Robbery,3.0
+2018,STATE,Jammu & Kashmir,Robbery,2444.0
+2018,STATE,Lakshadweep,Robbery,0.0
+2018,STATE,Puducherry,Robbery,58.0
+2018,STATE,Andhra Pradesh,Criminal Trespass/Burglary,3302.0
+2018,STATE,Arunachal Pradesh,Criminal Trespass/Burglary,176.0
+2018,STATE,Assam,Criminal Trespass/Burglary,4507.0
+2018,STATE,Bihar,Criminal Trespass/Burglary,4612.0
+2018,STATE,Chhattisgarh,Criminal Trespass/Burglary,3469.0
+2018,STATE,Goa,Criminal Trespass/Burglary,144.0
+2018,STATE,Gujarat,Criminal Trespass/Burglary,4102.0
+2018,STATE,Haryana,Criminal Trespass/Burglary,7771.0
+2018,STATE,Himachal Pradesh,Criminal Trespass/Burglary,637.0
+2018,STATE,Jharkhand,Criminal Trespass/Burglary,1331.0
+2018,STATE,Karnataka,Criminal Trespass/Burglary,1714.0
+2018,STATE,Kerala,Criminal Trespass/Burglary,5565.0
+2018,STATE,Madhya Pradesh,Criminal Trespass/Burglary,2389.0
+2018,STATE,Maharashtra,Criminal Trespass/Burglary,9951.0
+2018,STATE,Manipur,Criminal Trespass/Burglary,14913.0
+2018,STATE,Meghalaya,Criminal Trespass/Burglary,71.0
+2018,STATE,Mizoram,Criminal Trespass/Burglary,270.0
+2018,STATE,Nagaland,Criminal Trespass/Burglary,459.0
+2018,STATE,Odisha,Criminal Trespass/Burglary,79.0
+2018,STATE,Punjab,Criminal Trespass/Burglary,3713.0
+2018,STATE,Rajasthan,Criminal Trespass/Burglary,3047.0
+2018,STATE,Sikkim,Criminal Trespass/Burglary,5196.0
+2018,STATE,Tamil Nadu,Criminal Trespass/Burglary,77.0
+2018,STATE,Telangana,Criminal Trespass/Burglary,4516.0
+2018,STATE,Tripura,Criminal Trespass/Burglary,4272.0
+2018,STATE,Uttar Pradesh,Criminal Trespass/Burglary,209.0
+2018,STATE,Uttarakhand,Criminal Trespass/Burglary,8320.0
+2018,STATE,West Bengal,Criminal Trespass/Burglary,385.0
+2018,STATE,A&N Islands,Criminal Trespass/Burglary,217.0
+2018,STATE,Chandigarh,Criminal Trespass/Burglary,62.0
+2018,STATE,D&N Haveli,Criminal Trespass/Burglary,194.0
+2018,STATE,Daman & Diu,Criminal Trespass/Burglary,21.0
+2018,STATE,Delhi UT,Criminal Trespass/Burglary,28.0
+2018,STATE,Jammu & Kashmir,Criminal Trespass/Burglary,4147.0
+2018,STATE,Lakshadweep,Criminal Trespass/Burglary,0.0
+2018,STATE,Puducherry,Criminal Trespass/Burglary,74.0
+2018,STATE,Andhra Pradesh,Criminal Breach of Trust,652.0
+2018,STATE,Arunachal Pradesh,Criminal Breach of Trust,30.0
+2018,STATE,Assam,Criminal Breach of Trust,2295.0
+2018,STATE,Bihar,Criminal Breach of Trust,803.0
+2018,STATE,Chhattisgarh,Criminal Breach of Trust,158.0
+2018,STATE,Goa,Criminal Breach of Trust,52.0
+2018,STATE,Gujarat,Criminal Breach of Trust,820.0
+2018,STATE,Haryana,Criminal Breach of Trust,1614.0
+2018,STATE,Himachal Pradesh,Criminal Breach of Trust,120.0
+2018,STATE,Jharkhand,Criminal Breach of Trust,65.0
+2018,STATE,Karnataka,Criminal Breach of Trust,353.0
+2018,STATE,Kerala,Criminal Breach of Trust,492.0
+2018,STATE,Madhya Pradesh,Criminal Breach of Trust,289.0
+2018,STATE,Maharashtra,Criminal Breach of Trust,489.0
+2018,STATE,Manipur,Criminal Breach of Trust,2280.0
+2018,STATE,Meghalaya,Criminal Breach of Trust,24.0
+2018,STATE,Mizoram,Criminal Breach of Trust,27.0
+2018,STATE,Nagaland,Criminal Breach of Trust,17.0
+2018,STATE,Odisha,Criminal Breach of Trust,18.0
+2018,STATE,Punjab,Criminal Breach of Trust,369.0
+2018,STATE,Rajasthan,Criminal Breach of Trust,325.0
+2018,STATE,Sikkim,Criminal Breach of Trust,387.0
+2018,STATE,Tamil Nadu,Criminal Breach of Trust,6.0
+2018,STATE,Telangana,Criminal Breach of Trust,138.0
+2018,STATE,Tripura,Criminal Breach of Trust,554.0
+2018,STATE,Uttar Pradesh,Criminal Breach of Trust,18.0
+2018,STATE,Uttarakhand,Criminal Breach of Trust,6033.0
+2018,STATE,West Bengal,Criminal Breach of Trust,116.0
+2018,STATE,A&N Islands,Criminal Breach of Trust,1539.0
+2018,STATE,Chandigarh,Criminal Breach of Trust,5.0
+2018,STATE,D&N Haveli,Criminal Breach of Trust,14.0
+2018,STATE,Daman & Diu,Criminal Breach of Trust,8.0
+2018,STATE,Delhi UT,Criminal Breach of Trust,4.0
+2018,STATE,Jammu & Kashmir,Criminal Breach of Trust,338.0
+2018,STATE,Lakshadweep,Criminal Breach of Trust,0.0
+2018,STATE,Puducherry,Criminal Breach of Trust,4.0
+2018,STATE,Andhra Pradesh,Cheating,4684.0
+2018,STATE,Arunachal Pradesh,Cheating,74.0
+2018,STATE,Assam,Cheating,4703.0
+2018,STATE,Bihar,Cheating,5588.0
+2018,STATE,Chhattisgarh,Cheating,1120.0
+2018,STATE,Goa,Cheating,104.0
+2018,STATE,Gujarat,Cheating,2435.0
+2018,STATE,Haryana,Cheating,1962.0
+2018,STATE,Himachal Pradesh,Cheating,305.0
+2018,STATE,Jharkhand,Cheating,341.0
+2018,STATE,Karnataka,Cheating,3003.0
+2018,STATE,Kerala,Cheating,5592.0
+2018,STATE,Madhya Pradesh,Cheating,4643.0
+2018,STATE,Maharashtra,Cheating,1319.0
+2018,STATE,Manipur,Cheating,9215.0
+2018,STATE,Meghalaya,Cheating,88.0
+2018,STATE,Mizoram,Cheating,195.0
+2018,STATE,Nagaland,Cheating,32.0
+2018,STATE,Odisha,Cheating,41.0
+2018,STATE,Punjab,Cheating,2778.0
+2018,STATE,Rajasthan,Cheating,3636.0
+2018,STATE,Sikkim,Cheating,13474.0
+2018,STATE,Tamil Nadu,Cheating,19.0
+2018,STATE,Telangana,Cheating,3066.0
+2018,STATE,Tripura,Cheating,8681.0
+2018,STATE,Uttar Pradesh,Cheating,94.0
+2018,STATE,Uttarakhand,Cheating,9347.0
+2018,STATE,West Bengal,Cheating,265.0
+2018,STATE,A&N Islands,Cheating,6808.0
+2018,STATE,Chandigarh,Cheating,17.0
+2018,STATE,D&N Haveli,Cheating,145.0
+2018,STATE,Daman & Diu,Cheating,18.0
+2018,STATE,Delhi UT,Cheating,17.0
+2018,STATE,Jammu & Kashmir,Cheating,2800.0
+2018,STATE,Lakshadweep,Cheating,0.0
+2018,STATE,Puducherry,Cheating,43.0
+2018,STATE,Andhra Pradesh,Forgery,376.0
+2018,STATE,Arunachal Pradesh,Forgery,13.0
+2018,STATE,Assam,Forgery,701.0
+2018,STATE,Bihar,Forgery,2070.0
+2018,STATE,Chhattisgarh,Forgery,55.0
+2018,STATE,Goa,Forgery,16.0
+2018,STATE,Gujarat,Forgery,380.0
+2018,STATE,Haryana,Forgery,646.0
+2018,STATE,Himachal Pradesh,Forgery,54.0
+2018,STATE,Jharkhand,Forgery,198.0
+2018,STATE,Karnataka,Forgery,414.0
+2018,STATE,Kerala,Forgery,352.0
+2018,STATE,Madhya Pradesh,Forgery,321.0
+2018,STATE,Maharashtra,Forgery,264.0
+2018,STATE,Manipur,Forgery,921.0
+2018,STATE,Meghalaya,Forgery,19.0
+2018,STATE,Mizoram,Forgery,29.0
+2018,STATE,Nagaland,Forgery,14.0
+2018,STATE,Odisha,Forgery,20.0
+2018,STATE,Punjab,Forgery,2.0
+2018,STATE,Rajasthan,Forgery,115.0
+2018,STATE,Sikkim,Forgery,3686.0
+2018,STATE,Tamil Nadu,Forgery,8.0
+2018,STATE,Telangana,Forgery,316.0
+2018,STATE,Tripura,Forgery,595.0
+2018,STATE,Uttar Pradesh,Forgery,34.0
+2018,STATE,Uttarakhand,Forgery,3530.0
+2018,STATE,West Bengal,Forgery,83.0
+2018,STATE,A&N Islands,Forgery,934.0
+2018,STATE,Chandigarh,Forgery,2.0
+2018,STATE,D&N Haveli,Forgery,1.0
+2018,STATE,Daman & Diu,Forgery,0.0
+2018,STATE,Delhi UT,Forgery,2.0
+2018,STATE,Jammu & Kashmir,Forgery,397.0
+2018,STATE,Lakshadweep,Forgery,0.0
+2018,STATE,Puducherry,Forgery,21.0
+2018,STATE,Andhra Pradesh,Counterfeiting,46.0
+2018,STATE,Arunachal Pradesh,Counterfeiting,2.0
+2018,STATE,Assam,Counterfeiting,99.0
+2018,STATE,Bihar,Counterfeiting,33.0
+2018,STATE,Chhattisgarh,Counterfeiting,32.0
+2018,STATE,Goa,Counterfeiting,0.0
+2018,STATE,Gujarat,Counterfeiting,70.0
+2018,STATE,Haryana,Counterfeiting,8.0
+2018,STATE,Himachal Pradesh,Counterfeiting,3.0
+2018,STATE,Jharkhand,Counterfeiting,9.0
+2018,STATE,Karnataka,Counterfeiting,9.0
+2018,STATE,Kerala,Counterfeiting,32.0
+2018,STATE,Madhya Pradesh,Counterfeiting,43.0
+2018,STATE,Maharashtra,Counterfeiting,23.0
+2018,STATE,Manipur,Counterfeiting,68.0
+2018,STATE,Meghalaya,Counterfeiting,2.0
+2018,STATE,Mizoram,Counterfeiting,0.0
+2018,STATE,Nagaland,Counterfeiting,4.0
+2018,STATE,Odisha,Counterfeiting,4.0
+2018,STATE,Punjab,Counterfeiting,22.0
+2018,STATE,Rajasthan,Counterfeiting,27.0
+2018,STATE,Sikkim,Counterfeiting,67.0
+2018,STATE,Tamil Nadu,Counterfeiting,0.0
+2018,STATE,Telangana,Counterfeiting,75.0
+2018,STATE,Tripura,Counterfeiting,24.0
+2018,STATE,Uttar Pradesh,Counterfeiting,2.0
+2018,STATE,Uttarakhand,Counterfeiting,237.0
+2018,STATE,West Bengal,Counterfeiting,75.0
+2018,STATE,A&N Islands,Counterfeiting,208.0
+2018,STATE,Chandigarh,Counterfeiting,0.0
+2018,STATE,D&N Haveli,Counterfeiting,1.0
+2018,STATE,Daman & Diu,Counterfeiting,0.0
+2018,STATE,Delhi UT,Counterfeiting,0.0
+2018,STATE,Jammu & Kashmir,Counterfeiting,41.0
+2018,STATE,Lakshadweep,Counterfeiting,0.0
+2018,STATE,Puducherry,Counterfeiting,0.0
+2018,STATE,Andhra Pradesh,Arson,468.0
+2018,STATE,Arunachal Pradesh,Arson,26.0
+2018,STATE,Assam,Arson,615.0
+2018,STATE,Bihar,Arson,399.0
+2018,STATE,Chhattisgarh,Arson,348.0
+2018,STATE,Goa,Arson,19.0
+2018,STATE,Gujarat,Arson,278.0
+2018,STATE,Haryana,Arson,275.0
+2018,STATE,Himachal Pradesh,Arson,104.0
+2018,STATE,Jharkhand,Arson,192.0
+2018,STATE,Karnataka,Arson,167.0
+2018,STATE,Kerala,Arson,338.0
+2018,STATE,Madhya Pradesh,Arson,341.0
+2018,STATE,Maharashtra,Arson,721.0
+2018,STATE,Manipur,Arson,1312.0
+2018,STATE,Meghalaya,Arson,27.0
+2018,STATE,Mizoram,Arson,59.0
+2018,STATE,Nagaland,Arson,14.0
+2018,STATE,Odisha,Arson,5.0
+2018,STATE,Punjab,Arson,555.0
+2018,STATE,Rajasthan,Arson,80.0
+2018,STATE,Sikkim,Arson,438.0
+2018,STATE,Tamil Nadu,Arson,13.0
+2018,STATE,Telangana,Arson,434.0
+2018,STATE,Tripura,Arson,512.0
+2018,STATE,Uttar Pradesh,Arson,119.0
+2018,STATE,Uttarakhand,Arson,726.0
+2018,STATE,West Bengal,Arson,10.0
+2018,STATE,A&N Islands,Arson,511.0
+2018,STATE,Chandigarh,Arson,4.0
+2018,STATE,D&N Haveli,Arson,14.0
+2018,STATE,Daman & Diu,Arson,1.0
+2018,STATE,Delhi UT,Arson,1.0
+2018,STATE,Jammu & Kashmir,Arson,126.0
+2018,STATE,Lakshadweep,Arson,0.0
+2018,STATE,Puducherry,Arson,0.0
+2019,STATE,Andhra Pradesh,Murder,870.0
+2019,STATE,Arunachal Pradesh,Murder,60.0
+2019,STATE,Assam,Murder,1235.0
+2019,STATE,Bihar,Murder,3138.0
+2019,STATE,Chhattisgarh,Murder,913.0
+2019,STATE,Goa,Murder,33.0
+2019,STATE,Gujarat,Murder,993.0
+2019,STATE,Haryana,Murder,1137.0
+2019,STATE,Himachal Pradesh,Murder,70.0
+2019,STATE,Jharkhand,Murder,119.0
+2019,STATE,Karnataka,Murder,1626.0
+2019,STATE,Kerala,Murder,1314.0
+2019,STATE,Madhya Pradesh,Murder,323.0
+2019,STATE,Maharashtra,Murder,1795.0
+2019,STATE,Manipur,Murder,2142.0
+2019,STATE,Meghalaya,Murder,56.0
+2019,STATE,Mizoram,Murder,68.0
+2019,STATE,Nagaland,Murder,22.0
+2019,STATE,Odisha,Murder,25.0
+2019,STATE,Punjab,Murder,1356.0
+2019,STATE,Rajasthan,Murder,679.0
+2019,STATE,Sikkim,Murder,1659.0
+2019,STATE,Tamil Nadu,Murder,17.0
+2019,STATE,Telangana,Murder,1745.0
+2019,STATE,Tripura,Murder,839.0
+2019,STATE,Uttar Pradesh,Murder,144.0
+2019,STATE,Uttarakhand,Murder,3806.0
+2019,STATE,West Bengal,Murder,199.0
+2019,STATE,A&N Islands,Murder,1933.0
+2019,STATE,Chandigarh,Murder,13.0
+2019,STATE,D&N Haveli,Murder,26.0
+2019,STATE,Daman & Diu,Murder,7.0
+2019,STATE,Delhi UT,Murder,6.0
+2019,STATE,Jammu & Kashmir,Murder,521.0
+2019,STATE,Lakshadweep,Murder,0.0
+2019,STATE,Puducherry,Murder,29.0
+2019,STATE,Andhra Pradesh,Kidnapping & Abduction,902.0
+2019,STATE,Arunachal Pradesh,Kidnapping & Abduction,117.0
+2019,STATE,Assam,Kidnapping & Abduction,9432.0
+2019,STATE,Bihar,Kidnapping & Abduction,10707.0
+2019,STATE,Chhattisgarh,Kidnapping & Abduction,2638.0
+2019,STATE,Goa,Kidnapping & Abduction,71.0
+2019,STATE,Gujarat,Kidnapping & Abduction,1813.0
+2019,STATE,Haryana,Kidnapping & Abduction,4023.0
+2019,STATE,Himachal Pradesh,Kidnapping & Abduction,455.0
+2019,STATE,Jharkhand,Kidnapping & Abduction,961.0
+2019,STATE,Karnataka,Kidnapping & Abduction,1814.0
+2019,STATE,Kerala,Kidnapping & Abduction,3080.0
+2019,STATE,Madhya Pradesh,Kidnapping & Abduction,386.0
+2019,STATE,Maharashtra,Kidnapping & Abduction,9812.0
+2019,STATE,Manipur,Kidnapping & Abduction,11755.0
+2019,STATE,Meghalaya,Kidnapping & Abduction,129.0
+2019,STATE,Mizoram,Kidnapping & Abduction,130.0
+2019,STATE,Nagaland,Kidnapping & Abduction,5.0
+2019,STATE,Odisha,Kidnapping & Abduction,64.0
+2019,STATE,Punjab,Kidnapping & Abduction,4748.0
+2019,STATE,Rajasthan,Kidnapping & Abduction,1798.0
+2019,STATE,Sikkim,Kidnapping & Abduction,8058.0
+2019,STATE,Tamil Nadu,Kidnapping & Abduction,51.0
+2019,STATE,Telangana,Kidnapping & Abduction,898.0
+2019,STATE,Tripura,Kidnapping & Abduction,2127.0
+2019,STATE,Uttar Pradesh,Kidnapping & Abduction,166.0
+2019,STATE,Uttarakhand,Kidnapping & Abduction,16590.0
+2019,STATE,West Bengal,Kidnapping & Abduction,967.0
+2019,STATE,A&N Islands,Kidnapping & Abduction,5191.0
+2019,STATE,Chandigarh,Kidnapping & Abduction,27.0
+2019,STATE,D&N Haveli,Kidnapping & Abduction,177.0
+2019,STATE,Daman & Diu,Kidnapping & Abduction,9.0
+2019,STATE,Delhi UT,Kidnapping & Abduction,26.0
+2019,STATE,Jammu & Kashmir,Kidnapping & Abduction,5901.0
+2019,STATE,Lakshadweep,Kidnapping & Abduction,0.0
+2019,STATE,Puducherry,Kidnapping & Abduction,9.0
+2019,STATE,Andhra Pradesh,Theft,11301.0
+2019,STATE,Arunachal Pradesh,Theft,489.0
+2019,STATE,Assam,Theft,16478.0
+2019,STATE,Bihar,Theft,34971.0
+2019,STATE,Chhattisgarh,Theft,7110.0
+2019,STATE,Goa,Theft,515.0
+2019,STATE,Gujarat,Theft,14282.0
+2019,STATE,Haryana,Theft,25792.0
+2019,STATE,Himachal Pradesh,Theft,477.0
+2019,STATE,Jharkhand,Theft,1923.0
+2019,STATE,Karnataka,Theft,10441.0
+2019,STATE,Kerala,Theft,18840.0
+2019,STATE,Madhya Pradesh,Theft,3401.0
+2019,STATE,Maharashtra,Theft,29270.0
+2019,STATE,Manipur,Theft,96517.0
+2019,STATE,Meghalaya,Theft,877.0
+2019,STATE,Mizoram,Theft,752.0
+2019,STATE,Nagaland,Theft,1057.0
+2019,STATE,Odisha,Theft,378.0
+2019,STATE,Punjab,Theft,10766.0
+2019,STATE,Rajasthan,Theft,7562.0
+2019,STATE,Sikkim,Theft,40815.0
+2019,STATE,Tamil Nadu,Theft,32.0
+2019,STATE,Telangana,Theft,15684.0
+2019,STATE,Tripura,Theft,12477.0
+2019,STATE,Uttar Pradesh,Theft,502.0
+2019,STATE,Uttarakhand,Theft,50197.0
+2019,STATE,West Bengal,Theft,1830.0
+2019,STATE,A&N Islands,Theft,13665.0
+2019,STATE,Chandigarh,Theft,32.0
+2019,STATE,D&N Haveli,Theft,908.0
+2019,STATE,Daman & Diu,Theft,23.0
+2019,STATE,Delhi UT,Theft,64.0
+2019,STATE,Jammu & Kashmir,Theft,245985.0
+2019,STATE,Lakshadweep,Theft,19.0
+2019,STATE,Puducherry,Theft,484.0
+2019,STATE,Andhra Pradesh,Riots,492.0
+2019,STATE,Arunachal Pradesh,Riots,60.0
+2019,STATE,Assam,Riots,1033.0
+2019,STATE,Bihar,Riots,7262.0
+2019,STATE,Chhattisgarh,Riots,615.0
+2019,STATE,Goa,Riots,103.0
+2019,STATE,Gujarat,Riots,1353.0
+2019,STATE,Haryana,Riots,2268.0
+2019,STATE,Himachal Pradesh,Riots,372.0
+2019,STATE,Jharkhand,Riots,1022.0
+2019,STATE,Karnataka,Riots,2207.0
+2019,STATE,Kerala,Riots,4107.0
+2019,STATE,Madhya Pradesh,Riots,3514.0
+2019,STATE,Maharashtra,Riots,1110.0
+2019,STATE,Manipur,Riots,7518.0
+2019,STATE,Meghalaya,Riots,69.0
+2019,STATE,Mizoram,Riots,0.0
+2019,STATE,Nagaland,Riots,2.0
+2019,STATE,Odisha,Riots,1.0
+2019,STATE,Punjab,Riots,1993.0
+2019,STATE,Rajasthan,Riots,0.0
+2019,STATE,Sikkim,Riots,392.0
+2019,STATE,Tamil Nadu,Riots,34.0
+2019,STATE,Telangana,Riots,1722.0
+2019,STATE,Tripura,Riots,715.0
+2019,STATE,Uttar Pradesh,Riots,171.0
+2019,STATE,Uttarakhand,Riots,5714.0
+2019,STATE,West Bengal,Riots,521.0
+2019,STATE,A&N Islands,Riots,1728.0
+2019,STATE,Chandigarh,Riots,3.0
+2019,STATE,D&N Haveli,Riots,46.0
+2019,STATE,Daman & Diu,Riots,11.0
+2019,STATE,Delhi UT,Riots,1.0
+2019,STATE,Jammu & Kashmir,Riots,23.0
+2019,STATE,Lakshadweep,Riots,12.0
+2019,STATE,Puducherry,Riots,15.0
+2019,STATE,Andhra Pradesh,Criminal Breach of Trust,932.0
+2019,STATE,Arunachal Pradesh,Criminal Breach of Trust,18.0
+2019,STATE,Assam,Criminal Breach of Trust,2570.0
+2019,STATE,Bihar,Criminal Breach of Trust,1103.0
+2019,STATE,Chhattisgarh,Criminal Breach of Trust,148.0
+2019,STATE,Goa,Criminal Breach of Trust,31.0
+2019,STATE,Gujarat,Criminal Breach of Trust,517.0
+2019,STATE,Haryana,Criminal Breach of Trust,1563.0
+2019,STATE,Himachal Pradesh,Criminal Breach of Trust,149.0
+2019,STATE,Jharkhand,Criminal Breach of Trust,42.0
+2019,STATE,Karnataka,Criminal Breach of Trust,351.0
+2019,STATE,Kerala,Criminal Breach of Trust,443.0
+2019,STATE,Madhya Pradesh,Criminal Breach of Trust,204.0
+2019,STATE,Maharashtra,Criminal Breach of Trust,612.0
+2019,STATE,Manipur,Criminal Breach of Trust,2218.0
+2019,STATE,Meghalaya,Criminal Breach of Trust,18.0
+2019,STATE,Mizoram,Criminal Breach of Trust,69.0
+2019,STATE,Nagaland,Criminal Breach of Trust,34.0
+2019,STATE,Odisha,Criminal Breach of Trust,27.0
+2019,STATE,Punjab,Criminal Breach of Trust,508.0
+2019,STATE,Rajasthan,Criminal Breach of Trust,289.0
+2019,STATE,Sikkim,Criminal Breach of Trust,487.0
+2019,STATE,Tamil Nadu,Criminal Breach of Trust,4.0
+2019,STATE,Telangana,Criminal Breach of Trust,154.0
+2019,STATE,Tripura,Criminal Breach of Trust,669.0
+2019,STATE,Uttar Pradesh,Criminal Breach of Trust,42.0
+2019,STATE,Uttarakhand,Criminal Breach of Trust,5590.0
+2019,STATE,West Bengal,Criminal Breach of Trust,158.0
+2019,STATE,A&N Islands,Criminal Breach of Trust,1539.0
+2019,STATE,Chandigarh,Criminal Breach of Trust,6.0
+2019,STATE,D&N Haveli,Criminal Breach of Trust,10.0
+2019,STATE,Daman & Diu,Criminal Breach of Trust,3.0
+2019,STATE,Delhi UT,Criminal Breach of Trust,6.0
+2019,STATE,Jammu & Kashmir,Criminal Breach of Trust,315.0
+2019,STATE,Lakshadweep,Criminal Breach of Trust,0.0
+2019,STATE,Puducherry,Criminal Breach of Trust,4.0
+2019,STATE,Andhra Pradesh,Cheating,5720.0
+2019,STATE,Arunachal Pradesh,Cheating,99.0
+2019,STATE,Assam,Cheating,5887.0
+2019,STATE,Bihar,Cheating,5569.0
+2019,STATE,Chhattisgarh,Cheating,975.0
+2019,STATE,Goa,Cheating,89.0
+2019,STATE,Gujarat,Cheating,2658.0
+2019,STATE,Haryana,Cheating,2250.0
+2019,STATE,Himachal Pradesh,Cheating,324.0
+2019,STATE,Jharkhand,Cheating,290.0
+2019,STATE,Karnataka,Cheating,2316.0
+2019,STATE,Kerala,Cheating,5254.0
+2019,STATE,Madhya Pradesh,Cheating,5731.0
+2019,STATE,Maharashtra,Cheating,1564.0
+2019,STATE,Manipur,Cheating,10236.0
+2019,STATE,Meghalaya,Cheating,101.0
+2019,STATE,Mizoram,Cheating,192.0
+2019,STATE,Nagaland,Cheating,65.0
+2019,STATE,Odisha,Cheating,39.0
+2019,STATE,Punjab,Cheating,3756.0
+2019,STATE,Rajasthan,Cheating,3273.0
+2019,STATE,Sikkim,Cheating,17160.0
+2019,STATE,Tamil Nadu,Cheating,25.0
+2019,STATE,Telangana,Cheating,2789.0
+2019,STATE,Tripura,Cheating,9233.0
+2019,STATE,Uttar Pradesh,Cheating,168.0
+2019,STATE,Uttarakhand,Cheating,8299.0
+2019,STATE,West Bengal,Cheating,216.0
+2019,STATE,A&N Islands,Cheating,6808.0
+2019,STATE,Chandigarh,Cheating,8.0
+2019,STATE,D&N Haveli,Cheating,112.0
+2019,STATE,Daman & Diu,Cheating,19.0
+2019,STATE,Delhi UT,Cheating,18.0
+2019,STATE,Jammu & Kashmir,Cheating,3038.0
+2019,STATE,Lakshadweep,Cheating,0.0
+2019,STATE,Puducherry,Cheating,51.0
+2019,STATE,Andhra Pradesh,Forgery,336.0
+2019,STATE,Arunachal Pradesh,Forgery,16.0
+2019,STATE,Assam,Forgery,901.0
+2019,STATE,Bihar,Forgery,1195.0
+2019,STATE,Chhattisgarh,Forgery,107.0
+2019,STATE,Goa,Forgery,5.0
+2019,STATE,Gujarat,Forgery,284.0
+2019,STATE,Haryana,Forgery,581.0
+2019,STATE,Himachal Pradesh,Forgery,39.0
+2019,STATE,Jharkhand,Forgery,211.0
+2019,STATE,Karnataka,Forgery,805.0
+2019,STATE,Kerala,Forgery,404.0
+2019,STATE,Madhya Pradesh,Forgery,372.0
+2019,STATE,Maharashtra,Forgery,323.0
+2019,STATE,Manipur,Forgery,793.0
+2019,STATE,Meghalaya,Forgery,13.0
+2019,STATE,Mizoram,Forgery,35.0
+2019,STATE,Nagaland,Forgery,26.0
+2019,STATE,Odisha,Forgery,21.0
+2019,STATE,Punjab,Forgery,2.0
+2019,STATE,Rajasthan,Forgery,44.0
+2019,STATE,Sikkim,Forgery,4031.0
+2019,STATE,Tamil Nadu,Forgery,3.0
+2019,STATE,Telangana,Forgery,130.0
+2019,STATE,Tripura,Forgery,655.0
+2019,STATE,Uttar Pradesh,Forgery,36.0
+2019,STATE,Uttarakhand,Forgery,3336.0
+2019,STATE,West Bengal,Forgery,102.0
+2019,STATE,A&N Islands,Forgery,934.0
+2019,STATE,Chandigarh,Forgery,4.0
+2019,STATE,D&N Haveli,Forgery,3.0
+2019,STATE,Daman & Diu,Forgery,3.0
+2019,STATE,Delhi UT,Forgery,2.0
+2019,STATE,Jammu & Kashmir,Forgery,442.0
+2019,STATE,Lakshadweep,Forgery,0.0
+2019,STATE,Puducherry,Forgery,0.0
+2019,STATE,Andhra Pradesh,Counterfeiting,54.0
+2019,STATE,Arunachal Pradesh,Counterfeiting,0.0
+2019,STATE,Assam,Counterfeiting,82.0
+2019,STATE,Bihar,Counterfeiting,28.0
+2019,STATE,Chhattisgarh,Counterfeiting,13.0
+2019,STATE,Goa,Counterfeiting,3.0
+2019,STATE,Gujarat,Counterfeiting,84.0
+2019,STATE,Haryana,Counterfeiting,23.0
+2019,STATE,Himachal Pradesh,Counterfeiting,4.0
+2019,STATE,Jharkhand,Counterfeiting,5.0
+2019,STATE,Karnataka,Counterfeiting,3.0
+2019,STATE,Kerala,Counterfeiting,31.0
+2019,STATE,Madhya Pradesh,Counterfeiting,33.0
+2019,STATE,Maharashtra,Counterfeiting,22.0
+2019,STATE,Manipur,Counterfeiting,76.0
+2019,STATE,Meghalaya,Counterfeiting,0.0
+2019,STATE,Mizoram,Counterfeiting,2.0
+2019,STATE,Nagaland,Counterfeiting,5.0
+2019,STATE,Odisha,Counterfeiting,0.0
+2019,STATE,Punjab,Counterfeiting,14.0
+2019,STATE,Rajasthan,Counterfeiting,25.0
+2019,STATE,Sikkim,Counterfeiting,93.0
+2019,STATE,Tamil Nadu,Counterfeiting,1.0
+2019,STATE,Telangana,Counterfeiting,69.0
+2019,STATE,Tripura,Counterfeiting,24.0
+2019,STATE,Uttar Pradesh,Counterfeiting,3.0
+2019,STATE,Uttarakhand,Counterfeiting,82.0
+2019,STATE,West Bengal,Counterfeiting,10.0
+2019,STATE,A&N Islands,Counterfeiting,208.0
+2019,STATE,Chandigarh,Counterfeiting,0.0
+2019,STATE,D&N Haveli,Counterfeiting,0.0
+2019,STATE,Daman & Diu,Counterfeiting,1.0
+2019,STATE,Delhi UT,Counterfeiting,0.0
+2019,STATE,Jammu & Kashmir,Counterfeiting,41.0
+2019,STATE,Lakshadweep,Counterfeiting,0.0
+2019,STATE,Puducherry,Counterfeiting,1.0
+2019,STATE,Andhra Pradesh,Arson,473.0
+2019,STATE,Arunachal Pradesh,Arson,59.0
+2019,STATE,Assam,Arson,627.0
+2019,STATE,Bihar,Arson,271.0
+2019,STATE,Chhattisgarh,Arson,291.0
+2019,STATE,Goa,Arson,10.0
+2019,STATE,Gujarat,Arson,180.0
+2019,STATE,Haryana,Arson,293.0
+2019,STATE,Himachal Pradesh,Arson,65.0
+2019,STATE,Jharkhand,Arson,177.0
+2019,STATE,Karnataka,Arson,106.0
+2019,STATE,Kerala,Arson,284.0
+2019,STATE,Madhya Pradesh,Arson,389.0
+2019,STATE,Maharashtra,Arson,703.0
+2019,STATE,Manipur,Arson,1150.0
+2019,STATE,Meghalaya,Arson,28.0
+2019,STATE,Mizoram,Arson,75.0
+2019,STATE,Nagaland,Arson,20.0
+2019,STATE,Odisha,Arson,2.0
+2019,STATE,Punjab,Arson,552.0
+2019,STATE,Rajasthan,Arson,80.0
+2019,STATE,Sikkim,Arson,439.0
+2019,STATE,Tamil Nadu,Arson,14.0
+2019,STATE,Telangana,Arson,395.0
+2019,STATE,Tripura,Arson,419.0
+2019,STATE,Uttar Pradesh,Arson,77.0
+2019,STATE,Uttarakhand,Arson,617.0
+2019,STATE,West Bengal,Arson,6.0
+2019,STATE,A&N Islands,Arson,511.0
+2019,STATE,Chandigarh,Arson,5.0
+2019,STATE,D&N Haveli,Arson,4.0
+2019,STATE,Daman & Diu,Arson,1.0
+2019,STATE,Delhi UT,Arson,1.0
+2019,STATE,Jammu & Kashmir,Arson,89.0
+2019,STATE,Lakshadweep,Arson,1.0
+2019,STATE,Puducherry,Arson,6.0
+2019,STATE,Andhra Pradesh,Dowry Deaths,112.0
+2019,STATE,Arunachal Pradesh,Dowry Deaths,1.0
+2019,STATE,Assam,Dowry Deaths,156.0
+2019,STATE,Bihar,Dowry Deaths,1120.0
+2019,STATE,Chhattisgarh,Dowry Deaths,76.0
+2019,STATE,Goa,Dowry Deaths,1.0
+2019,STATE,Gujarat,Dowry Deaths,9.0
+2019,STATE,Haryana,Dowry Deaths,248.0
+2019,STATE,Himachal Pradesh,Dowry Deaths,4.0
+2019,STATE,Jharkhand,Dowry Deaths,8.0
+2019,STATE,Karnataka,Dowry Deaths,299.0
+2019,STATE,Kerala,Dowry Deaths,194.0
+2019,STATE,Madhya Pradesh,Dowry Deaths,8.0
+2019,STATE,Maharashtra,Dowry Deaths,550.0
+2019,STATE,Manipur,Dowry Deaths,196.0
+2019,STATE,Meghalaya,Dowry Deaths,0.0
+2019,STATE,Mizoram,Dowry Deaths,3.0
+2019,STATE,Nagaland,Dowry Deaths,0.0
+2019,STATE,Odisha,Dowry Deaths,0.0
+2019,STATE,Punjab,Dowry Deaths,342.0
+2019,STATE,Rajasthan,Dowry Deaths,69.0
+2019,STATE,Sikkim,Dowry Deaths,452.0
+2019,STATE,Tamil Nadu,Dowry Deaths,0.0
+2019,STATE,Telangana,Dowry Deaths,28.0
+2019,STATE,Tripura,Dowry Deaths,163.0
+2019,STATE,Uttar Pradesh,Dowry Deaths,38.0
+2019,STATE,Uttarakhand,Dowry Deaths,2410.0
+2019,STATE,West Bengal,Dowry Deaths,57.0
+2019,STATE,A&N Islands,Dowry Deaths,444.0
+2019,STATE,Chandigarh,Dowry Deaths,0.0
+2019,STATE,D&N Haveli,Dowry Deaths,6.0
+2019,STATE,Daman & Diu,Dowry Deaths,3.0
+2019,STATE,Delhi UT,Dowry Deaths,2.0
+2019,STATE,Jammu & Kashmir,Dowry Deaths,116.0
+2019,STATE,Lakshadweep,Dowry Deaths,0.0
+2019,STATE,Puducherry,Dowry Deaths,0.0
+2020,STATE,AndhraPradesh,Murder,853.0
+2020,STATE,ArunachalPradesh,Murder,45.0
+2020,STATE,Assam,Murder,1131.0
+2020,STATE,Bihar,Murder,3150.0
+2020,STATE,Chhattisgarh,Murder,972.0
+2020,STATE,Goa,Murder,34.0
+2020,STATE,Gujarat,Murder,982.0
+2020,STATE,Haryana,Murder,1143.0
+2020,STATE,HimachalPradesh,Murder,91.0
+2020,STATE,Jharkhand,Murder,1592.0
+2020,STATE,Karnataka,Murder,1331.0
+2020,STATE,Kerala,Murder,306.0
+2020,STATE,MadhyaPradesh,Murder,2101.0
+2020,STATE,Maharashtra,Murder,2163.0
+2020,STATE,Manipur,Murder,46.0
+2020,STATE,Meghalaya,Murder,79.0
+2020,STATE,Mizoram,Murder,28.0
+2020,STATE,Nagaland,Murder,25.0
+2020,STATE,Odisha,Murder,1470.0
+2020,STATE,Punjab,Murder,757.0
+2020,STATE,Rajasthan,Murder,1719.0
+2020,STATE,Sikkim,Murder,11.0
+2020,STATE,Tamil nadu,Murder,1661.0
+2020,STATE,Telangana,Murder,802.0
+2020,STATE,Tripura,Murder,114.0
+2020,STATE,UttarPradesh,Murder,3779.0
+2020,STATE,Uttarakhand,Murder,160.0
+2020,STATE,West bengal,Murder,1948.0
+2020,STATE,A&N islands,Murder,5.0
+2020,STATE,Chandigarh,Murder,22.0
+2020,STATE, D&N Haveli,Murder,13.0
+2020,STATE,Delhi UT,Murder,472.0
+2020,STATE,Jammu &kashmir,Murder,149.0
+2020,STATE,Ladakh,Murder,0.0
+2020,STATE,Lakshadweep,Murder,0.0
+2020,STATE,Puducherry,Murder,39.0
+2020,STATE,AndhraPradesh,Rape,1095.0
+2020,STATE,ArunachalPradesh,Rape,60.0
+2020,STATE,Assam,Rape,1657.0
+2020,STATE,Bihar,Rape,806.0
+2020,STATE,Chhattisgarh,Rape,1210.0
+2020,STATE,Goa,Rape,60.0
+2020,STATE,Gujarat,Rape,486.0
+2020,STATE,Haryana,Rape,1373.0
+2020,STATE,HimachalPradesh,Rape,331.0
+2020,STATE,Jharkhand,Rape,1321.0
+2020,STATE,Karnataka,Rape,504.0
+2020,STATE,Kerala,Rape,637.0
+2020,STATE,MadhyaPradesh,Rape,2339.0
+2020,STATE,Maharashtra,Rape,2061.0
+2020,STATE,Manipur,Rape,32.0
+2020,STATE,Meghalaya,Rape,67.0
+2020,STATE,Mizoram,Rape,33.0
+2020,STATE,Nagaland,Rape,4.0
+2020,STATE,Odisha,Rape,1211.0
+2020,STATE,Punjab,Rape,502.0
+2020,STATE,Rajasthan,Rape,5310.0
+2020,STATE,Sikkim,Rape,12.0
+2020,STATE,Tamil nadu,Rape,389.0
+2020,STATE,Telangana,Rape,764.0
+2020,STATE,Tripura,Rape,79.0
+2020,STATE,UttarPradesh,Rape,2769.0
+2020,STATE,Uttarakhand,Rape,487.0
+2020,STATE,West bengal,Rape,1128.0
+2020,STATE,A&N islands,Rape,2.0
+2020,STATE,Chandigarh,Rape,60.0
+2020,STATE, D&N Haveli,Rape,4.0
+2020,STATE,Delhi UT,Rape,997.0
+2020,STATE,Jammu &kashmir,Rape,243.0
+2020,STATE,Ladakh,Rape,2.0
+2020,STATE,Lakshadweep,Rape,3.0
+2020,STATE,Puducherry,Rape,8.0
+2020,STATE,AndhraPradesh,Robbery,237.0
+2020,STATE,ArunachalPradesh,Robbery,48.0
+2020,STATE,Assam,Robbery,1577.0
+2020,STATE,Bihar,Robbery,1902.0
+2020,STATE,Chhattisgarh,Robbery,458.0
+2020,STATE,Goa,Robbery,13.0
+2020,STATE,Gujarat,Robbery,498.0
+2020,STATE,Haryana,Robbery,657.0
+2020,STATE,HimachalPradesh,Robbery,8.0
+2020,STATE,Jharkhand,Robbery,652.0
+2020,STATE,Karnataka,Robbery,1354.0
+2020,STATE,Kerala,Robbery,610.0
+2020,STATE,MadhyaPradesh,Robbery,994.0
+2020,STATE,Maharashtra,Robbery,5054.0
+2020,STATE,Manipur,Robbery,3.0
+2020,STATE,Meghalaya,Robbery,54.0
+2020,STATE,Mizoram,Robbery,8.0
+2020,STATE,Nagaland,Robbery,23.0
+2020,STATE,Odisha,Robbery,2162.0
+2020,STATE,Punjab,Robbery,102.0
+2020,STATE,Rajasthan,Robbery,1155.0
+2020,STATE,Sikkim,Robbery,4.0
+2020,STATE,Tamil nadu,Robbery,2023.0
+2020,STATE,Telangana,Robbery,349.0
+2020,STATE,Tripura,Robbery,4.0
+2020,STATE,UttarPradesh,Robbery,1633.0
+2020,STATE,Uttarakhand,Robbery,128.0
+2020,STATE,West bengal,Robbery,318.0
+2020,STATE,A&N islands,Robbery,0.0
+2020,STATE,Chandigarh,Robbery,25.0
+2020,STATE, D&N Haveli,Robbery,7.0
+2020,STATE,Delhi UT,Robbery,1983.0
+2020,STATE,Jammu &kashmir,Robbery,71.0
+2020,STATE,Ladakh,Robbery,0.0
+2020,STATE,Lakshadweep,Robbery,0.0
+2020,STATE,Puducherry,Robbery,16.0
+2020,STATE,AndhraPradesh,Theft,9508.0
+2020,STATE,ArunachalPradesh,Theft,395.0
+2020,STATE,Assam,Theft,14391.0
+2020,STATE,Bihar,Theft,31982.0
+2020,STATE,Chhattisgarh,Theft,6040.0
+2020,STATE,Goa,Theft,398.0
+2020,STATE,Gujarat,Theft,948.0
+2020,STATE,Haryana,Theft,20657.0
+2020,STATE,HimachalPradesh,Theft,347.0
+2020,STATE,Jharkhand,Theft,9470.0
+2020,STATE,Karnataka,Theft,13871.0
+2020,STATE,Kerala,Theft,2418.0
+2020,STATE,MadhyaPradesh,Theft,23716.0
+2020,STATE,Maharashtra,Theft,55730.0
+2020,STATE,Manipur,Theft,659.0
+2020,STATE,Meghalaya,Theft,711.0
+2020,STATE,Mizoram,Theft,676.0
+2020,STATE,Nagaland,Theft,386.0
+2020,STATE,Odisha,Theft,10412.0
+2020,STATE,Punjab,Theft,6401.0
+2020,STATE,Rajasthan,Theft,28695.0
+2020,STATE,Sikkim,Theft,29.0
+2020,STATE,Tamil nadu,Theft,12492.0
+2020,STATE,Telangana,Theft,9475.0
+2020,STATE,Tripura,Theft,353.0
+2020,STATE,UttarPradesh,Theft,33250.0
+2020,STATE,Uttarakhand,Theft,1458.0
+2020,STATE,West bengal,Theft,9242.0
+2020,STATE,A&N islands,Theft,25.0
+2020,STATE,Chandigarh,Theft,614.0
+2020,STATE, D&N Haveli,Theft,47.0
+2020,STATE,Delhi UT,Theft,177439.0
+2020,STATE,Jammu &kashmir,Theft,2064.0
+2020,STATE,Ladakh,Theft,2.0
+2020,STATE,Lakshadweep,Theft,9.0
+2020,STATE,Puducherry,Theft,323.0
+2020,STATE,AndhraPradesh,Riots,431.0
+2020,STATE,ArunachalPradesh,Riots,10.0
+2020,STATE,Assam,Riots,829.0
+2020,STATE,Bihar,Riots,9422.0
+2020,STATE,Chhattisgarh,Riots,1019.0
+2020,STATE,Goa,Riots,40.0
+2020,STATE,Gujarat,Riots,1083.0
+2020,STATE,Haryana,Riots,2467.0
+2020,STATE,HimachalPradesh,Riots,410.0
+2020,STATE,Jharkhand,Riots,2707.0
+2020,STATE,Karnataka,Riots,4553.0
+2020,STATE,Kerala,Riots,3520.0
+2020,STATE,MadhyaPradesh,Riots,1240.0
+2020,STATE,Maharashtra,Riots,9157.0
+2020,STATE,Manipur,Riots,60.0
+2020,STATE,Meghalaya,Riots,2.0
+2020,STATE,Mizoram,Riots,1.0
+2020,STATE,Nagaland,Riots,0.0
+2020,STATE,Odisha,Riots,2059.0
+2020,STATE,Punjab,Riots,0.0
+2020,STATE,Rajasthan,Riots,342.0
+2020,STATE,Sikkim,Riots,1.0
+2020,STATE,Tamil nadu,Riots,2122.0
+2020,STATE,Telangana,Riots,771.0
+2020,STATE,Tripura,Riots,83.0
+2020,STATE,UttarPradesh,Riots,6126.0
+2020,STATE,Uttarakhand,Riots,676.0
+2020,STATE,West bengal,Riots,933.0
+2020,STATE,A&N islands,Riots,1.0
+2020,STATE,Chandigarh,Riots,31.0
+2020,STATE, D&N Haveli,Riots,5.0
+2020,STATE,Delhi UT,Riots,689.0
+2020,STATE,Jammu &kashmir,Riots,782.0
+2020,STATE,Ladakh,Riots,1.0
+2020,STATE,Lakshadweep,Riots,0.0
+2020,STATE,Puducherry,Riots,33.0
+2020,STATE,AndhraPradesh,Cheating,4776.0
+2020,STATE,ArunachalPradesh,Cheating,84.0
+2020,STATE,Assam,Cheating,5495.0
+2020,STATE,Bihar,Cheating,4299.0
+2020,STATE,Chhattisgarh,Cheating,1052.0
+2020,STATE,Goa,Cheating,98.0
+2020,STATE,Gujarat,Cheating,1985.0
+2020,STATE,Haryana,Cheating,2852.0
+2020,STATE,HimachalPradesh,Cheating,285.0
+2020,STATE,Jharkhand,Cheating,1864.0
+2020,STATE,Karnataka,Cheating,3905.0
+2020,STATE,Kerala,Cheating,8404.0
+2020,STATE,MadhyaPradesh,Cheating,1719.0
+2020,STATE,Maharashtra,Cheating,7341.0
+2020,STATE,Manipur,Cheating,104.0
+2020,STATE,Meghalaya,Cheating,237.0
+2020,STATE,Mizoram,Cheating,81.0
+2020,STATE,Nagaland,Cheating,46.0
+2020,STATE,Odisha,Cheating,3451.0
+2020,STATE,Punjab,Cheating,2421.0
+2020,STATE,Rajasthan,Cheating,12228.0
+2020,STATE,Sikkim,Cheating,17.0
+2020,STATE,Tamil nadu,Cheating,2110.0
+2020,STATE,Telangana,Cheating,9015.0
+2020,STATE,Tripura,Cheating,140.0
+2020,STATE,UttarPradesh,Cheating,6808.0
+2020,STATE,Uttarakhand,Cheating,183.0
+2020,STATE,West bengal,Cheating,6225.0
+2020,STATE,A&N islands,Cheating,15.0
+2020,STATE,Chandigarh,Cheating,124.0
+2020,STATE, D&N Haveli,Cheating,19.0
+2020,STATE,Delhi UT,Cheating,2539.0
+2020,STATE,Jammu &kashmir,Cheating,281.0
+2020,STATE,Ladakh,Cheating,5.0
+2020,STATE,Lakshadweep,Cheating,0.0
+2020,STATE,Puducherry,Cheating,33.0
+2020,STATE,AndhraPradesh,Forgery,117.0
+2020,STATE,ArunachalPradesh,Forgery,31.0
+2020,STATE,Assam,Forgery,483.0
+2020,STATE,Bihar,Forgery,1607.0
+2020,STATE,Chhattisgarh,Forgery,34.0
+2020,STATE,Goa,Forgery,4.0
+2020,STATE,Gujarat,Forgery,342.0
+2020,STATE,Haryana,Forgery,410.0
+2020,STATE,HimachalPradesh,Forgery,45.0
+2020,STATE,Jharkhand,Forgery,396.0
+2020,STATE,Karnataka,Forgery,311.0
+2020,STATE,Kerala,Forgery,237.0
+2020,STATE,MadhyaPradesh,Forgery,308.0
+2020,STATE,Maharashtra,Forgery,691.0
+2020,STATE,Manipur,Forgery,23.0
+2020,STATE,Meghalaya,Forgery,33.0
+2020,STATE,Mizoram,Forgery,20.0
+2020,STATE,Nagaland,Forgery,14.0
+2020,STATE,Odisha,Forgery,7.0
+2020,STATE,Punjab,Forgery,44.0
+2020,STATE,Rajasthan,Forgery,2667.0
+2020,STATE,Sikkim,Forgery,8.0
+2020,STATE,Tamil nadu,Forgery,222.0
+2020,STATE,Telangana,Forgery,263.0
+2020,STATE,Tripura,Forgery,28.0
+2020,STATE,UttarPradesh,Forgery,2713.0
+2020,STATE,Uttarakhand,Forgery,321.0
+2020,STATE,West bengal,Forgery,704.0
+2020,STATE,A&N islands,Forgery,1.0
+2020,STATE,Chandigarh,Forgery,1.0
+2020,STATE, D&N Haveli,Forgery,4.0
+2020,STATE,Delhi UT,Forgery,221.0
+2020,STATE,Jammu &kashmir,Forgery,220.0
+2020,STATE,Ladakh,Forgery,0.0
+2020,STATE,Lakshadweep,Forgery,0.0
+2020,STATE,Puducherry,Forgery,0.0
+2020,STATE,AndhraPradesh,Counterfeiting,27.0
+2020,STATE,ArunachalPradesh,Counterfeiting,0.0
+2020,STATE,Assam,Counterfeiting,63.0
+2020,STATE,Bihar,Counterfeiting,13.0
+2020,STATE,Chhattisgarh,Counterfeiting,8.0
+2020,STATE,Goa,Counterfeiting,1.0
+2020,STATE,Gujarat,Counterfeiting,27.0
+2020,STATE,Haryana,Counterfeiting,18.0
+2020,STATE,HimachalPradesh,Counterfeiting,0.0
+2020,STATE,Jharkhand,Counterfeiting,4.0
+2020,STATE,Karnataka,Counterfeiting,22.0
+2020,STATE,Kerala,Counterfeiting,23.0
+2020,STATE,MadhyaPradesh,Counterfeiting,49.0
+2020,STATE,Maharashtra,Counterfeiting,54.0
+2020,STATE,Manipur,Counterfeiting,0.0
+2020,STATE,Meghalaya,Counterfeiting,4.0
+2020,STATE,Mizoram,Counterfeiting,0.0
+2020,STATE,Nagaland,Counterfeiting,2.0
+2020,STATE,Odisha,Counterfeiting,18.0
+2020,STATE,Punjab,Counterfeiting,25.0
+2020,STATE,Rajasthan,Counterfeiting,49.0
+2020,STATE,Sikkim,Counterfeiting,0.0
+2020,STATE,Tamil nadu,Counterfeiting,38.0
+2020,STATE,Telangana,Counterfeiting,10.0
+2020,STATE,Tripura,Counterfeiting,2.0
+2020,STATE,UttarPradesh,Counterfeiting,55.0
+2020,STATE,Uttarakhand,Counterfeiting,6.0
+2020,STATE,West bengal,Counterfeiting,109.0
+2020,STATE,A&N islands,Counterfeiting,1.0
+2020,STATE,Chandigarh,Counterfeiting,1.0
+2020,STATE, D&N Haveli,Counterfeiting,0.0
+2020,STATE,Delhi UT,Counterfeiting,32.0
+2020,STATE,Jammu &kashmir,Counterfeiting,9.0
+2020,STATE,Ladakh,Counterfeiting,0.0
+2020,STATE,Lakshadweep,Counterfeiting,0.0
+2020,STATE,Puducherry,Counterfeiting,2.0
+2020,STATE,AndhraPradesh,Arson,405.0
+2020,STATE,ArunachalPradesh,Arson,17.0
+2020,STATE,Assam,Arson,633.0
+2020,STATE,Bihar,Arson,195.0
+2020,STATE,Chhattisgarh,Arson,290.0
+2020,STATE,Goa,Arson,18.0
+2020,STATE,Gujarat,Arson,214.0
+2020,STATE,Haryana,Arson,270.0
+2020,STATE,HimachalPradesh,Arson,68.0
+2020,STATE,Jharkhand,Arson,157.0
+2020,STATE,Karnataka,Arson,262.0
+2020,STATE,Kerala,Arson,317.0
+2020,STATE,MadhyaPradesh,Arson,669.0
+2020,STATE,Maharashtra,Arson,1123.0
+2020,STATE,Manipur,Arson,21.0
+2020,STATE,Meghalaya,Arson,39.0
+2020,STATE,Mizoram,Arson,22.0
+2020,STATE,Nagaland,Arson,1.0
+2020,STATE,Odisha,Arson,428.0
+2020,STATE,Punjab,Arson,87.0
+2020,STATE,Rajasthan,Arson,459.0
+2020,STATE,Sikkim,Arson,13.0
+2020,STATE,Tamil nadu,Arson,463.0
+2020,STATE,Telangana,Arson,464.0
+2020,STATE,Tripura,Arson,49.0
+2020,STATE,UttarPradesh,Arson,330.0
+2020,STATE,Uttarakhand,Arson,9.0
+2020,STATE,West bengal,Arson,397.0
+2020,STATE,A&N islands,Arson,0.0
+2020,STATE,Chandigarh,Arson,5.0
+2020,STATE, D&N Haveli,Arson,6.0
+2020,STATE,Delhi UT,Arson,70.0
+2020,STATE,Jammu &kashmir,Arson,105.0
+2020,STATE,Ladakh,Arson,0.0
+2020,STATE,Lakshadweep,Arson,0.0
+2020,STATE,Puducherry,Arson,9.0
+2020,STATE,AndhraPradesh,Dowry Deaths,111.0
+2020,STATE,ArunachalPradesh,Dowry Deaths,0.0
+2020,STATE,Assam,Dowry Deaths,148.0
+2020,STATE,Bihar,Dowry Deaths,1046.0
+2020,STATE,Chhattisgarh,Dowry Deaths,71.0
+2020,STATE,Goa,Dowry Deaths,0.0
+2020,STATE,Gujarat,Dowry Deaths,6.0
+2020,STATE,Haryana,Dowry Deaths,251.0
+2020,STATE,HimachalPradesh,Dowry Deaths,1.0
+2020,STATE,Jharkhand,Dowry Deaths,275.0
+2020,STATE,Karnataka,Dowry Deaths,176.0
+2020,STATE,Kerala,Dowry Deaths,6.0
+2020,STATE,MadhyaPradesh,Dowry Deaths,608.0
+2020,STATE,Maharashtra,Dowry Deaths,197.0
+2020,STATE,Manipur,Dowry Deaths,1.0
+2020,STATE,Meghalaya,Dowry Deaths,1.0
+2020,STATE,Mizoram,Dowry Deaths,0.0
+2020,STATE,Nagaland,Dowry Deaths,1.0
+2020,STATE,Odisha,Dowry Deaths,320.0
+2020,STATE,Punjab,Dowry Deaths,63.0
+2020,STATE,Rajasthan,Dowry Deaths,479.0
+2020,STATE,Sikkim,Dowry Deaths,0.0
+2020,STATE,Tamil nadu,Dowry Deaths,40.0
+2020,STATE,Telangana,Dowry Deaths,158.0
+2020,STATE,Tripura,Dowry Deaths,23.0
+2020,STATE,UttarPradesh,Dowry Deaths,2274.0
+2020,STATE,Uttarakhand,Dowry Deaths,65.0
+2020,STATE,West bengal,Dowry Deaths,522.0
+2020,STATE,A&N islands,Dowry Deaths,0.0
+2020,STATE,Chandigarh,Dowry Deaths,1.0
+2020,STATE, D&N Haveli,Dowry Deaths,1.0
+2020,STATE,Delhi UT,Dowry Deaths,110.0
+2020,STATE,Jammu &kashmir,Dowry Deaths,9.0
+2020,STATE,Ladakh,Dowry Deaths,0.0
+2020,STATE,Lakshadweep,Dowry Deaths,0.0
+2020,STATE,Puducherry,Dowry Deaths,2.0
+2021,STATE,Andhra Pradesh,Murder,956.0
+2021,STATE,Arunachal Pradesh,Murder,49.0
+2021,STATE,Assam,Murder,1192.0
+2021,STATE,Bihar,Murder,2799.0
+2021,STATE,Chhattisgarh,Murder,1007.0
+2021,STATE,Goa,Murder,26.0
+2021,STATE,Gujarat,Murder,1010.0
+2021,STATE,Haryana,Murder,1112.0
+2021,STATE,Himachal Pradesh,Murder,86.0
+2021,STATE,Jharkhand,Murder,1573.0
+2021,STATE,Karnataka,Murder,1357.0
+2021,STATE,Kerala,Murder,337.0
+2021,STATE,Madhya Pradesh,Murder,2034.0
+2021,STATE,Maharashtra,Murder,2330.0
+2021,STATE,Manipur,Murder,46.0
+2021,STATE,Meghalaya,Murder,80.0
+2021,STATE,Mizoram,Murder,24.0
+2021,STATE,Nagaland,Murder,27.0
+2021,STATE,Odisha,Murder,1394.0
+2021,STATE,Punjab,Murder,723.0
+2021,STATE,Rajasthan,Murder,1786.0
+2021,STATE,Sikkim,Murder,14.0
+2021,STATE,Tamil Nadu,Murder,1686.0
+2021,STATE,Telangana,Murder,1026.0
+2021,STATE,Tripura,Murder,122.0
+2021,STATE,Uttar Pradesh,Murder,3717.0
+2021,STATE,Uttarakhand,Murder,208.0
+2021,STATE,West Bengal,Murder,1884.0
+2021,STATE,A&N Islands,Murder,16.0
+2021,STATE,Chandigarh,Murder,17.0
+2021,STATE,D&N Haveli,Murder,14.0
+2021,STATE,Daman & Diu,Murder,459.0
+2021,STATE,Delhi UT,Murder,136.0
+2021,STATE,Jammu & Kashmir,Murder,5.0
+2021,STATE,Lakshadweep,Murder,1.0
+2021,STATE,Puducherry,Murder,19.0
+2021,STATE,Andhra Pradesh,Kidnapping & Abduction,835.0
+2021,STATE,Arunachal Pradesh,Kidnapping & Abduction,85.0
+2021,STATE,Assam,Kidnapping & Abduction,7580.0
+2021,STATE,Bihar,Kidnapping & Abduction,10198.0
+2021,STATE,Chhattisgarh,Kidnapping & Abduction,2681.0
+2021,STATE,Goa,Kidnapping & Abduction,52.0
+2021,STATE,Gujarat,Kidnapping & Abduction,1621.0
+2021,STATE,Haryana,Kidnapping & Abduction,3554.0
+2021,STATE,Himachal Pradesh,Kidnapping & Abduction,430.0
+2021,STATE,Jharkhand,Kidnapping & Abduction,1767.0
+2021,STATE,Karnataka,Kidnapping & Abduction,2879.0
+2021,STATE,Kerala,Kidnapping & Abduction,364.0
+2021,STATE,Madhya Pradesh,Kidnapping & Abduction,9511.0
+2021,STATE,Maharashtra,Kidnapping & Abduction,10502.0
+2021,STATE,Manipur,Kidnapping & Abduction,85.0
+2021,STATE,Meghalaya,Kidnapping & Abduction,123.0
+2021,STATE,Mizoram,Kidnapping & Abduction,2.0
+2021,STATE,Nagaland,Kidnapping & Abduction,48.0
+2021,STATE,Odisha,Kidnapping & Abduction,5625.0
+2021,STATE,Punjab,Kidnapping & Abduction,1787.0
+2021,STATE,Rajasthan,Kidnapping & Abduction,7717.0
+2021,STATE,Sikkim,Kidnapping & Abduction,39.0
+2021,STATE,Tamil Nadu,Kidnapping & Abduction,821.0
+2021,STATE,Telangana,Kidnapping & Abduction,2760.0
+2021,STATE,Tripura,Kidnapping & Abduction,136.0
+2021,STATE,Uttar Pradesh,Kidnapping & Abduction,14554.0
+2021,STATE,Uttarakhand,Kidnapping & Abduction,819.0
+2021,STATE,West Bengal,Kidnapping & Abduction,8339.0
+2021,STATE,A&N Islands,Kidnapping & Abduction,7.0
+2021,STATE,Chandigarh,Kidnapping & Abduction,154.0
+2021,STATE,D&N Haveli,Kidnapping & Abduction,48.0
+2021,STATE,Daman & Diu,Kidnapping & Abduction,5527.0
+2021,STATE,Delhi UT,Kidnapping & Abduction,1013.0
+2021,STATE,Jammu & Kashmir,Kidnapping & Abduction,4.0
+2021,STATE,Lakshadweep,Kidnapping & Abduction,0.0
+2021,STATE,Puducherry,Kidnapping & Abduction,40.0
+2021,STATE,Andhra Pradesh,Theft,11831.0
+2021,STATE,Arunachal Pradesh,Theft,745.0
+2021,STATE,Assam,Theft,17351.0
+2021,STATE,Bihar,Theft,38277.0
+2021,STATE,Chhattisgarh,Theft,8080.0
+2021,STATE,Goa,Theft,565.0
+2021,STATE,Gujarat,Theft,10662.0
+2021,STATE,Haryana,Theft,27011.0
+2021,STATE,Himachal Pradesh,Theft,475.0
+2021,STATE,Jharkhand,Theft,9504.0
+2021,STATE,Karnataka,Theft,17140.0
+2021,STATE,Kerala,Theft,3119.0
+2021,STATE,Madhya Pradesh,Theft,30503.0
+2021,STATE,Maharashtra,Theft,67218.0
+2021,STATE,Manipur,Theft,918.0
+2021,STATE,Meghalaya,Theft,727.0
+2021,STATE,Mizoram,Theft,1081.0
+2021,STATE,Nagaland,Theft,428.0
+2021,STATE,Odisha,Theft,13024.0
+2021,STATE,Punjab,Theft,8418.0
+2021,STATE,Rajasthan,Theft,34873.0
+2021,STATE,Sikkim,Theft,32.0
+2021,STATE,Tamil Nadu,Theft,14274.0
+2021,STATE,Telangana,Theft,14017.0
+2021,STATE,Tripura,Theft,361.0
+2021,STATE,Uttar Pradesh,Theft,40944.0
+2021,STATE,Uttarakhand,Theft,2195.0
+2021,STATE,West Bengal,Theft,9232.0
+2021,STATE,A&N Islands,Theft,20.0
+2021,STATE,Chandigarh,Theft,757.0
+2021,STATE,D&N Haveli,Theft,64.0
+2021,STATE,Daman & Diu,Theft,199981.0
+2021,STATE,Delhi UT,Theft,2397.0
+2021,STATE,Jammu & Kashmir,Theft,10.0
+2021,STATE,Lakshadweep,Theft,7.0
+2021,STATE,Puducherry,Theft,408.0
+2021,STATE,Andhra Pradesh,Riots,444.0
+2021,STATE,Arunachal Pradesh,Riots,6.0
+2021,STATE,Assam,Riots,780.0
+2021,STATE,Bihar,Riots,6298.0
+2021,STATE,Chhattisgarh,Riots,904.0
+2021,STATE,Goa,Riots,40.0
+2021,STATE,Gujarat,Riots,161.0
+2021,STATE,Haryana,Riots,2253.0
+2021,STATE,Himachal Pradesh,Riots,315.0
+2021,STATE,Jharkhand,Riots,1834.0
+2021,STATE,Karnataka,Riots,4193.0
+2021,STATE,Kerala,Riots,1725.0
+2021,STATE,Madhya Pradesh,Riots,1050.0
+2021,STATE,Maharashtra,Riots,8709.0
+2021,STATE,Manipur,Riots,60.0
+2021,STATE,Meghalaya,Riots,1.0
+2021,STATE,Mizoram,Riots,0.0
+2021,STATE,Nagaland,Riots,1.0
+2021,STATE,Odisha,Riots,2220.0
+2021,STATE,Punjab,Riots,0.0
+2021,STATE,Rajasthan,Riots,249.0
+2021,STATE,Sikkim,Riots,0.0
+2021,STATE,Tamil Nadu,Riots,2275.0
+2021,STATE,Telangana,Riots,562.0
+2021,STATE,Tripura,Riots,117.0
+2021,STATE,Uttar Pradesh,Riots,5302.0
+2021,STATE,Uttarakhand,Riots,791.0
+2021,STATE,West Bengal,Riots,776.0
+2021,STATE,A&N Islands,Riots,2.0
+2021,STATE,Chandigarh,Riots,39.0
+2021,STATE,D&N Haveli,Riots,3.0
+2021,STATE,Daman & Diu,Riots,68.0
+2021,STATE,Delhi UT,Riots,751.0
+2021,STATE,Jammu & Kashmir,Riots,8.0
+2021,STATE,Lakshadweep,Riots,0.0
+2021,STATE,Puducherry,Riots,17.0
+2021,STATE,Andhra Pradesh,Criminal Breach of Trust,1099.0
+2021,STATE,Arunachal Pradesh,Criminal Breach of Trust,24.0
+2021,STATE,Assam,Criminal Breach of Trust,3146.0
+2021,STATE,Bihar,Criminal Breach of Trust,315.0
+2021,STATE,Chhattisgarh,Criminal Breach of Trust,176.0
+2021,STATE,Goa,Criminal Breach of Trust,35.0
+2021,STATE,Gujarat,Criminal Breach of Trust,543.0
+2021,STATE,Haryana,Criminal Breach of Trust,1440.0
+2021,STATE,Himachal Pradesh,Criminal Breach of Trust,115.0
+2021,STATE,Jharkhand,Criminal Breach of Trust,187.0
+2021,STATE,Karnataka,Criminal Breach of Trust,478.0
+2021,STATE,Kerala,Criminal Breach of Trust,182.0
+2021,STATE,Madhya Pradesh,Criminal Breach of Trust,688.0
+2021,STATE,Maharashtra,Criminal Breach of Trust,1914.0
+2021,STATE,Manipur,Criminal Breach of Trust,27.0
+2021,STATE,Meghalaya,Criminal Breach of Trust,49.0
+2021,STATE,Mizoram,Criminal Breach of Trust,44.0
+2021,STATE,Nagaland,Criminal Breach of Trust,22.0
+2021,STATE,Odisha,Criminal Breach of Trust,859.0
+2021,STATE,Punjab,Criminal Breach of Trust,304.0
+2021,STATE,Rajasthan,Criminal Breach of Trust,355.0
+2021,STATE,Sikkim,Criminal Breach of Trust,2.0
+2021,STATE,Tamil Nadu,Criminal Breach of Trust,126.0
+2021,STATE,Telangana,Criminal Breach of Trust,678.0
+2021,STATE,Tripura,Criminal Breach of Trust,37.0
+2021,STATE,Uttar Pradesh,Criminal Breach of Trust,6055.0
+2021,STATE,Uttarakhand,Criminal Breach of Trust,194.0
+2021,STATE,West Bengal,Criminal Breach of Trust,1764.0
+2021,STATE,A&N Islands,Criminal Breach of Trust,3.0
+2021,STATE,Chandigarh,Criminal Breach of Trust,10.0
+2021,STATE,D&N Haveli,Criminal Breach of Trust,12.0
+2021,STATE,Daman & Diu,Criminal Breach of Trust,276.0
+2021,STATE,Delhi UT,Criminal Breach of Trust,71.0
+2021,STATE,Jammu & Kashmir,Criminal Breach of Trust,1.0
+2021,STATE,Lakshadweep,Criminal Breach of Trust,2.0
+2021,STATE,Puducherry,Criminal Breach of Trust,8.0
+2021,STATE,Andhra Pradesh,Cheating,6142.0
+2021,STATE,Arunachal Pradesh,Cheating,107.0
+2021,STATE,Assam,Cheating,6056.0
+2021,STATE,Bihar,Cheating,4893.0
+2021,STATE,Chhattisgarh,Cheating,1112.0
+2021,STATE,Goa,Cheating,72.0
+2021,STATE,Gujarat,Cheating,2346.0
+2021,STATE,Haryana,Cheating,2067.0
+2021,STATE,Himachal Pradesh,Cheating,251.0
+2021,STATE,Jharkhand,Cheating,1741.0
+2021,STATE,Karnataka,Cheating,4898.0
+2021,STATE,Kerala,Cheating,4616.0
+2021,STATE,Madhya Pradesh,Cheating,2700.0
+2021,STATE,Maharashtra,Cheating,9199.0
+2021,STATE,Manipur,Cheating,69.0
+2021,STATE,Meghalaya,Cheating,268.0
+2021,STATE,Mizoram,Cheating,164.0
+2021,STATE,Nagaland,Cheating,29.0
+2021,STATE,Odisha,Cheating,5138.0
+2021,STATE,Punjab,Cheating,2429.0
+2021,STATE,Rajasthan,Cheating,14911.0
+2021,STATE,Sikkim,Cheating,39.0
+2021,STATE,Tamil Nadu,Cheating,2738.0
+2021,STATE,Telangana,Cheating,12426.0
+2021,STATE,Tripura,Cheating,159.0
+2021,STATE,Uttar Pradesh,Cheating,7578.0
+2021,STATE,Uttarakhand,Cheating,801.0
+2021,STATE,West Bengal,Cheating,7939.0
+2021,STATE,A&N Islands,Cheating,18.0
+2021,STATE,Chandigarh,Cheating,134.0
+2021,STATE,D&N Haveli,Cheating,21.0
+2021,STATE,Daman & Diu,Cheating,3170.0
+2021,STATE,Delhi UT,Cheating,305.0
+2021,STATE,Jammu & Kashmir,Cheating,16.0
+2021,STATE,Lakshadweep,Cheating,0.0
+2021,STATE,Puducherry,Cheating,62.0
+2021,STATE,Andhra Pradesh,Forgery,291.0
+2021,STATE,Arunachal Pradesh,Forgery,25.0
+2021,STATE,Assam,Forgery,1112.0
+2021,STATE,Bihar,Forgery,1347.0
+2021,STATE,Chhattisgarh,Forgery,22.0
+2021,STATE,Goa,Forgery,5.0
+2021,STATE,Gujarat,Forgery,820.0
+2021,STATE,Haryana,Forgery,475.0
+2021,STATE,Himachal Pradesh,Forgery,28.0
+2021,STATE,Jharkhand,Forgery,450.0
+2021,STATE,Karnataka,Forgery,470.0
+2021,STATE,Kerala,Forgery,368.0
+2021,STATE,Madhya Pradesh,Forgery,289.0
+2021,STATE,Maharashtra,Forgery,1055.0
+2021,STATE,Manipur,Forgery,23.0
+2021,STATE,Meghalaya,Forgery,29.0
+2021,STATE,Mizoram,Forgery,11.0
+2021,STATE,Nagaland,Forgery,8.0
+2021,STATE,Odisha,Forgery,9.0
+2021,STATE,Punjab,Forgery,32.0
+2021,STATE,Rajasthan,Forgery,4341.0
+2021,STATE,Sikkim,Forgery,6.0
+2021,STATE,Tamil Nadu,Forgery,342.0
+2021,STATE,Telangana,Forgery,606.0
+2021,STATE,Tripura,Forgery,32.0
+2021,STATE,Uttar Pradesh,Forgery,3868.0
+2021,STATE,Uttarakhand,Forgery,120.0
+2021,STATE,West Bengal,Forgery,773.0
+2021,STATE,A&N Islands,Forgery,1.0
+2021,STATE,Chandigarh,Forgery,0.0
+2021,STATE,D&N Haveli,Forgery,5.0
+2021,STATE,Daman & Diu,Forgery,238.0
+2021,STATE,Delhi UT,Forgery,205.0
+2021,STATE,Jammu & Kashmir,Forgery,0.0
+2021,STATE,Lakshadweep,Forgery,1.0
+2021,STATE,Puducherry,Forgery,1.0
+2021,STATE,Andhra Pradesh,Counterfeiting,20.0
+2021,STATE,Arunachal Pradesh,Counterfeiting,1.0
+2021,STATE,Assam,Counterfeiting,75.0
+2021,STATE,Bihar,Counterfeiting,36.0
+2021,STATE,Chhattisgarh,Counterfeiting,11.0
+2021,STATE,Goa,Counterfeiting,1.0
+2021,STATE,Gujarat,Counterfeiting,31.0
+2021,STATE,Haryana,Counterfeiting,13.0
+2021,STATE,Himachal Pradesh,Counterfeiting,4.0
+2021,STATE,Jharkhand,Counterfeiting,4.0
+2021,STATE,Karnataka,Counterfeiting,35.0
+2021,STATE,Kerala,Counterfeiting,25.0
+2021,STATE,Madhya Pradesh,Counterfeiting,27.0
+2021,STATE,Maharashtra,Counterfeiting,57.0
+2021,STATE,Manipur,Counterfeiting,1.0
+2021,STATE,Meghalaya,Counterfeiting,5.0
+2021,STATE,Mizoram,Counterfeiting,2.0
+2021,STATE,Nagaland,Counterfeiting,0.0
+2021,STATE,Odisha,Counterfeiting,18.0
+2021,STATE,Punjab,Counterfeiting,17.0
+2021,STATE,Rajasthan,Counterfeiting,54.0
+2021,STATE,Sikkim,Counterfeiting,0.0
+2021,STATE,Tamil Nadu,Counterfeiting,62.0
+2021,STATE,Telangana,Counterfeiting,16.0
+2021,STATE,Tripura,Counterfeiting,2.0
+2021,STATE,Uttar Pradesh,Counterfeiting,46.0
+2021,STATE,Uttarakhand,Counterfeiting,5.0
+2021,STATE,West Bengal,Counterfeiting,82.0
+2021,STATE,A&N Islands,Counterfeiting,0.0
+2021,STATE,Chandigarh,Counterfeiting,1.0
+2021,STATE,D&N Haveli,Counterfeiting,0.0
+2021,STATE,Daman & Diu,Counterfeiting,36.0
+2021,STATE,Delhi UT,Counterfeiting,8.0
+2021,STATE,Jammu & Kashmir,Counterfeiting,0.0
+2021,STATE,Lakshadweep,Counterfeiting,0.0
+2021,STATE,Puducherry,Counterfeiting,4.0
+2021,STATE,Andhra Pradesh,Arson,526.0
+2021,STATE,Arunachal Pradesh,Arson,12.0
+2021,STATE,Assam,Arson,513.0
+2021,STATE,Bihar,Arson,183.0
+2021,STATE,Chhattisgarh,Arson,315.0
+2021,STATE,Goa,Arson,9.0
+2021,STATE,Gujarat,Arson,210.0
+2021,STATE,Haryana,Arson,291.0
+2021,STATE,Himachal Pradesh,Arson,53.0
+2021,STATE,Jharkhand,Arson,138.0
+2021,STATE,Karnataka,Arson,230.0
+2021,STATE,Kerala,Arson,256.0
+2021,STATE,Madhya Pradesh,Arson,754.0
+2021,STATE,Maharashtra,Arson,1152.0
+2021,STATE,Manipur,Arson,27.0
+2021,STATE,Meghalaya,Arson,27.0
+2021,STATE,Mizoram,Arson,31.0
+2021,STATE,Nagaland,Arson,6.0
+2021,STATE,Odisha,Arson,653.0
+2021,STATE,Punjab,Arson,76.0
+2021,STATE,Rajasthan,Arson,412.0
+2021,STATE,Sikkim,Arson,11.0
+2021,STATE,Tamil Nadu,Arson,461.0
+2021,STATE,Telangana,Arson,562.0
+2021,STATE,Tripura,Arson,81.0
+2021,STATE,Uttar Pradesh,Arson,317.0
+2021,STATE,Uttarakhand,Arson,12.0
+2021,STATE,West Bengal,Arson,396.0
+2021,STATE,A&N Islands,Arson,3.0
+2021,STATE,Chandigarh,Arson,3.0
+2021,STATE,D&N Haveli,Arson,3.0
+2021,STATE,Daman & Diu,Arson,88.0
+2021,STATE,Delhi UT,Arson,131.0
+2021,STATE,Jammu & Kashmir,Arson,0.0
+2021,STATE,Lakshadweep,Arson,3.0
+2021,STATE,Puducherry,Arson,16.0
+2021,STATE,Andhra Pradesh,Dowry Deaths,108.0
+2021,STATE,Arunachal Pradesh,Dowry Deaths,0.0
+2021,STATE,Assam,Dowry Deaths,198.0
+2021,STATE,Bihar,Dowry Deaths,1000.0
+2021,STATE,Chhattisgarh,Dowry Deaths,65.0
+2021,STATE,Goa,Dowry Deaths,0.0
+2021,STATE,Gujarat,Dowry Deaths,11.0
+2021,STATE,Haryana,Dowry Deaths,275.0
+2021,STATE,Himachal Pradesh,Dowry Deaths,2.0
+2021,STATE,Jharkhand,Dowry Deaths,281.0
+2021,STATE,Karnataka,Dowry Deaths,158.0
+2021,STATE,Kerala,Dowry Deaths,9.0
+2021,STATE,Madhya Pradesh,Dowry Deaths,522.0
+2021,STATE,Maharashtra,Dowry Deaths,172.0
+2021,STATE,Manipur,Dowry Deaths,2.0
+2021,STATE,Meghalaya,Dowry Deaths,0.0
+2021,STATE,Mizoram,Dowry Deaths,0.0
+2021,STATE,Nagaland,Dowry Deaths,0.0
+2021,STATE,Odisha,Dowry Deaths,293.0
+2021,STATE,Punjab,Dowry Deaths,69.0
+2021,STATE,Rajasthan,Dowry Deaths,452.0
+2021,STATE,Sikkim,Dowry Deaths,0.0
+2021,STATE,Tamil Nadu,Dowry Deaths,27.0
+2021,STATE,Telangana,Dowry Deaths,175.0
+2021,STATE,Tripura,Dowry Deaths,22.0
+2021,STATE,Uttar Pradesh,Dowry Deaths,2222.0
+2021,STATE,Uttarakhand,Dowry Deaths,72.0
+2021,STATE,West Bengal,Dowry Deaths,454.0
+2021,STATE,A&N Islands,Dowry Deaths,1.0
+2021,STATE,Chandigarh,Dowry Deaths,4.0
+2021,STATE,D&N Haveli,Dowry Deaths,0.0
+2021,STATE,Daman & Diu,Dowry Deaths,141.0
+2021,STATE,Delhi UT,Dowry Deaths,16.0
+2021,STATE,Jammu & Kashmir,Dowry Deaths,0.0
+2021,STATE,Lakshadweep,Dowry Deaths,0.0
+2021,STATE,Puducherry,Dowry Deaths,2.0
+2022,STATE,Andhra Pradesh,Murder,925.0
+2022,STATE,Arunachal Pradesh,Murder,56.0
+2022,STATE,Assam,Murder,1072.0
+2022,STATE,Bihar,Murder,2930.0
+2022,STATE,Chhattisgarh,Murder,1013.0
+2022,STATE,Goa,Murder,44.0
+2022,STATE,Gujarat,Murder,959.0
+2022,STATE,Haryana,Murder,1020.0
+2022,STATE,Himachal Pradesh,Murder,85.0
+2022,STATE,Jharkhand,Murder,1550.0
+2022,STATE,Karnataka,Murder,1404.0
+2022,STATE,Kerala,Murder,334.0
+2022,STATE,Madhya Pradesh,Murder,1978.0
+2022,STATE,Maharashtra,Murder,2295.0
+2022,STATE,Manipur,Murder,47.0
+2022,STATE,Meghalaya,Murder,72.0
+2022,STATE,Mizoram,Murder,31.0
+2022,STATE,Nagaland,Murder,21.0
+2022,STATE,Odisha,Murder,1379.0
+2022,STATE,Punjab,Murder,670.0
+2022,STATE,Rajasthan,Murder,1834.0
+2022,STATE,Sikkim,Murder,9.0
+2022,STATE,Tamil Nadu,Murder,1690.0
+2022,STATE,Telangana,Murder,937.0
+2022,STATE,Tripura,Murder,109.0
+2022,STATE,Uttar Pradesh,Murder,3491.0
+2022,STATE,Uttarakhand,Murder,187.0
+2022,STATE,West Bengal,Murder,1696.0
+2022,STATE,A&N Islands,Murder,7.0
+2022,STATE,Chandigarh,Murder,18.0
+2022,STATE,D&N Haveli,Murder,16.0
+2022,STATE,Daman & Diu,Murder,509.0
+2022,STATE,Delhi  UT,Murder,99.0
+2022,STATE,Jammu & Kashmir,Murder,5.0
+2022,STATE,Lakshadweep,Murder,0.0
+2022,STATE,Puducherry,Murder,30.0
+2022,STATE,Andhra Pradesh,Kidnapping & Abduction,903.0
+2022,STATE,Arunachal Pradesh,Kidnapping & Abduction,70.0
+2022,STATE,Assam,Kidnapping & Abduction,4560.0
+2022,STATE,Bihar,Kidnapping & Abduction,11822.0
+2022,STATE,Chhattisgarh,Kidnapping & Abduction,2740.0
+2022,STATE,Goa,Kidnapping & Abduction,84.0
+2022,STATE,Gujarat,Kidnapping & Abduction,1846.0
+2022,STATE,Haryana,Kidnapping & Abduction,3891.0
+2022,STATE,Himachal Pradesh,Kidnapping & Abduction,413.0
+2022,STATE,Jharkhand,Kidnapping & Abduction,1899.0
+2022,STATE,Karnataka,Kidnapping & Abduction,3365.0
+2022,STATE,Kerala,Kidnapping & Abduction,403.0
+2022,STATE,Madhya Pradesh,Kidnapping & Abduction,10409.0
+2022,STATE,Maharashtra,Kidnapping & Abduction,12260.0
+2022,STATE,Manipur,Kidnapping & Abduction,100.0
+2022,STATE,Meghalaya,Kidnapping & Abduction,139.0
+2022,STATE,Mizoram,Kidnapping & Abduction,9.0
+2022,STATE,Nagaland,Kidnapping & Abduction,28.0
+2022,STATE,Odisha,Kidnapping & Abduction,5854.0
+2022,STATE,Punjab,Kidnapping & Abduction,1654.0
+2022,STATE,Rajasthan,Kidnapping & Abduction,8824.0
+2022,STATE,Sikkim,Kidnapping & Abduction,46.0
+2022,STATE,Tamil Nadu,Kidnapping & Abduction,737.0
+2022,STATE,Telangana,Kidnapping & Abduction,2981.0
+2022,STATE,Tripura,Kidnapping & Abduction,105.0
+2022,STATE,Uttar Pradesh,Kidnapping & Abduction,16263.0
+2022,STATE,Uttarakhand,Kidnapping & Abduction,1169.0
+2022,STATE,West Bengal,Kidnapping & Abduction,8088.0
+2022,STATE,A&N Islands,Kidnapping & Abduction,15.0
+2022,STATE,Chandigarh,Kidnapping & Abduction,141.0
+2022,STATE,D&N Haveli,Kidnapping & Abduction,51.0
+2022,STATE,Daman & Diu,Kidnapping & Abduction,5641.0
+2022,STATE,Delhi  UT,Kidnapping & Abduction,1046.0
+2022,STATE,Jammu & Kashmir,Kidnapping & Abduction,8.0
+2022,STATE,Lakshadweep,Kidnapping & Abduction,0.0
+2022,STATE,Puducherry,Kidnapping & Abduction,24.0
+2022,STATE,Andhra Pradesh,Theft,13667.0
+2022,STATE,Arunachal Pradesh,Theft,701.0
+2022,STATE,Assam,Theft,10923.0
+2022,STATE,Bihar,Theft,42775.0
+2022,STATE,Chhattisgarh,Theft,9038.0
+2022,STATE,Goa,Theft,548.0
+2022,STATE,Gujarat,Theft,13148.0
+2022,STATE,Haryana,Theft,29141.0
+2022,STATE,Himachal Pradesh,Theft,669.0
+2022,STATE,Jharkhand,Theft,10450.0
+2022,STATE,Karnataka,Theft,21067.0
+2022,STATE,Kerala,Theft,3943.0
+2022,STATE,Madhya Pradesh,Theft,33015.0
+2022,STATE,Maharashtra,Theft,92928.0
+2022,STATE,Manipur,Theft,1268.0
+2022,STATE,Meghalaya,Theft,925.0
+2022,STATE,Mizoram,Theft,1456.0
+2022,STATE,Nagaland,Theft,465.0
+2022,STATE,Odisha,Theft,14893.0
+2022,STATE,Punjab,Theft,8492.0
+2022,STATE,Rajasthan,Theft,40364.0
+2022,STATE,Sikkim,Theft,28.0
+2022,STATE,Tamil Nadu,Theft,17808.0
+2022,STATE,Telangana,Theft,15673.0
+2022,STATE,Tripura,Theft,304.0
+2022,STATE,Uttar Pradesh,Theft,45625.0
+2022,STATE,Uttarakhand,Theft,2801.0
+2022,STATE,West Bengal,Theft,9260.0
+2022,STATE,A&N Islands,Theft,24.0
+2022,STATE,Chandigarh,Theft,1276.0
+2022,STATE,D&N Haveli,Theft,269.0
+2022,STATE,Daman & Diu,Theft,206650.0
+2022,STATE,Delhi  UT,Theft,2598.0
+2022,STATE,Jammu & Kashmir,Theft,20.0
+2022,STATE,Lakshadweep,Theft,14.0
+2022,STATE,Puducherry,Theft,505.0
+2022,STATE,Andhra Pradesh,Riots,304.0
+2022,STATE,Arunachal Pradesh,Riots,11.0
+2022,STATE,Assam,Riots,230.0
+2022,STATE,Bihar,Riots,4736.0
+2022,STATE,Chhattisgarh,Riots,961.0
+2022,STATE,Goa,Riots,53.0
+2022,STATE,Gujarat,Riots,172.0
+2022,STATE,Haryana,Riots,2373.0
+2022,STATE,Himachal Pradesh,Riots,345.0
+2022,STATE,Jharkhand,Riots,1793.0
+2022,STATE,Karnataka,Riots,4152.0
+2022,STATE,Kerala,Riots,1560.0
+2022,STATE,Madhya Pradesh,Riots,1016.0
+2022,STATE,Maharashtra,Riots,8218.0
+2022,STATE,Manipur,Riots,84.0
+2022,STATE,Meghalaya,Riots,5.0
+2022,STATE,Mizoram,Riots,0.0
+2022,STATE,Nagaland,Riots,1.0
+2022,STATE,Odisha,Riots,2248.0
+2022,STATE,Punjab,Riots,1.0
+2022,STATE,Rajasthan,Riots,228.0
+2022,STATE,Sikkim,Riots,8.0
+2022,STATE,Tamil Nadu,Riots,2229.0
+2022,STATE,Telangana,Riots,447.0
+2022,STATE,Tripura,Riots,96.0
+2022,STATE,Uttar Pradesh,Riots,4478.0
+2022,STATE,Uttarakhand,Riots,915.0
+2022,STATE,West Bengal,Riots,493.0
+2022,STATE,A&N Islands,Riots,6.0
+2022,STATE,Chandigarh,Riots,28.0
+2022,STATE,D&N Haveli,Riots,11.0
+2022,STATE,Daman & Diu,Riots,66.0
+2022,STATE,Delhi  UT,Riots,520.0
+2022,STATE,Jammu & Kashmir,Riots,7.0
+2022,STATE,Lakshadweep,Riots,0.0
+2022,STATE,Puducherry,Riots,21.0
+2022,STATE,Andhra Pradesh,Criminal Breach of Trust,1009.0
+2022,STATE,Arunachal Pradesh,Criminal Breach of Trust,26.0
+2022,STATE,Assam,Criminal Breach of Trust,1115.0
+2022,STATE,Bihar,Criminal Breach of Trust,374.0
+2022,STATE,Chhattisgarh,Criminal Breach of Trust,181.0
+2022,STATE,Goa,Criminal Breach of Trust,30.0
+2022,STATE,Gujarat,Criminal Breach of Trust,648.0
+2022,STATE,Haryana,Criminal Breach of Trust,1548.0
+2022,STATE,Himachal Pradesh,Criminal Breach of Trust,111.0
+2022,STATE,Jharkhand,Criminal Breach of Trust,237.0
+2022,STATE,Karnataka,Criminal Breach of Trust,461.0
+2022,STATE,Kerala,Criminal Breach of Trust,155.0
+2022,STATE,Madhya Pradesh,Criminal Breach of Trust,672.0
+2022,STATE,Maharashtra,Criminal Breach of Trust,2472.0
+2022,STATE,Manipur,Criminal Breach of Trust,54.0
+2022,STATE,Meghalaya,Criminal Breach of Trust,27.0
+2022,STATE,Mizoram,Criminal Breach of Trust,44.0
+2022,STATE,Nagaland,Criminal Breach of Trust,31.0
+2022,STATE,Odisha,Criminal Breach of Trust,865.0
+2022,STATE,Punjab,Criminal Breach of Trust,276.0
+2022,STATE,Rajasthan,Criminal Breach of Trust,423.0
+2022,STATE,Sikkim,Criminal Breach of Trust,4.0
+2022,STATE,Tamil Nadu,Criminal Breach of Trust,216.0
+2022,STATE,Telangana,Criminal Breach of Trust,573.0
+2022,STATE,Tripura,Criminal Breach of Trust,33.0
+2022,STATE,Uttar Pradesh,Criminal Breach of Trust,7461.0
+2022,STATE,Uttarakhand,Criminal Breach of Trust,184.0
+2022,STATE,West Bengal,Criminal Breach of Trust,2216.0
+2022,STATE,A&N Islands,Criminal Breach of Trust,3.0
+2022,STATE,Chandigarh,Criminal Breach of Trust,3.0
+2022,STATE,D&N Haveli,Criminal Breach of Trust,13.0
+2022,STATE,Daman & Diu,Criminal Breach of Trust,263.0
+2022,STATE,Delhi  UT,Criminal Breach of Trust,62.0
+2022,STATE,Jammu & Kashmir,Criminal Breach of Trust,6.0
+2022,STATE,Lakshadweep,Criminal Breach of Trust,0.0
+2022,STATE,Puducherry,Criminal Breach of Trust,18.0
+2022,STATE,Andhra Pradesh,Cheating,6098.0
+2022,STATE,Arunachal Pradesh,Cheating,104.0
+2022,STATE,Assam,Cheating,2930.0
+2022,STATE,Bihar,Cheating,6092.0
+2022,STATE,Chhattisgarh,Cheating,1150.0
+2022,STATE,Goa,Cheating,159.0
+2022,STATE,Gujarat,Cheating,2086.0
+2022,STATE,Haryana,Cheating,3016.0
+2022,STATE,Himachal Pradesh,Cheating,293.0
+2022,STATE,Jharkhand,Cheating,1733.0
+2022,STATE,Karnataka,Cheating,5713.0
+2022,STATE,Kerala,Cheating,7771.0
+2022,STATE,Madhya Pradesh,Cheating,2461.0
+2022,STATE,Maharashtra,Cheating,10085.0
+2022,STATE,Manipur,Cheating,70.0
+2022,STATE,Meghalaya,Cheating,270.0
+2022,STATE,Mizoram,Cheating,153.0
+2022,STATE,Nagaland,Cheating,30.0
+2022,STATE,Odisha,Cheating,5267.0
+2022,STATE,Punjab,Cheating,2775.0
+2022,STATE,Rajasthan,Cheating,18338.0
+2022,STATE,Sikkim,Cheating,24.0
+2022,STATE,Tamil Nadu,Cheating,3402.0
+2022,STATE,Telangana,Cheating,20909.0
+2022,STATE,Tripura,Cheating,156.0
+2022,STATE,Uttar Pradesh,Cheating,8542.0
+2022,STATE,Uttarakhand,Cheating,265.0
+2022,STATE,West Bengal,Cheating,7862.0
+2022,STATE,A&N Islands,Cheating,29.0
+2022,STATE,Chandigarh,Cheating,223.0
+2022,STATE,D&N Haveli,Cheating,30.0
+2022,STATE,Daman & Diu,Cheating,2893.0
+2022,STATE,Delhi  UT,Cheating,434.0
+2022,STATE,Jammu & Kashmir,Cheating,12.0
+2022,STATE,Lakshadweep,Cheating,0.0
+2022,STATE,Puducherry,Cheating,42.0
+2022,STATE,Andhra Pradesh,Forgery,266.0
+2022,STATE,Arunachal Pradesh,Forgery,37.0
+2022,STATE,Assam,Forgery,519.0
+2022,STATE,Bihar,Forgery,2438.0
+2022,STATE,Chhattisgarh,Forgery,36.0
+2022,STATE,Goa,Forgery,10.0
+2022,STATE,Gujarat,Forgery,805.0
+2022,STATE,Haryana,Forgery,636.0
+2022,STATE,Himachal Pradesh,Forgery,50.0
+2022,STATE,Jharkhand,Forgery,788.0
+2022,STATE,Karnataka,Forgery,545.0
+2022,STATE,Kerala,Forgery,400.0
+2022,STATE,Madhya Pradesh,Forgery,286.0
+2022,STATE,Maharashtra,Forgery,1480.0
+2022,STATE,Manipur,Forgery,34.0
+2022,STATE,Meghalaya,Forgery,29.0
+2022,STATE,Mizoram,Forgery,13.0
+2022,STATE,Nagaland,Forgery,16.0
+2022,STATE,Odisha,Forgery,1.0
+2022,STATE,Punjab,Forgery,29.0
+2022,STATE,Rajasthan,Forgery,4955.0
+2022,STATE,Sikkim,Forgery,3.0
+2022,STATE,Tamil Nadu,Forgery,425.0
+2022,STATE,Telangana,Forgery,123.0
+2022,STATE,Tripura,Forgery,31.0
+2022,STATE,Uttar Pradesh,Forgery,3917.0
+2022,STATE,Uttarakhand,Forgery,187.0
+2022,STATE,West Bengal,Forgery,1231.0
+2022,STATE,A&N Islands,Forgery,1.0
+2022,STATE,Chandigarh,Forgery,0.0
+2022,STATE,D&N Haveli,Forgery,6.0
+2022,STATE,Daman & Diu,Forgery,360.0
+2022,STATE,Delhi  UT,Forgery,311.0
+2022,STATE,Jammu & Kashmir,Forgery,0.0
+2022,STATE,Lakshadweep,Forgery,0.0
+2022,STATE,Puducherry,Forgery,24.0
+2022,STATE,Andhra Pradesh,Counterfeiting,24.0
+2022,STATE,Arunachal Pradesh,Counterfeiting,2.0
+2022,STATE,Assam,Counterfeiting,72.0
+2022,STATE,Bihar,Counterfeiting,15.0
+2022,STATE,Chhattisgarh,Counterfeiting,7.0
+2022,STATE,Goa,Counterfeiting,0.0
+2022,STATE,Gujarat,Counterfeiting,40.0
+2022,STATE,Haryana,Counterfeiting,14.0
+2022,STATE,Himachal Pradesh,Counterfeiting,1.0
+2022,STATE,Jharkhand,Counterfeiting,4.0
+2022,STATE,Karnataka,Counterfeiting,31.0
+2022,STATE,Kerala,Counterfeiting,35.0
+2022,STATE,Madhya Pradesh,Counterfeiting,21.0
+2022,STATE,Maharashtra,Counterfeiting,52.0
+2022,STATE,Manipur,Counterfeiting,4.0
+2022,STATE,Meghalaya,Counterfeiting,4.0
+2022,STATE,Mizoram,Counterfeiting,7.0
+2022,STATE,Nagaland,Counterfeiting,0.0
+2022,STATE,Odisha,Counterfeiting,12.0
+2022,STATE,Punjab,Counterfeiting,12.0
+2022,STATE,Rajasthan,Counterfeiting,48.0
+2022,STATE,Sikkim,Counterfeiting,0.0
+2022,STATE,Tamil Nadu,Counterfeiting,37.0
+2022,STATE,Telangana,Counterfeiting,19.0
+2022,STATE,Tripura,Counterfeiting,8.0
+2022,STATE,Uttar Pradesh,Counterfeiting,73.0
+2022,STATE,Uttarakhand,Counterfeiting,12.0
+2022,STATE,West Bengal,Counterfeiting,79.0
+2022,STATE,A&N Islands,Counterfeiting,0.0
+2022,STATE,Chandigarh,Counterfeiting,0.0
+2022,STATE,D&N Haveli,Counterfeiting,0.0
+2022,STATE,Daman & Diu,Counterfeiting,34.0
+2022,STATE,Delhi  UT,Counterfeiting,2.0
+2022,STATE,Jammu & Kashmir,Counterfeiting,0.0
+2022,STATE,Lakshadweep,Counterfeiting,0.0
+2022,STATE,Puducherry,Counterfeiting,1.0
+2022,STATE,Andhra Pradesh,Arson,530.0
+2022,STATE,Arunachal Pradesh,Arson,18.0
+2022,STATE,Assam,Arson,275.0
+2022,STATE,Bihar,Arson,181.0
+2022,STATE,Chhattisgarh,Arson,343.0
+2022,STATE,Goa,Arson,15.0
+2022,STATE,Gujarat,Arson,204.0
+2022,STATE,Haryana,Arson,295.0
+2022,STATE,Himachal Pradesh,Arson,74.0
+2022,STATE,Jharkhand,Arson,86.0
+2022,STATE,Karnataka,Arson,251.0
+2022,STATE,Kerala,Arson,256.0
+2022,STATE,Madhya Pradesh,Arson,725.0
+2022,STATE,Maharashtra,Arson,1049.0
+2022,STATE,Manipur,Arson,27.0
+2022,STATE,Meghalaya,Arson,44.0
+2022,STATE,Mizoram,Arson,24.0
+2022,STATE,Nagaland,Arson,4.0
+2022,STATE,Odisha,Arson,627.0
+2022,STATE,Punjab,Arson,80.0
+2022,STATE,Rajasthan,Arson,549.0
+2022,STATE,Sikkim,Arson,13.0
+2022,STATE,Tamil Nadu,Arson,505.0
+2022,STATE,Telangana,Arson,600.0
+2022,STATE,Tripura,Arson,59.0
+2022,STATE,Uttar Pradesh,Arson,366.0
+2022,STATE,Uttarakhand,Arson,25.0
+2022,STATE,West Bengal,Arson,329.0
+2022,STATE,A&N Islands,Arson,1.0
+2022,STATE,Chandigarh,Arson,8.0
+2022,STATE,D&N Haveli,Arson,2.0
+2022,STATE,Daman & Diu,Arson,105.0
+2022,STATE,Delhi  UT,Arson,124.0
+2022,STATE,Jammu & Kashmir,Arson,1.0
+2022,STATE,Lakshadweep,Arson,1.0
+2022,STATE,Puducherry,Arson,15.0
+2022,STATE,Andhra Pradesh,Dowry Deaths,100.0
+2022,STATE,Arunachal Pradesh,Dowry Deaths,0.0
+2022,STATE,Assam,Dowry Deaths,175.0
+2022,STATE,Bihar,Dowry Deaths,1057.0
+2022,STATE,Chhattisgarh,Dowry Deaths,57.0
+2022,STATE,Goa,Dowry Deaths,0.0
+2022,STATE,Gujarat,Dowry Deaths,10.0
+2022,STATE,Haryana,Dowry Deaths,234.0
+2022,STATE,Himachal Pradesh,Dowry Deaths,1.0
+2022,STATE,Jharkhand,Dowry Deaths,208.0
+2022,STATE,Karnataka,Dowry Deaths,165.0
+2022,STATE,Kerala,Dowry Deaths,11.0
+2022,STATE,Madhya Pradesh,Dowry Deaths,518.0
+2022,STATE,Maharashtra,Dowry Deaths,180.0
+2022,STATE,Manipur,Dowry Deaths,0.0
+2022,STATE,Meghalaya,Dowry Deaths,1.0
+2022,STATE,Mizoram,Dowry Deaths,0.0
+2022,STATE,Nagaland,Dowry Deaths,0.0
+2022,STATE,Odisha,Dowry Deaths,263.0
+2022,STATE,Punjab,Dowry Deaths,71.0
+2022,STATE,Rajasthan,Dowry Deaths,451.0
+2022,STATE,Sikkim,Dowry Deaths,0.0
+2022,STATE,Tamil Nadu,Dowry Deaths,29.0
+2022,STATE,Telangana,Dowry Deaths,137.0
+2022,STATE,Tripura,Dowry Deaths,25.0
+2022,STATE,Uttar Pradesh,Dowry Deaths,2138.0
+2022,STATE,Uttarakhand,Dowry Deaths,70.0
+2022,STATE,West Bengal,Dowry Deaths,406.0
+2022,STATE,A&N Islands,Dowry Deaths,0.0
+2022,STATE,Chandigarh,Dowry Deaths,1.0
+2022,STATE,D&N Haveli,Dowry Deaths,1.0
+2022,STATE,Daman & Diu,Dowry Deaths,131.0
+2022,STATE,Delhi  UT,Dowry Deaths,9.0
+2022,STATE,Jammu & Kashmir,Dowry Deaths,0.0
+2022,STATE,Lakshadweep,Dowry Deaths,0.0
+2022,STATE,Puducherry,Dowry Deaths,1.0
+2023,STATE,Andhra Pradesh,Murder,922.0
+2023,STATE,Arunachal Pradesh,Murder,57.0
+2023,STATE,Assam,Murder,1025.0
+2023,STATE,Bihar,Murder,2862.0
+2023,STATE,Chhattisgarh,Murder,958.0
+2023,STATE,Goa,Murder,26.0
+2023,STATE,Gujarat,Murder,968.0
+2023,STATE,Haryana,Murder,1042.0
+2023,STATE,Himachal Pradesh,Murder,93.0
+2023,STATE,Jharkhand,Murder,1463.0
+2023,STATE,Karnataka,Murder,1322.0
+2023,STATE,Kerala,Murder,352.0
+2023,STATE,Madhya Pradesh,Murder,1832.0
+2023,STATE,Maharashtra,Murder,2208.0
+2023,STATE,Manipur,Murder,151.0
+2023,STATE,Meghalaya,Murder,62.0
+2023,STATE,Mizoram,Murder,24.0
+2023,STATE,Nagaland,Murder,19.0
+2023,STATE,Odisha,Murder,1362.0
+2023,STATE,Punjab,Murder,681.0
+2023,STATE,Rajasthan,Murder,1804.0
+2023,STATE,Sikkim,Murder,12.0
+2023,STATE,Tamil Nadu,Murder,1681.0
+2023,STATE,Telangana,Murder,954.0
+2023,STATE,Tripura,Murder,101.0
+2023,STATE,Uttar Pradesh,Murder,3206.0
+2023,STATE,Uttarakhand,Murder,183.0
+2023,STATE,West Bengal,Murder,1686.0
+2023,STATE,A&N Islands,Murder,8.0
+2023,STATE,Chandigarh,Murder,17.0
+2023,STATE,D&N Haveli ,Murder,20.0
+2023,STATE,Delhi UT,Murder,506.0
+2023,STATE,Jammu &Kashmir,Murder,84.0
+2023,STATE,Ladakh,Murder,2.0
+2023,STATE,Lakshadweep,Murder,0.0
+2023,STATE,Puducherry,Murder,28.0
+2023,STATE,Andhra Pradesh,Rape,438.0
+2023,STATE,Arunachal Pradesh,Rape,71.0
+2023,STATE,Assam,Rape,989.0
+2023,STATE,Bihar,Rape,902.0
+2023,STATE,Chhattisgarh,Rape,1171.0
+2023,STATE,Goa,Rape,97.0
+2023,STATE,Gujarat,Rape,634.0
+2023,STATE,Haryana,Rape,1772.0
+2023,STATE,Himachal Pradesh,Rape,344.0
+2023,STATE,Jharkhand,Rape,1221.0
+2023,STATE,Karnataka,Rape,656.0
+2023,STATE,Kerala,Rape,843.0
+2023,STATE,Madhya Pradesh,Rape,2979.0
+2023,STATE,Maharashtra,Rape,2930.0
+2023,STATE,Manipur,Rape,27.0
+2023,STATE,Meghalaya,Rape,66.0
+2023,STATE,Mizoram,Rape,36.0
+2023,STATE,Nagaland,Rape,10.0
+2023,STATE,Odisha,Rape,1195.0
+2023,STATE,Punjab,Rape,457.0
+2023,STATE,Rajasthan,Rape,5078.0
+2023,STATE,Sikkim,Rape,9.0
+2023,STATE,Tamil Nadu,Rape,365.0
+2023,STATE,Telangana,Rape,817.0
+2023,STATE,Tripura,Rape,57.0
+2023,STATE,Uttar Pradesh,Rape,3516.0
+2023,STATE,Uttarakhand,Rape,421.0
+2023,STATE,West Bengal,Rape,1110.0
+2023,STATE,A&N Islands,Rape,14.0
+2023,STATE,Chandigarh,Rape,102.0
+2023,STATE,D&N Haveli ,Rape,6.0
+2023,STATE,Delhi UT,Rape,1094.0
+2023,STATE,Jammu &Kashmir,Rape,231.0
+2023,STATE,Ladakh,Rape,2.0
+2023,STATE,Lakshadweep,Rape,1.0
+2023,STATE,Puducherry,Rape,9.0
+2023,STATE,Andhra Pradesh,Robbery,197.0
+2023,STATE,Arunachal Pradesh,Robbery,35.0
+2023,STATE,Assam,Robbery,679.0
+2023,STATE,Bihar,Robbery,2257.0
+2023,STATE,Chhattisgarh,Robbery,373.0
+2023,STATE,Goa,Robbery,11.0
+2023,STATE,Gujarat,Robbery,541.0
+2023,STATE,Haryana,Robbery,648.0
+2023,STATE,Himachal Pradesh,Robbery,8.0
+2023,STATE,Jharkhand,Robbery,487.0
+2023,STATE,Karnataka,Robbery,1842.0
+2023,STATE,Kerala,Robbery,884.0
+2023,STATE,Madhya Pradesh,Robbery,1251.0
+2023,STATE,Maharashtra,Robbery,5942.0
+2023,STATE,Manipur,Robbery,330.0
+2023,STATE,Meghalaya,Robbery,55.0
+2023,STATE,Mizoram,Robbery,18.0
+2023,STATE,Nagaland,Robbery,10.0
+2023,STATE,Odisha,Robbery,2956.0
+2023,STATE,Punjab,Robbery,107.0
+2023,STATE,Rajasthan,Robbery,1602.0
+2023,STATE,Sikkim,Robbery,2.0
+2023,STATE,Tamil Nadu,Robbery,2212.0
+2023,STATE,Telangana,Robbery,526.0
+2023,STATE,Tripura,Robbery,5.0
+2023,STATE,Uttar Pradesh,Robbery,1354.0
+2023,STATE,Uttarakhand,Robbery,195.0
+2023,STATE,West Bengal,Robbery,285.0
+2023,STATE,A&N Islands,Robbery,5.0
+2023,STATE,Chandigarh,Robbery,17.0
+2023,STATE,D&N Haveli ,Robbery,6.0
+2023,STATE,Delhi UT,Robbery,1654.0
+2023,STATE,Jammu &Kashmir,Robbery,91.0
+2023,STATE,Ladakh,Robbery,0.0
+2023,STATE,Lakshadweep,Robbery,0.0
+2023,STATE,Puducherry,Robbery,14.0
+2023,STATE,Andhra Pradesh,Theft,12443.0
+2023,STATE,Arunachal Pradesh,Theft,842.0
+2023,STATE,Assam,Theft,9760.0
+2023,STATE,Bihar,Theft,47737.0
+2023,STATE,Chhattisgarh,Theft,7484.0
+2023,STATE,Goa,Theft,461.0
+2023,STATE,Gujarat,Theft,21254.0
+2023,STATE,Haryana,Theft,29191.0
+2023,STATE,Himachal Pradesh,Theft,655.0
+2023,STATE,Jharkhand,Theft,10965.0
+2023,STATE,Karnataka,Theft,24966.0
+2023,STATE,Kerala,Theft,4686.0
+2023,STATE,Madhya Pradesh,Theft,35657.0
+2023,STATE,Maharashtra,Theft,89259.0
+2023,STATE,Manipur,Theft,2394.0
+2023,STATE,Meghalaya,Theft,932.0
+2023,STATE,Mizoram,Theft,1167.0
+2023,STATE,Nagaland,Theft,430.0
+2023,STATE,Odisha,Theft,16851.0
+2023,STATE,Punjab,Theft,7559.0
+2023,STATE,Rajasthan,Theft,41416.0
+2023,STATE,Sikkim,Theft,46.0
+2023,STATE,Tamil Nadu,Theft,17788.0
+2023,STATE,Telangana,Theft,16191.0
+2023,STATE,Tripura,Theft,279.0
+2023,STATE,Uttar Pradesh,Theft,43897.0
+2023,STATE,Uttarakhand,Theft,3001.0
+2023,STATE,West Bengal,Theft,9328.0
+2023,STATE,A&N Islands,Theft,65.0
+2023,STATE,Chandigarh,Theft,1412.0
+2023,STATE,D&N Haveli ,Theft,129.0
+2023,STATE,Delhi UT,Theft,228537.0
+2023,STATE,Jammu &Kashmir,Theft,2361.0
+2023,STATE,Ladakh,Theft,15.0
+2023,STATE,Lakshadweep,Theft,20.0
+2023,STATE,Puducherry,Theft,402.0
+2023,STATE,Andhra Pradesh,Riots,268.0
+2023,STATE,Arunachal Pradesh,Riots,20.0
+2023,STATE,Assam,Riots,295.0
+2023,STATE,Bihar,Riots,4182.0
+2023,STATE,Chhattisgarh,Riots,958.0
+2023,STATE,Goa,Riots,31.0
+2023,STATE,Gujarat,Riots,131.0
+2023,STATE,Haryana,Riots,1835.0
+2023,STATE,Himachal Pradesh,Riots,333.0
+2023,STATE,Jharkhand,Riots,1840.0
+2023,STATE,Karnataka,Riots,4164.0
+2023,STATE,Kerala,Riots,1116.0
+2023,STATE,Madhya Pradesh,Riots,855.0
+2023,STATE,Maharashtra,Riots,8861.0
+2023,STATE,Manipur,Riots,5421.0
+2023,STATE,Meghalaya,Riots,6.0
+2023,STATE,Mizoram,Riots,0.0
+2023,STATE,Nagaland,Riots,2.0
+2023,STATE,Odisha,Riots,1655.0
+2023,STATE,Punjab,Riots,0.0
+2023,STATE,Rajasthan,Riots,403.0
+2023,STATE,Sikkim,Riots,7.0
+2023,STATE,Tamil Nadu,Riots,1305.0
+2023,STATE,Telangana,Riots,502.0
+2023,STATE,Tripura,Riots,110.0
+2023,STATE,Uttar Pradesh,Riots,3160.0
+2023,STATE,Uttarakhand,Riots,799.0
+2023,STATE,West Bengal,Riots,477.0
+2023,STATE,A&N Islands,Riots,2.0
+2023,STATE,Chandigarh,Riots,23.0
+2023,STATE,D&N Haveli ,Riots,8.0
+2023,STATE,Delhi UT,Riots,44.0
+2023,STATE,Jammu &Kashmir,Riots,425.0
+2023,STATE,Ladakh,Riots,6.0
+2023,STATE,Lakshadweep,Riots,1.0
+2023,STATE,Puducherry,Riots,15.0
+2023,STATE,Andhra Pradesh,Cheating,5086.0
+2023,STATE,Arunachal Pradesh,Cheating,95.0
+2023,STATE,Assam,Cheating,2911.0
+2023,STATE,Bihar,Cheating,6494.0
+2023,STATE,Chhattisgarh,Cheating,1124.0
+2023,STATE,Goa,Cheating,67.0
+2023,STATE,Gujarat,Cheating,2623.0
+2023,STATE,Haryana,Cheating,3256.0
+2023,STATE,Himachal Pradesh,Cheating,282.0
+2023,STATE,Jharkhand,Cheating,2619.0
+2023,STATE,Karnataka,Cheating,6268.0
+2023,STATE,Kerala,Cheating,9923.0
+2023,STATE,Madhya Pradesh,Cheating,2098.0
+2023,STATE,Maharashtra,Cheating,10816.0
+2023,STATE,Manipur,Cheating,67.0
+2023,STATE,Meghalaya,Cheating,245.0
+2023,STATE,Mizoram,Cheating,157.0
+2023,STATE,Nagaland,Cheating,37.0
+2023,STATE,Odisha,Cheating,4828.0
+2023,STATE,Punjab,Cheating,3076.0
+2023,STATE,Rajasthan,Cheating,17780.0
+2023,STATE,Sikkim,Cheating,24.0
+2023,STATE,Tamil Nadu,Cheating,4254.0
+2023,STATE,Telangana,Cheating,9135.0
+2023,STATE,Tripura,Cheating,75.0
+2023,STATE,Uttar Pradesh,Cheating,7417.0
+2023,STATE,Uttarakhand,Cheating,414.0
+2023,STATE,West Bengal,Cheating,7854.0
+2023,STATE,A&N Islands,Cheating,74.0
+2023,STATE,Chandigarh,Cheating,226.0
+2023,STATE,D&N Haveli ,Cheating,13.0
+2023,STATE,Delhi UT,Cheating,2231.0
+2023,STATE,Jammu &Kashmir,Cheating,467.0
+2023,STATE,Ladakh,Cheating,8.0
+2023,STATE,Lakshadweep,Cheating,5.0
+2023,STATE,Puducherry,Cheating,64.0
+2023,STATE,Andhra Pradesh,Forgery,384.0
+2023,STATE,Arunachal Pradesh,Forgery,29.0
+2023,STATE,Assam,Forgery,505.0
+2023,STATE,Bihar,Forgery,2545.0
+2023,STATE,Chhattisgarh,Forgery,88.0
+2023,STATE,Goa,Forgery,7.0
+2023,STATE,Gujarat,Forgery,1117.0
+2023,STATE,Haryana,Forgery,895.0
+2023,STATE,Himachal Pradesh,Forgery,53.0
+2023,STATE,Jharkhand,Forgery,753.0
+2023,STATE,Karnataka,Forgery,549.0
+2023,STATE,Kerala,Forgery,455.0
+2023,STATE,Madhya Pradesh,Forgery,276.0
+2023,STATE,Maharashtra,Forgery,1526.0
+2023,STATE,Manipur,Forgery,21.0
+2023,STATE,Meghalaya,Forgery,24.0
+2023,STATE,Mizoram,Forgery,16.0
+2023,STATE,Nagaland,Forgery,15.0
+2023,STATE,Odisha,Forgery,5.0
+2023,STATE,Punjab,Forgery,41.0
+2023,STATE,Rajasthan,Forgery,5604.0
+2023,STATE,Sikkim,Forgery,5.0
+2023,STATE,Tamil Nadu,Forgery,249.0
+2023,STATE,Telangana,Forgery,506.0
+2023,STATE,Tripura,Forgery,33.0
+2023,STATE,Uttar Pradesh,Forgery,4150.0
+2023,STATE,Uttarakhand,Forgery,861.0
+2023,STATE,West Bengal,Forgery,1290.0
+2023,STATE,A&N Islands,Forgery,1.0
+2023,STATE,Chandigarh,Forgery,1.0
+2023,STATE,D&N Haveli ,Forgery,7.0
+2023,STATE,Delhi UT,Forgery,276.0
+2023,STATE,Jammu &Kashmir,Forgery,211.0
+2023,STATE,Ladakh,Forgery,4.0
+2023,STATE,Lakshadweep,Forgery,0.0
+2023,STATE,Puducherry,Forgery,22.0
+2023,STATE,Andhra Pradesh,Counterfeiting,18.0
+2023,STATE,Arunachal Pradesh,Counterfeiting,0.0
+2023,STATE,Assam,Counterfeiting,81.0
+2023,STATE,Bihar,Counterfeiting,4.0
+2023,STATE,Chhattisgarh,Counterfeiting,13.0
+2023,STATE,Goa,Counterfeiting,1.0
+2023,STATE,Gujarat,Counterfeiting,34.0
+2023,STATE,Haryana,Counterfeiting,15.0
+2023,STATE,Himachal Pradesh,Counterfeiting,2.0
+2023,STATE,Jharkhand,Counterfeiting,1.0
+2023,STATE,Karnataka,Counterfeiting,29.0
+2023,STATE,Kerala,Counterfeiting,43.0
+2023,STATE,Madhya Pradesh,Counterfeiting,15.0
+2023,STATE,Maharashtra,Counterfeiting,49.0
+2023,STATE,Manipur,Counterfeiting,3.0
+2023,STATE,Meghalaya,Counterfeiting,6.0
+2023,STATE,Mizoram,Counterfeiting,3.0
+2023,STATE,Nagaland,Counterfeiting,0.0
+2023,STATE,Odisha,Counterfeiting,10.0
+2023,STATE,Punjab,Counterfeiting,23.0
+2023,STATE,Rajasthan,Counterfeiting,56.0
+2023,STATE,Sikkim,Counterfeiting,0.0
+2023,STATE,Tamil Nadu,Counterfeiting,35.0
+2023,STATE,Telangana,Counterfeiting,17.0
+2023,STATE,Tripura,Counterfeiting,4.0
+2023,STATE,Uttar Pradesh,Counterfeiting,75.0
+2023,STATE,Uttarakhand,Counterfeiting,4.0
+2023,STATE,West Bengal,Counterfeiting,77.0
+2023,STATE,A&N Islands,Counterfeiting,0.0
+2023,STATE,Chandigarh,Counterfeiting,0.0
+2023,STATE,D&N Haveli ,Counterfeiting,0.0
+2023,STATE,Delhi UT,Counterfeiting,38.0
+2023,STATE,Jammu &Kashmir,Counterfeiting,5.0
+2023,STATE,Ladakh,Counterfeiting,0.0
+2023,STATE,Lakshadweep,Counterfeiting,0.0
+2023,STATE,Puducherry,Counterfeiting,0.0
+2023,STATE,Andhra Pradesh,Arson,466.0
+2023,STATE,Arunachal Pradesh,Arson,14.0
+2023,STATE,Assam,Arson,203.0
+2023,STATE,Bihar,Arson,201.0
+2023,STATE,Chhattisgarh,Arson,270.0
+2023,STATE,Goa,Arson,11.0
+2023,STATE,Gujarat,Arson,170.0
+2023,STATE,Haryana,Arson,351.0
+2023,STATE,Himachal Pradesh,Arson,58.0
+2023,STATE,Jharkhand,Arson,98.0
+2023,STATE,Karnataka,Arson,277.0
+2023,STATE,Kerala,Arson,264.0
+2023,STATE,Madhya Pradesh,Arson,759.0
+2023,STATE,Maharashtra,Arson,1049.0
+2023,STATE,Manipur,Arson,6203.0
+2023,STATE,Meghalaya,Arson,34.0
+2023,STATE,Mizoram,Arson,22.0
+2023,STATE,Nagaland,Arson,13.0
+2023,STATE,Odisha,Arson,624.0
+2023,STATE,Punjab,Arson,71.0
+2023,STATE,Rajasthan,Arson,394.0
+2023,STATE,Sikkim,Arson,11.0
+2023,STATE,Tamil Nadu,Arson,531.0
+2023,STATE,Telangana,Arson,569.0
+2023,STATE,Tripura,Arson,110.0
+2023,STATE,Uttar Pradesh,Arson,305.0
+2023,STATE,Uttarakhand,Arson,9.0
+2023,STATE,West Bengal,Arson,326.0
+2023,STATE,A&N Islands,Arson,1.0
+2023,STATE,Chandigarh,Arson,2.0
+2023,STATE,D&N Haveli ,Arson,6.0
+2023,STATE,Delhi UT,Arson,91.0
+2023,STATE,Jammu &Kashmir,Arson,96.0
+2023,STATE,Ladakh,Arson,0.0
+2023,STATE,Lakshadweep,Arson,1.0
+2023,STATE,Puducherry,Arson,16.0
+2023,STATE,Andhra Pradesh,Dowry Deaths,95.0
+2023,STATE,Arunachal Pradesh,Dowry Deaths,1.0
+2023,STATE,Assam,Dowry Deaths,101.0
+2023,STATE,Bihar,Dowry Deaths,1143.0
+2023,STATE,Chhattisgarh,Dowry Deaths,46.0
+2023,STATE,Goa,Dowry Deaths,1.0
+2023,STATE,Gujarat,Dowry Deaths,12.0
+2023,STATE,Haryana,Dowry Deaths,207.0
+2023,STATE,Himachal Pradesh,Dowry Deaths,0.0
+2023,STATE,Jharkhand,Dowry Deaths,218.0
+2023,STATE,Karnataka,Dowry Deaths,156.0
+2023,STATE,Kerala,Dowry Deaths,8.0
+2023,STATE,Madhya Pradesh,Dowry Deaths,468.0
+2023,STATE,Maharashtra,Dowry Deaths,170.0
+2023,STATE,Manipur,Dowry Deaths,1.0
+2023,STATE,Meghalaya,Dowry Deaths,0.0
+2023,STATE,Mizoram,Dowry Deaths,0.0
+2023,STATE,Nagaland,Dowry Deaths,0.0
+2023,STATE,Odisha,Dowry Deaths,231.0
+2023,STATE,Punjab,Dowry Deaths,44.0
+2023,STATE,Rajasthan,Dowry Deaths,428.0
+2023,STATE,Sikkim,Dowry Deaths,0.0
+2023,STATE,Tamil Nadu,Dowry Deaths,11.0
+2023,STATE,Telangana,Dowry Deaths,147.0
+2023,STATE,Tripura,Dowry Deaths,21.0
+2023,STATE,Uttar Pradesh,Dowry Deaths,2141.0
+2023,STATE,Uttarakhand,Dowry Deaths,48.0
+2023,STATE,West Bengal,Dowry Deaths,350.0
+2023,STATE,A&N Islands,Dowry Deaths,0.0
+2023,STATE,Chandigarh,Dowry Deaths,4.0
+2023,STATE,D&N Haveli ,Dowry Deaths,0.0
+2023,STATE,Delhi UT,Dowry Deaths,115.0
+2023,STATE,Jammu &Kashmir,Dowry Deaths,9.0
+2023,STATE,Ladakh,Dowry Deaths,0.0
+2023,STATE,Lakshadweep,Dowry Deaths,0.0
+2023,STATE,Puducherry,Dowry Deaths,1.0
+2015,CITY,Ahmedabad,Murder,92.0
+2015,CITY,Bengaluru,Murder,188.0
+2015,CITY,Chennai,Murder,140.0
+2015,CITY,Coimbatore,Murder,25.0
+2015,CITY,Ghaziabad,Murder,59.0
+2015,CITY,Hyderabad,Murder,106.0
+2015,CITY,Indore,Murder,70.0
+2015,CITY,Jaipur,Murder,114.0
+2015,CITY,Kanpur,Murder,50.0
+2015,CITY,Kochi,Murder,11.0
+2015,CITY,Kolkata,Murder,59.0
+2015,CITY,Kozhikode,Murder,8.0
+2015,CITY,Lucknow,Murder,115.0
+2015,CITY,Mumbai,Murder,169.0
+2015,CITY,Nagpur,Murder,79.0
+2015,CITY,Patna,Murder,232.0
+2015,CITY,Pune,Murder,125.0
+2015,CITY,Surat,Murder,101.0
+2015,CITY,Ahmedabad,Kidnapping & Abduction,332.0
+2015,CITY,Bengaluru,Kidnapping & Abduction,777.0
+2015,CITY,Chennai,Kidnapping & Abduction,37.0
+2015,CITY,Coimbatore,Kidnapping & Abduction,10.0
+2015,CITY,Ghaziabad,Kidnapping & Abduction,315.0
+2015,CITY,Hyderabad,Kidnapping & Abduction,332.0
+2015,CITY,Indore,Kidnapping & Abduction,453.0
+2015,CITY,Jaipur,Kidnapping & Abduction,630.0
+2015,CITY,Kanpur,Kidnapping & Abduction,259.0
+2015,CITY,Kochi,Kidnapping & Abduction,13.0
+2015,CITY,Kolkata,Kidnapping & Abduction,310.0
+2015,CITY,Kozhikode,Kidnapping & Abduction,10.0
+2015,CITY,Lucknow,Kidnapping & Abduction,285.0
+2015,CITY,Mumbai,Kidnapping & Abduction,1583.0
+2015,CITY,Nagpur,Kidnapping & Abduction,355.0
+2015,CITY,Patna,Kidnapping & Abduction,869.0
+2015,CITY,Pune,Kidnapping & Abduction,707.0
+2015,CITY,Surat,Kidnapping & Abduction,247.0
+2015,CITY,Ahmedabad,Theft,2486.0
+2015,CITY,Bengaluru,Theft,11409.0
+2015,CITY,Chennai,Theft,1052.0
+2015,CITY,Coimbatore,Theft,481.0
+2015,CITY,Ghaziabad,Theft,2649.0
+2015,CITY,Hyderabad,Theft,3547.0
+2015,CITY,Indore,Theft,5455.0
+2015,CITY,Jaipur,Theft,7388.0
+2015,CITY,Kanpur,Theft,1297.0
+2015,CITY,Kochi,Theft,323.0
+2015,CITY,Kolkata,Theft,4183.0
+2015,CITY,Kozhikode,Theft,289.0
+2015,CITY,Lucknow,Theft,3155.0
+2015,CITY,Mumbai,Theft,10422.0
+2015,CITY,Nagpur,Theft,3044.0
+2015,CITY,Patna,Theft,3993.0
+2015,CITY,Pune,Theft,5037.0
+2015,CITY,Surat,Theft,1168.0
+2015,CITY,Ahmedabad,Riots,118.0
+2015,CITY,Bengaluru,Riots,373.0
+2015,CITY,Chennai,Riots,151.0
+2015,CITY,Coimbatore,Riots,38.0
+2015,CITY,Ghaziabad,Riots,30.0
+2015,CITY,Hyderabad,Riots,42.0
+2015,CITY,Indore,Riots,47.0
+2015,CITY,Jaipur,Riots,71.0
+2015,CITY,Kanpur,Riots,96.0
+2015,CITY,Kochi,Riots,43.0
+2015,CITY,Kolkata,Riots,293.0
+2015,CITY,Kozhikode,Riots,226.0
+2015,CITY,Lucknow,Riots,113.0
+2015,CITY,Mumbai,Riots,396.0
+2015,CITY,Nagpur,Riots,142.0
+2015,CITY,Patna,Riots,725.0
+2015,CITY,Pune,Riots,259.0
+2015,CITY,Surat,Riots,115.0
+2015,CITY,Ahmedabad,Criminal Breach of Trust,168.0
+2015,CITY,Bengaluru,Criminal Breach of Trust,112.0
+2015,CITY,Chennai,Criminal Breach of Trust,66.0
+2015,CITY,Coimbatore,Criminal Breach of Trust,12.0
+2015,CITY,Ghaziabad,Criminal Breach of Trust,133.0
+2015,CITY,Hyderabad,Criminal Breach of Trust,92.0
+2015,CITY,Indore,Criminal Breach of Trust,44.0
+2015,CITY,Jaipur,Criminal Breach of Trust,184.0
+2015,CITY,Kanpur,Criminal Breach of Trust,99.0
+2015,CITY,Kochi,Criminal Breach of Trust,18.0
+2015,CITY,Kolkata,Criminal Breach of Trust,277.0
+2015,CITY,Kozhikode,Criminal Breach of Trust,23.0
+2015,CITY,Lucknow,Criminal Breach of Trust,328.0
+2015,CITY,Mumbai,Criminal Breach of Trust,761.0
+2015,CITY,Nagpur,Criminal Breach of Trust,73.0
+2015,CITY,Patna,Criminal Breach of Trust,82.0
+2015,CITY,Pune,Criminal Breach of Trust,108.0
+2015,CITY,Surat,Criminal Breach of Trust,21.0
+2015,CITY,Ahmedabad,Cheating,179.0
+2015,CITY,Bengaluru,Cheating,3333.0
+2015,CITY,Chennai,Cheating,272.0
+2015,CITY,Coimbatore,Cheating,155.0
+2015,CITY,Ghaziabad,Cheating,286.0
+2015,CITY,Hyderabad,Cheating,2171.0
+2015,CITY,Indore,Cheating,130.0
+2015,CITY,Jaipur,Cheating,5424.0
+2015,CITY,Kanpur,Cheating,326.0
+2015,CITY,Kochi,Cheating,563.0
+2015,CITY,Kolkata,Cheating,1870.0
+2015,CITY,Kozhikode,Cheating,219.0
+2015,CITY,Lucknow,Cheating,887.0
+2015,CITY,Mumbai,Cheating,2937.0
+2015,CITY,Nagpur,Cheating,313.0
+2015,CITY,Patna,Cheating,1517.0
+2015,CITY,Pune,Cheating,784.0
+2015,CITY,Surat,Cheating,357.0
+2015,CITY,Ahmedabad,Forgery,23.0
+2015,CITY,Bengaluru,Forgery,45.0
+2015,CITY,Chennai,Forgery,150.0
+2015,CITY,Coimbatore,Forgery,3.0
+2015,CITY,Ghaziabad,Forgery,0.0
+2015,CITY,Hyderabad,Forgery,37.0
+2015,CITY,Indore,Forgery,27.0
+2015,CITY,Jaipur,Forgery,4.0
+2015,CITY,Kanpur,Forgery,0.0
+2015,CITY,Kochi,Forgery,11.0
+2015,CITY,Kolkata,Forgery,10.0
+2015,CITY,Kozhikode,Forgery,18.0
+2015,CITY,Lucknow,Forgery,0.0
+2015,CITY,Mumbai,Forgery,754.0
+2015,CITY,Nagpur,Forgery,77.0
+2015,CITY,Patna,Forgery,0.0
+2015,CITY,Pune,Forgery,3.0
+2015,CITY,Surat,Forgery,38.0
+2015,CITY,Ahmedabad,Counterfeiting,8.0
+2015,CITY,Bengaluru,Counterfeiting,29.0
+2015,CITY,Chennai,Counterfeiting,70.0
+2015,CITY,Coimbatore,Counterfeiting,1.0
+2015,CITY,Ghaziabad,Counterfeiting,14.0
+2015,CITY,Hyderabad,Counterfeiting,26.0
+2015,CITY,Indore,Counterfeiting,4.0
+2015,CITY,Jaipur,Counterfeiting,1.0
+2015,CITY,Kanpur,Counterfeiting,3.0
+2015,CITY,Kochi,Counterfeiting,6.0
+2015,CITY,Kolkata,Counterfeiting,14.0
+2015,CITY,Kozhikode,Counterfeiting,3.0
+2015,CITY,Lucknow,Counterfeiting,7.0
+2015,CITY,Mumbai,Counterfeiting,50.0
+2015,CITY,Nagpur,Counterfeiting,1.0
+2015,CITY,Patna,Counterfeiting,9.0
+2015,CITY,Pune,Counterfeiting,12.0
+2015,CITY,Surat,Counterfeiting,5.0
+2015,CITY,Ahmedabad,Arson,11.0
+2015,CITY,Bengaluru,Arson,99.0
+2015,CITY,Chennai,Arson,20.0
+2015,CITY,Coimbatore,Arson,12.0
+2015,CITY,Ghaziabad,Arson,0.0
+2015,CITY,Hyderabad,Arson,8.0
+2015,CITY,Indore,Arson,56.0
+2015,CITY,Jaipur,Arson,23.0
+2015,CITY,Kanpur,Arson,5.0
+2015,CITY,Kochi,Arson,7.0
+2015,CITY,Kolkata,Arson,0.0
+2015,CITY,Kozhikode,Arson,27.0
+2015,CITY,Lucknow,Arson,0.0
+2015,CITY,Mumbai,Arson,20.0
+2015,CITY,Nagpur,Arson,34.0
+2015,CITY,Patna,Arson,0.0
+2015,CITY,Pune,Arson,57.0
+2015,CITY,Surat,Arson,4.0
+2015,CITY,Ahmedabad,Grievous Hurt,169.0
+2015,CITY,Bengaluru,Grievous Hurt,190.0
+2015,CITY,Chennai,Grievous Hurt,50.0
+2015,CITY,Coimbatore,Grievous Hurt,22.0
+2015,CITY,Ghaziabad,Grievous Hurt,13.0
+2015,CITY,Hyderabad,Grievous Hurt,131.0
+2015,CITY,Indore,Grievous Hurt,74.0
+2015,CITY,Jaipur,Grievous Hurt,8.0
+2015,CITY,Kanpur,Grievous Hurt,73.0
+2015,CITY,Kochi,Grievous Hurt,82.0
+2015,CITY,Kolkata,Grievous Hurt,487.0
+2015,CITY,Kozhikode,Grievous Hurt,36.0
+2015,CITY,Lucknow,Grievous Hurt,25.0
+2015,CITY,Mumbai,Grievous Hurt,1512.0
+2015,CITY,Nagpur,Grievous Hurt,233.0
+2015,CITY,Patna,Grievous Hurt,3112.0
+2015,CITY,Pune,Grievous Hurt,649.0
+2015,CITY,Surat,Grievous Hurt,175.0
+2015,CITY,Ahmedabad,Dowry Deaths,1.0
+2015,CITY,Bengaluru,Dowry Deaths,54.0
+2015,CITY,Chennai,Dowry Deaths,7.0
+2015,CITY,Coimbatore,Dowry Deaths,1.0
+2015,CITY,Ghaziabad,Dowry Deaths,24.0
+2015,CITY,Hyderabad,Dowry Deaths,25.0
+2015,CITY,Indore,Dowry Deaths,17.0
+2015,CITY,Jaipur,Dowry Deaths,30.0
+2015,CITY,Kanpur,Dowry Deaths,25.0
+2015,CITY,Kochi,Dowry Deaths,0.0
+2015,CITY,Kolkata,Dowry Deaths,15.0
+2015,CITY,Kozhikode,Dowry Deaths,1.0
+2015,CITY,Lucknow,Dowry Deaths,12.0
+2015,CITY,Mumbai,Dowry Deaths,9.0
+2015,CITY,Nagpur,Dowry Deaths,9.0
+2015,CITY,Patna,Dowry Deaths,74.0
+2015,CITY,Pune,Dowry Deaths,17.0
+2015,CITY,Surat,Dowry Deaths,1.0
+2016,CITY,Ahmedabad,Murder,103.0
+2016,CITY,Bengaluru,Murder,229.0
+2016,CITY,Chennai,Murder,133.0
+2016,CITY,Coimbatore,Murder,27.0
+2016,CITY,Delhi,Murder,479.0
+2016,CITY,Ghaziabad,Murder,59.0
+2016,CITY,Hyderabad,Murder,86.0
+2016,CITY,Indore,Murder,58.0
+2016,CITY,Jaipur,Murder,97.0
+2016,CITY,Kanpur,Murder,69.0
+2016,CITY,Kochi,Murder,10.0
+2016,CITY,Kolkata,Murder,78.0
+2016,CITY,Kozhikode,Murder,3.0
+2016,CITY,Lucknow,Murder,97.0
+2016,CITY,Mumbai,Murder,147.0
+2016,CITY,Nagpur,Murder,92.0
+2016,CITY,Patna,Murder,195.0
+2016,CITY,Pune,Murder,130.0
+2016,CITY,Surat,Murder,102.0
+2016,CITY,Ahmedabad,Rape,112.0
+2016,CITY,Bengaluru,Rape,321.0
+2016,CITY,Chennai,Rape,25.0
+2016,CITY,Coimbatore,Rape,0.0
+2016,CITY,Delhi,Rape,1996.0
+2016,CITY,Ghaziabad,Rape,105.0
+2016,CITY,Hyderabad,Rape,170.0
+2016,CITY,Indore,Rape,179.0
+2016,CITY,Jaipur,Rape,330.0
+2016,CITY,Kanpur,Rape,54.0
+2016,CITY,Kochi,Rape,62.0
+2016,CITY,Kolkata,Rape,15.0
+2016,CITY,Kozhikode,Rape,52.0
+2016,CITY,Lucknow,Rape,102.0
+2016,CITY,Mumbai,Rape,712.0
+2016,CITY,Nagpur,Rape,171.0
+2016,CITY,Patna,Rape,54.0
+2016,CITY,Pune,Rape,354.0
+2016,CITY,Surat,Rape,121.0
+2016,CITY,Ahmedabad,Robbery,125.0
+2016,CITY,Bengaluru,Robbery,789.0
+2016,CITY,Chennai,Robbery,103.0
+2016,CITY,Coimbatore,Robbery,87.0
+2016,CITY,Delhi,Robbery,4560.0
+2016,CITY,Ghaziabad,Robbery,55.0
+2016,CITY,Hyderabad,Robbery,181.0
+2016,CITY,Indore,Robbery,106.0
+2016,CITY,Jaipur,Robbery,130.0
+2016,CITY,Kanpur,Robbery,71.0
+2016,CITY,Kochi,Robbery,42.0
+2016,CITY,Kolkata,Robbery,35.0
+2016,CITY,Kozhikode,Robbery,62.0
+2016,CITY,Lucknow,Robbery,84.0
+2016,CITY,Mumbai,Robbery,1145.0
+2016,CITY,Nagpur,Robbery,340.0
+2016,CITY,Patna,Robbery,137.0
+2016,CITY,Pune,Robbery,490.0
+2016,CITY,Surat,Robbery,63.0
+2016,CITY,Ahmedabad,Theft,2624.0
+2016,CITY,Bengaluru,Theft,10578.0
+2016,CITY,Chennai,Theft,3070.0
+2016,CITY,Coimbatore,Theft,472.0
+2016,CITY,Delhi,Theft,126467.0
+2016,CITY,Ghaziabad,Theft,3696.0
+2016,CITY,Hyderabad,Theft,3061.0
+2016,CITY,Indore,Theft,3791.0
+2016,CITY,Jaipur,Theft,7155.0
+2016,CITY,Kanpur,Theft,1487.0
+2016,CITY,Kochi,Theft,239.0
+2016,CITY,Kolkata,Theft,4187.0
+2016,CITY,Kozhikode,Theft,176.0
+2016,CITY,Lucknow,Theft,4642.0
+2016,CITY,Mumbai,Theft,9839.0
+2016,CITY,Nagpur,Theft,3002.0
+2016,CITY,Patna,Theft,3379.0
+2016,CITY,Pune,Theft,5520.0
+2016,CITY,Surat,Theft,1174.0
+2016,CITY,Ahmedabad,Riots,117.0
+2016,CITY,Bengaluru,Riots,524.0
+2016,CITY,Chennai,Riots,94.0
+2016,CITY,Coimbatore,Riots,37.0
+2016,CITY,Delhi,Riots,75.0
+2016,CITY,Ghaziabad,Riots,39.0
+2016,CITY,Hyderabad,Riots,39.0
+2016,CITY,Indore,Riots,21.0
+2016,CITY,Jaipur,Riots,37.0
+2016,CITY,Kanpur,Riots,88.0
+2016,CITY,Kochi,Riots,32.0
+2016,CITY,Kolkata,Riots,190.0
+2016,CITY,Kozhikode,Riots,189.0
+2016,CITY,Lucknow,Riots,137.0
+2016,CITY,Mumbai,Riots,473.0
+2016,CITY,Nagpur,Riots,132.0
+2016,CITY,Patna,Riots,565.0
+2016,CITY,Pune,Riots,267.0
+2016,CITY,Surat,Riots,55.0
+2016,CITY,Ahmedabad,Cheating,202.0
+2016,CITY,Bengaluru,Cheating,3309.0
+2016,CITY,Chennai,Cheating,262.0
+2016,CITY,Coimbatore,Cheating,109.0
+2016,CITY,Delhi,Cheating,4957.0
+2016,CITY,Ghaziabad,Cheating,308.0
+2016,CITY,Hyderabad,Cheating,2081.0
+2016,CITY,Indore,Cheating,160.0
+2016,CITY,Jaipur,Cheating,4596.0
+2016,CITY,Kanpur,Cheating,392.0
+2016,CITY,Kochi,Cheating,553.0
+2016,CITY,Kolkata,Cheating,1823.0
+2016,CITY,Kozhikode,Cheating,121.0
+2016,CITY,Lucknow,Cheating,1151.0
+2016,CITY,Mumbai,Cheating,2637.0
+2016,CITY,Nagpur,Cheating,380.0
+2016,CITY,Patna,Cheating,1274.0
+2016,CITY,Pune,Cheating,952.0
+2016,CITY,Surat,Cheating,391.0
+2016,CITY,Ahmedabad,Forgery,11.0
+2016,CITY,Bengaluru,Forgery,52.0
+2016,CITY,Chennai,Forgery,106.0
+2016,CITY,Coimbatore,Forgery,4.0
+2016,CITY,Delhi,Forgery,387.0
+2016,CITY,Ghaziabad,Forgery,0.0
+2016,CITY,Hyderabad,Forgery,22.0
+2016,CITY,Indore,Forgery,121.0
+2016,CITY,Jaipur,Forgery,1.0
+2016,CITY,Kanpur,Forgery,0.0
+2016,CITY,Kochi,Forgery,9.0
+2016,CITY,Kolkata,Forgery,65.0
+2016,CITY,Kozhikode,Forgery,11.0
+2016,CITY,Lucknow,Forgery,0.0
+2016,CITY,Mumbai,Forgery,808.0
+2016,CITY,Nagpur,Forgery,15.0
+2016,CITY,Patna,Forgery,0.0
+2016,CITY,Pune,Forgery,20.0
+2016,CITY,Surat,Forgery,25.0
+2016,CITY,Ahmedabad,Counterfeiting,12.0
+2016,CITY,Bengaluru,Counterfeiting,39.0
+2016,CITY,Chennai,Counterfeiting,45.0
+2016,CITY,Coimbatore,Counterfeiting,1.0
+2016,CITY,Delhi,Counterfeiting,79.0
+2016,CITY,Ghaziabad,Counterfeiting,9.0
+2016,CITY,Hyderabad,Counterfeiting,23.0
+2016,CITY,Indore,Counterfeiting,3.0
+2016,CITY,Jaipur,Counterfeiting,2.0
+2016,CITY,Kanpur,Counterfeiting,24.0
+2016,CITY,Kochi,Counterfeiting,0.0
+2016,CITY,Kolkata,Counterfeiting,18.0
+2016,CITY,Kozhikode,Counterfeiting,1.0
+2016,CITY,Lucknow,Counterfeiting,4.0
+2016,CITY,Mumbai,Counterfeiting,24.0
+2016,CITY,Nagpur,Counterfeiting,1.0
+2016,CITY,Patna,Counterfeiting,3.0
+2016,CITY,Pune,Counterfeiting,5.0
+2016,CITY,Surat,Counterfeiting,7.0
+2016,CITY,Ahmedabad,Arson,18.0
+2016,CITY,Bengaluru,Arson,137.0
+2016,CITY,Chennai,Arson,21.0
+2016,CITY,Coimbatore,Arson,8.0
+2016,CITY,Delhi,Arson,171.0
+2016,CITY,Ghaziabad,Arson,1.0
+2016,CITY,Hyderabad,Arson,23.0
+2016,CITY,Indore,Arson,15.0
+2016,CITY,Jaipur,Arson,10.0
+2016,CITY,Kanpur,Arson,2.0
+2016,CITY,Kochi,Arson,6.0
+2016,CITY,Kolkata,Arson,2.0
+2016,CITY,Kozhikode,Arson,26.0
+2016,CITY,Lucknow,Arson,54.0
+2016,CITY,Mumbai,Arson,30.0
+2016,CITY,Nagpur,Arson,33.0
+2016,CITY,Patna,Arson,0.0
+2016,CITY,Pune,Arson,72.0
+2016,CITY,Surat,Arson,7.0
+2016,CITY,Ahmedabad,Dowry Deaths,2.0
+2016,CITY,Bengaluru,Dowry Deaths,57.0
+2016,CITY,Chennai,Dowry Deaths,5.0
+2016,CITY,Coimbatore,Dowry Deaths,1.0
+2016,CITY,Delhi,Dowry Deaths,144.0
+2016,CITY,Ghaziabad,Dowry Deaths,20.0
+2016,CITY,Hyderabad,Dowry Deaths,18.0
+2016,CITY,Indore,Dowry Deaths,19.0
+2016,CITY,Jaipur,Dowry Deaths,31.0
+2016,CITY,Kanpur,Dowry Deaths,50.0
+2016,CITY,Kochi,Dowry Deaths,1.0
+2016,CITY,Kolkata,Dowry Deaths,10.0
+2016,CITY,Kozhikode,Dowry Deaths,2.0
+2016,CITY,Lucknow,Dowry Deaths,42.0
+2016,CITY,Mumbai,Dowry Deaths,12.0
+2016,CITY,Nagpur,Dowry Deaths,6.0
+2016,CITY,Patna,Dowry Deaths,76.0
+2016,CITY,Pune,Dowry Deaths,10.0
+2016,CITY,Surat,Dowry Deaths,0.0
+2017,CITY,Ahmedabad,Murder,90.0
+2017,CITY,Bengaluru,Murder,235.0
+2017,CITY,Chennai,Murder,154.0
+2017,CITY,Coimbatore,Murder,21.0
+2017,CITY,Delhi,Murder,400.0
+2017,CITY,Ghaziabad,Murder,52.0
+2017,CITY,Hyderabad,Murder,64.0
+2017,CITY,Indore,Murder,64.0
+2017,CITY,Jaipur,Murder,90.0
+2017,CITY,Kanpur,Murder,51.0
+2017,CITY,Kochi,Murder,11.0
+2017,CITY,Kolkata,Murder,64.0
+2017,CITY,Kozhikode,Murder,7.0
+2017,CITY,Lucknow,Murder,79.0
+2017,CITY,Mumbai,Murder,127.0
+2017,CITY,Nagpur,Murder,85.0
+2017,CITY,Patna,Murder,183.0
+2017,CITY,Pune,Murder,110.0
+2017,CITY,Surat,Murder,89.0
+2017,CITY,Ahmedabad,Rape,64.0
+2017,CITY,Bengaluru,Rape,130.0
+2017,CITY,Chennai,Rape,31.0
+2017,CITY,Coimbatore,Rape,0.0
+2017,CITY,Delhi,Rape,1168.0
+2017,CITY,Ghaziabad,Rape,62.0
+2017,CITY,Hyderabad,Rape,59.0
+2017,CITY,Indore,Rape,206.0
+2017,CITY,Jaipur,Rape,210.0
+2017,CITY,Kanpur,Rape,73.0
+2017,CITY,Kochi,Rape,85.0
+2017,CITY,Kolkata,Rape,15.0
+2017,CITY,Kozhikode,Rape,54.0
+2017,CITY,Lucknow,Rape,128.0
+2017,CITY,Mumbai,Rape,287.0
+2017,CITY,Nagpur,Rape,71.0
+2017,CITY,Patna,Rape,31.0
+2017,CITY,Pune,Rape,134.0
+2017,CITY,Surat,Rape,32.0
+2017,CITY,Ahmedabad,Kidnapping & Abduction,263.0
+2017,CITY,Bengaluru,Kidnapping & Abduction,1050.0
+2017,CITY,Chennai,Kidnapping & Abduction,54.0
+2017,CITY,Coimbatore,Kidnapping & Abduction,5.0
+2017,CITY,Delhi,Kidnapping & Abduction,5203.0
+2017,CITY,Ghaziabad,Kidnapping & Abduction,532.0
+2017,CITY,Hyderabad,Kidnapping & Abduction,341.0
+2017,CITY,Indore,Kidnapping & Abduction,669.0
+2017,CITY,Jaipur,Kidnapping & Abduction,520.0
+2017,CITY,Kanpur,Kidnapping & Abduction,541.0
+2017,CITY,Kochi,Kidnapping & Abduction,19.0
+2017,CITY,Kolkata,Kidnapping & Abduction,374.0
+2017,CITY,Kozhikode,Kidnapping & Abduction,13.0
+2017,CITY,Lucknow,Kidnapping & Abduction,684.0
+2017,CITY,Mumbai,Kidnapping & Abduction,2159.0
+2017,CITY,Nagpur,Kidnapping & Abduction,494.0
+2017,CITY,Patna,Kidnapping & Abduction,542.0
+2017,CITY,Pune,Kidnapping & Abduction,964.0
+2017,CITY,Surat,Kidnapping & Abduction,332.0
+2017,CITY,Ahmedabad,Robbery,253.0
+2017,CITY,Bengaluru,Robbery,948.0
+2017,CITY,Chennai,Robbery,155.0
+2017,CITY,Coimbatore,Robbery,93.0
+2017,CITY,Delhi,Robbery,2838.0
+2017,CITY,Ghaziabad,Robbery,81.0
+2017,CITY,Hyderabad,Robbery,128.0
+2017,CITY,Indore,Robbery,91.0
+2017,CITY,Jaipur,Robbery,93.0
+2017,CITY,Kanpur,Robbery,99.0
+2017,CITY,Kochi,Robbery,31.0
+2017,CITY,Kolkata,Robbery,21.0
+2017,CITY,Kozhikode,Robbery,59.0
+2017,CITY,Lucknow,Robbery,273.0
+2017,CITY,Mumbai,Robbery,987.0
+2017,CITY,Nagpur,Robbery,321.0
+2017,CITY,Patna,Robbery,139.0
+2017,CITY,Pune,Robbery,395.0
+2017,CITY,Surat,Robbery,159.0
+2017,CITY,Ahmedabad,Theft,3246.0
+2017,CITY,Bengaluru,Theft,10804.0
+2017,CITY,Chennai,Theft,4158.0
+2017,CITY,Coimbatore,Theft,449.0
+2017,CITY,Delhi,Theft,191818.0
+2017,CITY,Ghaziabad,Theft,3095.0
+2017,CITY,Hyderabad,Theft,2509.0
+2017,CITY,Indore,Theft,3709.0
+2017,CITY,Jaipur,Theft,6767.0
+2017,CITY,Kanpur,Theft,1833.0
+2017,CITY,Kochi,Theft,311.0
+2017,CITY,Kolkata,Theft,3493.0
+2017,CITY,Kozhikode,Theft,219.0
+2017,CITY,Lucknow,Theft,4677.0
+2017,CITY,Mumbai,Theft,9718.0
+2017,CITY,Nagpur,Theft,3149.0
+2017,CITY,Patna,Theft,4345.0
+2017,CITY,Pune,Theft,5466.0
+2017,CITY,Surat,Theft,1905.0
+2017,CITY,Ahmedabad,Riots,135.0
+2017,CITY,Bengaluru,Riots,272.0
+2017,CITY,Chennai,Riots,144.0
+2017,CITY,Coimbatore,Riots,15.0
+2017,CITY,Delhi,Riots,41.0
+2017,CITY,Ghaziabad,Riots,38.0
+2017,CITY,Hyderabad,Riots,37.0
+2017,CITY,Indore,Riots,24.0
+2017,CITY,Jaipur,Riots,44.0
+2017,CITY,Kanpur,Riots,172.0
+2017,CITY,Kochi,Riots,29.0
+2017,CITY,Kolkata,Riots,148.0
+2017,CITY,Kozhikode,Riots,231.0
+2017,CITY,Lucknow,Riots,171.0
+2017,CITY,Mumbai,Riots,435.0
+2017,CITY,Nagpur,Riots,116.0
+2017,CITY,Patna,Riots,487.0
+2017,CITY,Pune,Riots,264.0
+2017,CITY,Surat,Riots,121.0
+2017,CITY,Ahmedabad,Cheating,422.0
+2017,CITY,Bengaluru,Cheating,2539.0
+2017,CITY,Chennai,Cheating,465.0
+2017,CITY,Coimbatore,Cheating,136.0
+2017,CITY,Delhi,Cheating,2746.0
+2017,CITY,Ghaziabad,Cheating,12.0
+2017,CITY,Hyderabad,Cheating,1519.0
+2017,CITY,Indore,Cheating,175.0
+2017,CITY,Jaipur,Cheating,2023.0
+2017,CITY,Kanpur,Cheating,555.0
+2017,CITY,Kochi,Cheating,359.0
+2017,CITY,Kolkata,Cheating,1882.0
+2017,CITY,Kozhikode,Cheating,130.0
+2017,CITY,Lucknow,Cheating,532.0
+2017,CITY,Mumbai,Cheating,2829.0
+2017,CITY,Nagpur,Cheating,393.0
+2017,CITY,Patna,Cheating,61.0
+2017,CITY,Pune,Cheating,587.0
+2017,CITY,Surat,Cheating,637.0
+2017,CITY,Ahmedabad,Forgery,46.0
+2017,CITY,Bengaluru,Forgery,38.0
+2017,CITY,Chennai,Forgery,171.0
+2017,CITY,Coimbatore,Forgery,4.0
+2017,CITY,Delhi,Forgery,384.0
+2017,CITY,Ghaziabad,Forgery,323.0
+2017,CITY,Hyderabad,Forgery,334.0
+2017,CITY,Indore,Forgery,44.0
+2017,CITY,Jaipur,Forgery,181.0
+2017,CITY,Kanpur,Forgery,0.0
+2017,CITY,Kochi,Forgery,14.0
+2017,CITY,Kolkata,Forgery,55.0
+2017,CITY,Kozhikode,Forgery,22.0
+2017,CITY,Lucknow,Forgery,675.0
+2017,CITY,Mumbai,Forgery,320.0
+2017,CITY,Nagpur,Forgery,29.0
+2017,CITY,Patna,Forgery,15.0
+2017,CITY,Pune,Forgery,40.0
+2017,CITY,Surat,Forgery,12.0
+2017,CITY,Ahmedabad,Counterfeiting,6.0
+2017,CITY,Bengaluru,Counterfeiting,10.0
+2017,CITY,Chennai,Counterfeiting,6.0
+2017,CITY,Coimbatore,Counterfeiting,0.0
+2017,CITY,Delhi,Counterfeiting,65.0
+2017,CITY,Ghaziabad,Counterfeiting,5.0
+2017,CITY,Hyderabad,Counterfeiting,9.0
+2017,CITY,Indore,Counterfeiting,2.0
+2017,CITY,Jaipur,Counterfeiting,20.0
+2017,CITY,Kanpur,Counterfeiting,28.0
+2017,CITY,Kochi,Counterfeiting,0.0
+2017,CITY,Kolkata,Counterfeiting,12.0
+2017,CITY,Kozhikode,Counterfeiting,3.0
+2017,CITY,Lucknow,Counterfeiting,9.0
+2017,CITY,Mumbai,Counterfeiting,18.0
+2017,CITY,Nagpur,Counterfeiting,3.0
+2017,CITY,Patna,Counterfeiting,1.0
+2017,CITY,Pune,Counterfeiting,2.0
+2017,CITY,Surat,Counterfeiting,7.0
+2017,CITY,Ahmedabad,Arson,22.0
+2017,CITY,Bengaluru,Arson,86.0
+2017,CITY,Chennai,Arson,17.0
+2017,CITY,Coimbatore,Arson,5.0
+2017,CITY,Delhi,Arson,127.0
+2017,CITY,Ghaziabad,Arson,1.0
+2017,CITY,Hyderabad,Arson,16.0
+2017,CITY,Indore,Arson,20.0
+2017,CITY,Jaipur,Arson,12.0
+2017,CITY,Kanpur,Arson,1.0
+2017,CITY,Kochi,Arson,4.0
+2017,CITY,Kolkata,Arson,7.0
+2017,CITY,Kozhikode,Arson,12.0
+2017,CITY,Lucknow,Arson,32.0
+2017,CITY,Mumbai,Arson,14.0
+2017,CITY,Nagpur,Arson,38.0
+2017,CITY,Patna,Arson,0.0
+2017,CITY,Pune,Arson,58.0
+2017,CITY,Surat,Arson,8.0
+2017,CITY,Ahmedabad,Dowry Deaths,2.0
+2017,CITY,Bengaluru,Dowry Deaths,48.0
+2017,CITY,Chennai,Dowry Deaths,3.0
+2017,CITY,Coimbatore,Dowry Deaths,0.0
+2017,CITY,Delhi,Dowry Deaths,102.0
+2017,CITY,Ghaziabad,Dowry Deaths,22.0
+2017,CITY,Hyderabad,Dowry Deaths,27.0
+2017,CITY,Indore,Dowry Deaths,14.0
+2017,CITY,Jaipur,Dowry Deaths,35.0
+2017,CITY,Kanpur,Dowry Deaths,34.0
+2017,CITY,Kochi,Dowry Deaths,0.0
+2017,CITY,Kolkata,Dowry Deaths,13.0
+2017,CITY,Kozhikode,Dowry Deaths,0.0
+2017,CITY,Lucknow,Dowry Deaths,35.0
+2017,CITY,Mumbai,Dowry Deaths,11.0
+2017,CITY,Nagpur,Dowry Deaths,8.0
+2017,CITY,Patna,Dowry Deaths,65.0
+2017,CITY,Pune,Dowry Deaths,7.0
+2017,CITY,Surat,Dowry Deaths,0.0
+2018,CITY,Ahmedabad,Murder,98.0
+2018,CITY,Bengaluru,Murder,218.0
+2018,CITY,Chennai,Murder,172.0
+2018,CITY,Coimbatore,Murder,31.0
+2018,CITY,Delhi,Murder,416.0
+2018,CITY,Ghaziabad,Murder,52.0
+2018,CITY,Hyderabad,Murder,81.0
+2018,CITY,Indore,Murder,57.0
+2018,CITY,Jaipur,Murder,96.0
+2018,CITY,Kanpur,Murder,51.0
+2018,CITY,Kochi,Murder,12.0
+2018,CITY,Kolkata,Murder,55.0
+2018,CITY,Kozhikode,Murder,8.0
+2018,CITY,Lucknow,Murder,84.0
+2018,CITY,Mumbai,Murder,164.0
+2018,CITY,Nagpur,Murder,72.0
+2018,CITY,Patna,Murder,91.0
+2018,CITY,Pune,Murder,73.0
+2018,CITY,Surat,Murder,108.0
+2018,CITY,Ahmedabad,Kidnapping & Abduction,277.0
+2018,CITY,Bengaluru,Kidnapping & Abduction,1090.0
+2018,CITY,Chennai,Kidnapping & Abduction,56.0
+2018,CITY,Coimbatore,Kidnapping & Abduction,10.0
+2018,CITY,Delhi,Kidnapping & Abduction,5124.0
+2018,CITY,Ghaziabad,Kidnapping & Abduction,547.0
+2018,CITY,Hyderabad,Kidnapping & Abduction,411.0
+2018,CITY,Indore,Kidnapping & Abduction,523.0
+2018,CITY,Jaipur,Kidnapping & Abduction,537.0
+2018,CITY,Kanpur,Kidnapping & Abduction,541.0
+2018,CITY,Kochi,Kidnapping & Abduction,11.0
+2018,CITY,Kolkata,Kidnapping & Abduction,378.0
+2018,CITY,Kozhikode,Kidnapping & Abduction,19.0
+2018,CITY,Lucknow,Kidnapping & Abduction,1112.0
+2018,CITY,Mumbai,Kidnapping & Abduction,2202.0
+2018,CITY,Nagpur,Kidnapping & Abduction,498.0
+2018,CITY,Patna,Kidnapping & Abduction,806.0
+2018,CITY,Pune,Kidnapping & Abduction,636.0
+2018,CITY,Surat,Kidnapping & Abduction,373.0
+2018,CITY,Ahmedabad,Theft,2837.0
+2018,CITY,Bengaluru,Theft,9385.0
+2018,CITY,Chennai,Theft,3891.0
+2018,CITY,Coimbatore,Theft,539.0
+2018,CITY,Delhi,Theft,178953.0
+2018,CITY,Ghaziabad,Theft,3447.0
+2018,CITY,Hyderabad,Theft,2229.0
+2018,CITY,Indore,Theft,3756.0
+2018,CITY,Jaipur,Theft,8089.0
+2018,CITY,Kanpur,Theft,1833.0
+2018,CITY,Kochi,Theft,301.0
+2018,CITY,Kolkata,Theft,2608.0
+2018,CITY,Kozhikode,Theft,214.0
+2018,CITY,Lucknow,Theft,3896.0
+2018,CITY,Mumbai,Theft,9468.0
+2018,CITY,Nagpur,Theft,2635.0
+2018,CITY,Patna,Theft,4443.0
+2018,CITY,Pune,Theft,3548.0
+2018,CITY,Surat,Theft,2087.0
+2018,CITY,Ahmedabad,Riots,188.0
+2018,CITY,Bengaluru,Riots,258.0
+2018,CITY,Chennai,Riots,43.0
+2018,CITY,Coimbatore,Riots,13.0
+2018,CITY,Delhi,Riots,21.0
+2018,CITY,Ghaziabad,Riots,31.0
+2018,CITY,Hyderabad,Riots,34.0
+2018,CITY,Indore,Riots,12.0
+2018,CITY,Jaipur,Riots,31.0
+2018,CITY,Kanpur,Riots,172.0
+2018,CITY,Kochi,Riots,25.0
+2018,CITY,Kolkata,Riots,109.0
+2018,CITY,Kozhikode,Riots,347.0
+2018,CITY,Lucknow,Riots,176.0
+2018,CITY,Mumbai,Riots,532.0
+2018,CITY,Nagpur,Riots,130.0
+2018,CITY,Patna,Riots,157.0
+2018,CITY,Pune,Riots,228.0
+2018,CITY,Surat,Riots,141.0
+2018,CITY,Ahmedabad,Criminal Breach of Trust,69.0
+2018,CITY,Bengaluru,Criminal Breach of Trust,168.0
+2018,CITY,Chennai,Criminal Breach of Trust,24.0
+2018,CITY,Coimbatore,Criminal Breach of Trust,3.0
+2018,CITY,Delhi,Criminal Breach of Trust,296.0
+2018,CITY,Ghaziabad,Criminal Breach of Trust,160.0
+2018,CITY,Hyderabad,Criminal Breach of Trust,107.0
+2018,CITY,Indore,Criminal Breach of Trust,30.0
+2018,CITY,Jaipur,Criminal Breach of Trust,140.0
+2018,CITY,Kanpur,Criminal Breach of Trust,182.0
+2018,CITY,Kochi,Criminal Breach of Trust,15.0
+2018,CITY,Kolkata,Criminal Breach of Trust,305.0
+2018,CITY,Kozhikode,Criminal Breach of Trust,12.0
+2018,CITY,Lucknow,Criminal Breach of Trust,806.0
+2018,CITY,Mumbai,Criminal Breach of Trust,893.0
+2018,CITY,Nagpur,Criminal Breach of Trust,51.0
+2018,CITY,Patna,Criminal Breach of Trust,8.0
+2018,CITY,Pune,Criminal Breach of Trust,82.0
+2018,CITY,Surat,Criminal Breach of Trust,43.0
+2018,CITY,Ahmedabad,Cheating,350.0
+2018,CITY,Bengaluru,Cheating,596.0
+2018,CITY,Chennai,Cheating,2504.0
+2018,CITY,Coimbatore,Cheating,723.0
+2018,CITY,Delhi,Cheating,101.0
+2018,CITY,Ghaziabad,Cheating,2504.0
+2018,CITY,Hyderabad,Cheating,22.0
+2018,CITY,Indore,Cheating,1374.0
+2018,CITY,Jaipur,Cheating,126.0
+2018,CITY,Kanpur,Cheating,2449.0
+2018,CITY,Kochi,Cheating,555.0
+2018,CITY,Kolkata,Cheating,420.0
+2018,CITY,Kozhikode,Cheating,2320.0
+2018,CITY,Lucknow,Cheating,104.0
+2018,CITY,Mumbai,Cheating,1322.0
+2018,CITY,Nagpur,Cheating,2765.0
+2018,CITY,Patna,Cheating,430.0
+2018,CITY,Pune,Cheating,1127.0
+2018,CITY,Surat,Cheating,485.0
+2018,CITY,Ahmedabad,Forgery,38.0
+2018,CITY,Bengaluru,Forgery,48.0
+2018,CITY,Chennai,Forgery,221.0
+2018,CITY,Coimbatore,Forgery,1.0
+2018,CITY,Delhi,Forgery,387.0
+2018,CITY,Ghaziabad,Forgery,328.0
+2018,CITY,Hyderabad,Forgery,299.0
+2018,CITY,Indore,Forgery,9.0
+2018,CITY,Jaipur,Forgery,239.0
+2018,CITY,Kanpur,Forgery,0.0
+2018,CITY,Kochi,Forgery,23.0
+2018,CITY,Kolkata,Forgery,84.0
+2018,CITY,Kozhikode,Forgery,8.0
+2018,CITY,Lucknow,Forgery,363.0
+2018,CITY,Mumbai,Forgery,396.0
+2018,CITY,Nagpur,Forgery,17.0
+2018,CITY,Patna,Forgery,12.0
+2018,CITY,Pune,Forgery,30.0
+2018,CITY,Surat,Forgery,27.0
+2018,CITY,Ahmedabad,Counterfeiting,6.0
+2018,CITY,Bengaluru,Counterfeiting,14.0
+2018,CITY,Chennai,Counterfeiting,10.0
+2018,CITY,Coimbatore,Counterfeiting,1.0
+2018,CITY,Delhi,Counterfeiting,40.0
+2018,CITY,Ghaziabad,Counterfeiting,11.0
+2018,CITY,Hyderabad,Counterfeiting,8.0
+2018,CITY,Indore,Counterfeiting,0.0
+2018,CITY,Jaipur,Counterfeiting,25.0
+2018,CITY,Kanpur,Counterfeiting,28.0
+2018,CITY,Kochi,Counterfeiting,3.0
+2018,CITY,Kolkata,Counterfeiting,20.0
+2018,CITY,Kozhikode,Counterfeiting,2.0
+2018,CITY,Lucknow,Counterfeiting,13.0
+2018,CITY,Mumbai,Counterfeiting,12.0
+2018,CITY,Nagpur,Counterfeiting,2.0
+2018,CITY,Patna,Counterfeiting,2.0
+2018,CITY,Pune,Counterfeiting,2.0
+2018,CITY,Surat,Counterfeiting,5.0
+2018,CITY,Ahmedabad,Arson,27.0
+2018,CITY,Bengaluru,Arson,75.0
+2018,CITY,Chennai,Arson,9.0
+2018,CITY,Coimbatore,Arson,2.0
+2018,CITY,Delhi,Arson,110.0
+2018,CITY,Ghaziabad,Arson,6.0
+2018,CITY,Hyderabad,Arson,40.0
+2018,CITY,Indore,Arson,24.0
+2018,CITY,Jaipur,Arson,13.0
+2018,CITY,Kanpur,Arson,1.0
+2018,CITY,Kochi,Arson,4.0
+2018,CITY,Kolkata,Arson,23.0
+2018,CITY,Kozhikode,Arson,7.0
+2018,CITY,Lucknow,Arson,24.0
+2018,CITY,Mumbai,Arson,60.0
+2018,CITY,Nagpur,Arson,41.0
+2018,CITY,Patna,Arson,0.0
+2018,CITY,Pune,Arson,40.0
+2018,CITY,Surat,Arson,12.0
+2018,CITY,Ahmedabad,Dowry Deaths,1.0
+2018,CITY,Bengaluru,Dowry Deaths,53.0
+2018,CITY,Chennai,Dowry Deaths,7.0
+2018,CITY,Coimbatore,Dowry Deaths,0.0
+2018,CITY,Delhi,Dowry Deaths,133.0
+2018,CITY,Ghaziabad,Dowry Deaths,15.0
+2018,CITY,Hyderabad,Dowry Deaths,17.0
+2018,CITY,Indore,Dowry Deaths,10.0
+2018,CITY,Jaipur,Dowry Deaths,19.0
+2018,CITY,Kanpur,Dowry Deaths,34.0
+2018,CITY,Kochi,Dowry Deaths,1.0
+2018,CITY,Kolkata,Dowry Deaths,7.0
+2018,CITY,Kozhikode,Dowry Deaths,0.0
+2018,CITY,Lucknow,Dowry Deaths,20.0
+2018,CITY,Mumbai,Dowry Deaths,8.0
+2018,CITY,Nagpur,Dowry Deaths,6.0
+2018,CITY,Patna,Dowry Deaths,24.0
+2018,CITY,Pune,Dowry Deaths,6.0
+2018,CITY,Surat,Dowry Deaths,0.0
+2019,CITY,Ahmedabad,Murder,81.0
+2019,CITY,Bengaluru,Murder,204.0
+2019,CITY,Chennai,Murder,172.0
+2019,CITY,Coimbatore,Murder,39.0
+2019,CITY,Delhi,Murder,505.0
+2019,CITY,Ghaziabad,Murder,48.0
+2019,CITY,Hyderabad,Murder,86.0
+2019,CITY,Indore,Murder,57.0
+2019,CITY,Jaipur,Murder,93.0
+2019,CITY,Kanpur,Murder,53.0
+2019,CITY,Kochi,Murder,22.0
+2019,CITY,Kolkata,Murder,55.0
+2019,CITY,Kozhikode,Murder,7.0
+2019,CITY,Lucknow,Murder,75.0
+2019,CITY,Mumbai,Murder,168.0
+2019,CITY,Nagpur,Murder,90.0
+2019,CITY,Patna,Murder,96.0
+2019,CITY,Pune,Murder,74.0
+2019,CITY,Surat,Murder,97.0
+2019,CITY,Ahmedabad,Kidnapping & Abduction,248.0
+2019,CITY,Bengaluru,Kidnapping & Abduction,1053.0
+2019,CITY,Chennai,Kidnapping & Abduction,49.0
+2019,CITY,Coimbatore,Kidnapping & Abduction,7.0
+2019,CITY,Delhi,Kidnapping & Abduction,5746.0
+2019,CITY,Ghaziabad,Kidnapping & Abduction,408.0
+2019,CITY,Hyderabad,Kidnapping & Abduction,519.0
+2019,CITY,Indore,Kidnapping & Abduction,585.0
+2019,CITY,Jaipur,Kidnapping & Abduction,829.0
+2019,CITY,Kanpur,Kidnapping & Abduction,292.0
+2019,CITY,Kochi,Kidnapping & Abduction,21.0
+2019,CITY,Kolkata,Kidnapping & Abduction,378.0
+2019,CITY,Kozhikode,Kidnapping & Abduction,27.0
+2019,CITY,Lucknow,Kidnapping & Abduction,269.0
+2019,CITY,Mumbai,Kidnapping & Abduction,2102.0
+2019,CITY,Nagpur,Kidnapping & Abduction,536.0
+2019,CITY,Patna,Kidnapping & Abduction,795.0
+2019,CITY,Pune,Kidnapping & Abduction,655.0
+2019,CITY,Surat,Kidnapping & Abduction,358.0
+2019,CITY,Ahmedabad,Theft,2907.0
+2019,CITY,Bengaluru,Theft,7717.0
+2019,CITY,Chennai,Theft,3618.0
+2019,CITY,Coimbatore,Theft,498.0
+2019,CITY,Delhi,Theft,242642.0
+2019,CITY,Ghaziabad,Theft,3297.0
+2019,CITY,Hyderabad,Theft,2511.0
+2019,CITY,Indore,Theft,3646.0
+2019,CITY,Jaipur,Theft,11985.0
+2019,CITY,Kanpur,Theft,1172.0
+2019,CITY,Kochi,Theft,269.0
+2019,CITY,Kolkata,Theft,2608.0
+2019,CITY,Kozhikode,Theft,228.0
+2019,CITY,Lucknow,Theft,2919.0
+2019,CITY,Mumbai,Theft,8582.0
+2019,CITY,Nagpur,Theft,2406.0
+2019,CITY,Patna,Theft,5088.0
+2019,CITY,Pune,Theft,3044.0
+2019,CITY,Surat,Theft,3223.0
+2019,CITY,Ahmedabad,Riots,136.0
+2019,CITY,Bengaluru,Riots,192.0
+2019,CITY,Chennai,Riots,61.0
+2019,CITY,Coimbatore,Riots,21.0
+2019,CITY,Delhi,Riots,23.0
+2019,CITY,Ghaziabad,Riots,34.0
+2019,CITY,Hyderabad,Riots,34.0
+2019,CITY,Indore,Riots,22.0
+2019,CITY,Jaipur,Riots,53.0
+2019,CITY,Kanpur,Riots,52.0
+2019,CITY,Kochi,Riots,34.0
+2019,CITY,Kolkata,Riots,109.0
+2019,CITY,Kozhikode,Riots,215.0
+2019,CITY,Lucknow,Riots,100.0
+2019,CITY,Mumbai,Riots,361.0
+2019,CITY,Nagpur,Riots,78.0
+2019,CITY,Patna,Riots,225.0
+2019,CITY,Pune,Riots,153.0
+2019,CITY,Surat,Riots,82.0
+2019,CITY,Ahmedabad,Criminal Breach of Trust,81.0
+2019,CITY,Bengaluru,Criminal Breach of Trust,204.0
+2019,CITY,Chennai,Criminal Breach of Trust,172.0
+2019,CITY,Coimbatore,Criminal Breach of Trust,39.0
+2019,CITY,Delhi,Criminal Breach of Trust,505.0
+2019,CITY,Ghaziabad,Criminal Breach of Trust,48.0
+2019,CITY,Hyderabad,Criminal Breach of Trust,86.0
+2019,CITY,Indore,Criminal Breach of Trust,57.0
+2019,CITY,Jaipur,Criminal Breach of Trust,93.0
+2019,CITY,Kanpur,Criminal Breach of Trust,53.0
+2019,CITY,Kochi,Criminal Breach of Trust,22.0
+2019,CITY,Kolkata,Criminal Breach of Trust,55.0
+2019,CITY,Kozhikode,Criminal Breach of Trust,7.0
+2019,CITY,Lucknow,Criminal Breach of Trust,75.0
+2019,CITY,Mumbai,Criminal Breach of Trust,168.0
+2019,CITY,Nagpur,Criminal Breach of Trust,90.0
+2019,CITY,Patna,Criminal Breach of Trust,96.0
+2019,CITY,Pune,Criminal Breach of Trust,74.0
+2019,CITY,Surat,Criminal Breach of Trust,97.0
+2019,CITY,Ahmedabad,Cheating,715.0
+2019,CITY,Bengaluru,Cheating,2242.0
+2019,CITY,Chennai,Cheating,557.0
+2019,CITY,Coimbatore,Cheating,102.0
+2019,CITY,Delhi,Cheating,2971.0
+2019,CITY,Ghaziabad,Cheating,88.0
+2019,CITY,Hyderabad,Cheating,1198.0
+2019,CITY,Indore,Cheating,125.0
+2019,CITY,Jaipur,Cheating,3485.0
+2019,CITY,Kanpur,Cheating,324.0
+2019,CITY,Kochi,Cheating,426.0
+2019,CITY,Kolkata,Cheating,2320.0
+2019,CITY,Kozhikode,Cheating,133.0
+2019,CITY,Lucknow,Cheating,1877.0
+2019,CITY,Mumbai,Cheating,3787.0
+2019,CITY,Nagpur,Cheating,327.0
+2019,CITY,Patna,Cheating,1330.0
+2019,CITY,Pune,Cheating,587.0
+2019,CITY,Surat,Cheating,747.0
+2019,CITY,Ahmedabad,Forgery,46.0
+2019,CITY,Bengaluru,Forgery,91.0
+2019,CITY,Chennai,Forgery,38.0
+2019,CITY,Coimbatore,Forgery,1.0
+2019,CITY,Delhi,Forgery,442.0
+2019,CITY,Ghaziabad,Forgery,182.0
+2019,CITY,Hyderabad,Forgery,416.0
+2019,CITY,Indore,Forgery,7.0
+2019,CITY,Jaipur,Forgery,230.0
+2019,CITY,Kanpur,Forgery,0.0
+2019,CITY,Kochi,Forgery,34.0
+2019,CITY,Kolkata,Forgery,84.0
+2019,CITY,Kozhikode,Forgery,14.0
+2019,CITY,Lucknow,Forgery,360.0
+2019,CITY,Mumbai,Forgery,332.0
+2019,CITY,Nagpur,Forgery,17.0
+2019,CITY,Patna,Forgery,0.0
+2019,CITY,Pune,Forgery,49.0
+2019,CITY,Surat,Forgery,14.0
+2019,CITY,Ahmedabad,Counterfeiting,7.0
+2019,CITY,Bengaluru,Counterfeiting,8.0
+2019,CITY,Chennai,Counterfeiting,6.0
+2019,CITY,Coimbatore,Counterfeiting,2.0
+2019,CITY,Delhi,Counterfeiting,41.0
+2019,CITY,Ghaziabad,Counterfeiting,3.0
+2019,CITY,Hyderabad,Counterfeiting,9.0
+2019,CITY,Indore,Counterfeiting,2.0
+2019,CITY,Jaipur,Counterfeiting,33.0
+2019,CITY,Kanpur,Counterfeiting,7.0
+2019,CITY,Kochi,Counterfeiting,1.0
+2019,CITY,Kolkata,Counterfeiting,20.0
+2019,CITY,Kozhikode,Counterfeiting,2.0
+2019,CITY,Lucknow,Counterfeiting,12.0
+2019,CITY,Mumbai,Counterfeiting,12.0
+2019,CITY,Nagpur,Counterfeiting,8.0
+2019,CITY,Patna,Counterfeiting,3.0
+2019,CITY,Pune,Counterfeiting,9.0
+2019,CITY,Surat,Counterfeiting,8.0
+2019,CITY,Ahmedabad,Arson,19.0
+2019,CITY,Bengaluru,Arson,67.0
+2019,CITY,Chennai,Arson,19.0
+2019,CITY,Coimbatore,Arson,3.0
+2019,CITY,Delhi,Arson,85.0
+2019,CITY,Ghaziabad,Arson,0.0
+2019,CITY,Hyderabad,Arson,55.0
+2019,CITY,Indore,Arson,40.0
+2019,CITY,Jaipur,Arson,21.0
+2019,CITY,Kanpur,Arson,2.0
+2019,CITY,Kochi,Arson,6.0
+2019,CITY,Kolkata,Arson,23.0
+2019,CITY,Kozhikode,Arson,12.0
+2019,CITY,Lucknow,Arson,27.0
+2019,CITY,Mumbai,Arson,34.0
+2019,CITY,Nagpur,Arson,35.0
+2019,CITY,Patna,Arson,0.0
+2019,CITY,Pune,Arson,34.0
+2019,CITY,Surat,Arson,16.0
+2019,CITY,Ahmedabad,Dowry Deaths,1.0
+2019,CITY,Bengaluru,Dowry Deaths,40.0
+2019,CITY,Chennai,Dowry Deaths,0.0
+2019,CITY,Coimbatore,Dowry Deaths,0.0
+2019,CITY,Delhi,Dowry Deaths,115.0
+2019,CITY,Ghaziabad,Dowry Deaths,20.0
+2019,CITY,Hyderabad,Dowry Deaths,22.0
+2019,CITY,Indore,Dowry Deaths,9.0
+2019,CITY,Jaipur,Dowry Deaths,25.0
+2019,CITY,Kanpur,Dowry Deaths,58.0
+2019,CITY,Kochi,Dowry Deaths,0.0
+2019,CITY,Kolkata,Dowry Deaths,7.0
+2019,CITY,Kozhikode,Dowry Deaths,1.0
+2019,CITY,Lucknow,Dowry Deaths,30.0
+2019,CITY,Mumbai,Dowry Deaths,17.0
+2019,CITY,Nagpur,Dowry Deaths,5.0
+2019,CITY,Patna,Dowry Deaths,23.0
+2019,CITY,Pune,Dowry Deaths,10.0
+2019,CITY,Surat,Dowry Deaths,2.0
+2020,CITY,Ahmedabad,Murder,70.0
+2020,CITY,Bengaluru,Murder,179.0
+2020,CITY,Chennai,Murder,150.0
+2020,CITY,Coimbatore,Murder,31.0
+2020,CITY,Delhi,Murder,461.0
+2020,CITY,Ghaziabad,Murder,23.0
+2020,CITY,Hyderabad,Murder,71.0
+2020,CITY,Indore,Murder,63.0
+2020,CITY,Jaipur,Murder,95.0
+2020,CITY,Kanpur,Murder,41.0
+2020,CITY,Kochi,Murder,9.0
+2020,CITY,Kolkata,Murder,53.0
+2020,CITY,Kozhikode,Murder,5.0
+2020,CITY,Lucknow,Murder,81.0
+2020,CITY,Mumbai,Murder,148.0
+2020,CITY,Nagpur,Murder,97.0
+2020,CITY,Patna,Murder,79.0
+2020,CITY,Pune,Murder,77.0
+2020,CITY,Surat,Murder,116.0
+2020,CITY,Ahmedabad,Rape,77.0
+2020,CITY,Bengaluru,Rape,108.0
+2020,CITY,Chennai,Rape,31.0
+2020,CITY,Coimbatore,Rape,2.0
+2020,CITY,Delhi,Rape,967.0
+2020,CITY,Ghaziabad,Rape,18.0
+2020,CITY,Hyderabad,Rape,92.0
+2020,CITY,Indore,Rape,128.0
+2020,CITY,Jaipur,Rape,409.0
+2020,CITY,Kanpur,Rape,42.0
+2020,CITY,Kochi,Rape,43.0
+2020,CITY,Kolkata,Rape,11.0
+2020,CITY,Kozhikode,Rape,24.0
+2020,CITY,Lucknow,Rape,76.0
+2020,CITY,Mumbai,Rape,322.0
+2020,CITY,Nagpur,Rape,79.0
+2020,CITY,Patna,Rape,18.0
+2020,CITY,Pune,Rape,59.0
+2020,CITY,Surat,Rape,27.0
+2020,CITY,Ahmedabad,Kidnapping & Abduction,181.0
+2020,CITY,Bengaluru,Kidnapping & Abduction,712.0
+2020,CITY,Chennai,Kidnapping & Abduction,37.0
+2020,CITY,Coimbatore,Kidnapping & Abduction,4.0
+2020,CITY,Delhi,Kidnapping & Abduction,4011.0
+2020,CITY,Ghaziabad,Kidnapping & Abduction,78.0
+2020,CITY,Hyderabad,Kidnapping & Abduction,451.0
+2020,CITY,Indore,Kidnapping & Abduction,466.0
+2020,CITY,Jaipur,Kidnapping & Abduction,532.0
+2020,CITY,Kanpur,Kidnapping & Abduction,223.0
+2020,CITY,Kochi,Kidnapping & Abduction,15.0
+2020,CITY,Kolkata,Kidnapping & Abduction,308.0
+2020,CITY,Kozhikode,Kidnapping & Abduction,12.0
+2020,CITY,Lucknow,Kidnapping & Abduction,735.0
+2020,CITY,Mumbai,Kidnapping & Abduction,1173.0
+2020,CITY,Nagpur,Kidnapping & Abduction,334.0
+2020,CITY,Patna,Kidnapping & Abduction,427.0
+2020,CITY,Pune,Kidnapping & Abduction,435.0
+2020,CITY,Surat,Kidnapping & Abduction,163.0
+2020,CITY,Ahmedabad,Robbery,119.0
+2020,CITY,Bengaluru,Robbery,503.0
+2020,CITY,Chennai,Robbery,658.0
+2020,CITY,Coimbatore,Robbery,54.0
+2020,CITY,Delhi,Robbery,1946.0
+2020,CITY,Ghaziabad,Robbery,23.0
+2020,CITY,Hyderabad,Robbery,81.0
+2020,CITY,Indore,Robbery,63.0
+2020,CITY,Jaipur,Robbery,83.0
+2020,CITY,Kanpur,Robbery,8.0
+2020,CITY,Kochi,Robbery,61.0
+2020,CITY,Kolkata,Robbery,17.0
+2020,CITY,Kozhikode,Robbery,54.0
+2020,CITY,Lucknow,Robbery,134.0
+2020,CITY,Mumbai,Robbery,718.0
+2020,CITY,Nagpur,Robbery,159.0
+2020,CITY,Patna,Robbery,64.0
+2020,CITY,Pune,Robbery,172.0
+2020,CITY,Surat,Robbery,36.0
+2020,CITY,Ahmedabad,Theft,2389.0
+2020,CITY,Bengaluru,Theft,5332.0
+2020,CITY,Chennai,Theft,4788.0
+2020,CITY,Coimbatore,Theft,238.0
+2020,CITY,Delhi,Theft,175442.0
+2020,CITY,Ghaziabad,Theft,1554.0
+2020,CITY,Hyderabad,Theft,1932.0
+2020,CITY,Indore,Theft,2761.0
+2020,CITY,Jaipur,Theft,6490.0
+2020,CITY,Kanpur,Theft,755.0
+2020,CITY,Kochi,Theft,203.0
+2020,CITY,Kolkata,Theft,1325.0
+2020,CITY,Kozhikode,Theft,147.0
+2020,CITY,Lucknow,Theft,1933.0
+2020,CITY,Mumbai,Theft,6234.0
+2020,CITY,Nagpur,Theft,2067.0
+2020,CITY,Patna,Theft,4261.0
+2020,CITY,Pune,Theft,1563.0
+2020,CITY,Surat,Theft,1358.0
+2020,CITY,Ahmedabad,Riots,93.0
+2020,CITY,Bengaluru,Riots,196.0
+2020,CITY,Chennai,Riots,47.0
+2020,CITY,Coimbatore,Riots,23.0
+2020,CITY,Delhi,Riots,688.0
+2020,CITY,Ghaziabad,Riots,11.0
+2020,CITY,Hyderabad,Riots,19.0
+2020,CITY,Indore,Riots,21.0
+2020,CITY,Jaipur,Riots,26.0
+2020,CITY,Kanpur,Riots,5.0
+2020,CITY,Kochi,Riots,20.0
+2020,CITY,Kolkata,Riots,69.0
+2020,CITY,Kozhikode,Riots,214.0
+2020,CITY,Lucknow,Riots,70.0
+2020,CITY,Mumbai,Riots,309.0
+2020,CITY,Nagpur,Riots,103.0
+2020,CITY,Patna,Riots,146.0
+2020,CITY,Pune,Riots,146.0
+2020,CITY,Surat,Riots,58.0
+2020,CITY,Ahmedabad,Cheating,508.0
+2020,CITY,Bengaluru,Cheating,1595.0
+2020,CITY,Chennai,Cheating,318.0
+2020,CITY,Coimbatore,Cheating,84.0
+2020,CITY,Delhi,Cheating,2474.0
+2020,CITY,Ghaziabad,Cheating,107.0
+2020,CITY,Hyderabad,Cheating,1193.0
+2020,CITY,Indore,Cheating,116.0
+2020,CITY,Jaipur,Cheating,1904.0
+2020,CITY,Kanpur,Cheating,189.0
+2020,CITY,Kochi,Cheating,439.0
+2020,CITY,Kolkata,Cheating,1577.0
+2020,CITY,Kozhikode,Cheating,140.0
+2020,CITY,Lucknow,Cheating,1341.0
+2020,CITY,Mumbai,Cheating,2082.0
+2020,CITY,Nagpur,Cheating,364.0
+2020,CITY,Patna,Cheating,927.0
+2020,CITY,Pune,Cheating,323.0
+2020,CITY,Surat,Cheating,361.0
+2020,CITY,Ahmedabad,Forgery,21.0
+2020,CITY,Bengaluru,Forgery,73.0
+2020,CITY,Chennai,Forgery,109.0
+2020,CITY,Coimbatore,Forgery,2.0
+2020,CITY,Delhi,Forgery,218.0
+2020,CITY,Ghaziabad,Forgery,106.0
+2020,CITY,Hyderabad,Forgery,74.0
+2020,CITY,Indore,Forgery,3.0
+2020,CITY,Jaipur,Forgery,106.0
+2020,CITY,Kanpur,Forgery,0.0
+2020,CITY,Kochi,Forgery,38.0
+2020,CITY,Kolkata,Forgery,38.0
+2020,CITY,Kozhikode,Forgery,2.0
+2020,CITY,Lucknow,Forgery,334.0
+2020,CITY,Mumbai,Forgery,302.0
+2020,CITY,Nagpur,Forgery,25.0
+2020,CITY,Patna,Forgery,0.0
+2020,CITY,Pune,Forgery,26.0
+2020,CITY,Surat,Forgery,15.0
+2020,CITY,Ahmedabad,Counterfeiting,5.0
+2020,CITY,Bengaluru,Counterfeiting,8.0
+2020,CITY,Chennai,Counterfeiting,2.0
+2020,CITY,Coimbatore,Counterfeiting,2.0
+2020,CITY,Delhi,Counterfeiting,32.0
+2020,CITY,Ghaziabad,Counterfeiting,6.0
+2020,CITY,Hyderabad,Counterfeiting,4.0
+2020,CITY,Indore,Counterfeiting,4.0
+2020,CITY,Jaipur,Counterfeiting,3.0
+2020,CITY,Kanpur,Counterfeiting,1.0
+2020,CITY,Kochi,Counterfeiting,0.0
+2020,CITY,Kolkata,Counterfeiting,13.0
+2020,CITY,Kozhikode,Counterfeiting,1.0
+2020,CITY,Lucknow,Counterfeiting,6.0
+2020,CITY,Mumbai,Counterfeiting,7.0
+2020,CITY,Nagpur,Counterfeiting,7.0
+2020,CITY,Patna,Counterfeiting,0.0
+2020,CITY,Pune,Counterfeiting,2.0
+2020,CITY,Surat,Counterfeiting,0.0
+2020,CITY,Ahmedabad,Arson,29.0
+2020,CITY,Bengaluru,Arson,55.0
+2020,CITY,Chennai,Arson,34.0
+2020,CITY,Coimbatore,Arson,4.0
+2020,CITY,Delhi,Arson,68.0
+2020,CITY,Ghaziabad,Arson,6.0
+2020,CITY,Hyderabad,Arson,47.0
+2020,CITY,Indore,Arson,27.0
+2020,CITY,Jaipur,Arson,16.0
+2020,CITY,Kanpur,Arson,0.0
+2020,CITY,Kochi,Arson,2.0
+2020,CITY,Kolkata,Arson,12.0
+2020,CITY,Kozhikode,Arson,20.0
+2020,CITY,Lucknow,Arson,24.0
+2020,CITY,Mumbai,Arson,23.0
+2020,CITY,Nagpur,Arson,23.0
+2020,CITY,Patna,Arson,0.0
+2020,CITY,Pune,Arson,20.0
+2020,CITY,Surat,Arson,9.0
+2020,CITY,Ahmedabad,Dowry Deaths,0.0
+2020,CITY,Bengaluru,Dowry Deaths,28.0
+2020,CITY,Chennai,Dowry Deaths,3.0
+2020,CITY,Coimbatore,Dowry Deaths,0.0
+2020,CITY,Delhi,Dowry Deaths,109.0
+2020,CITY,Ghaziabad,Dowry Deaths,11.0
+2020,CITY,Hyderabad,Dowry Deaths,21.0
+2020,CITY,Indore,Dowry Deaths,20.0
+2020,CITY,Jaipur,Dowry Deaths,26.0
+2020,CITY,Kanpur,Dowry Deaths,30.0
+2020,CITY,Kochi,Dowry Deaths,0.0
+2020,CITY,Kolkata,Dowry Deaths,9.0
+2020,CITY,Kozhikode,Dowry Deaths,0.0
+2020,CITY,Lucknow,Dowry Deaths,48.0
+2020,CITY,Mumbai,Dowry Deaths,12.0
+2020,CITY,Nagpur,Dowry Deaths,8.0
+2020,CITY,Patna,Dowry Deaths,24.0
+2020,CITY,Pune,Dowry Deaths,6.0
+2020,CITY,Surat,Dowry Deaths,0.0
+2021,CITY,Ahmedabad,Murder,97.0
+2021,CITY,Bengaluru,Murder,155.0
+2021,CITY,Chennai,Murder,161.0
+2021,CITY,Coimbatore,Murder,30.0
+2021,CITY,Delhi,Murder,454.0
+2021,CITY,Ghaziabad,Murder,25.0
+2021,CITY,Hyderabad,Murder,98.0
+2021,CITY,Indore,Murder,54.0
+2021,CITY,Jaipur,Murder,118.0
+2021,CITY,Kanpur,Murder,48.0
+2021,CITY,Kochi,Murder,10.0
+2021,CITY,Kolkata,Murder,45.0
+2021,CITY,Kozhikode,Murder,5.0
+2021,CITY,Lucknow,Murder,101.0
+2021,CITY,Mumbai,Murder,162.0
+2021,CITY,Nagpur,Murder,95.0
+2021,CITY,Patna,Murder,76.0
+2021,CITY,Pune,Murder,100.0
+2021,CITY,Surat,Murder,121.0
+2021,CITY,Ahmedabad,Kidnapping & Abduction,183.0
+2021,CITY,Bengaluru,Kidnapping & Abduction,811.0
+2021,CITY,Chennai,Kidnapping & Abduction,71.0
+2021,CITY,Coimbatore,Kidnapping & Abduction,11.0
+2021,CITY,Delhi,Kidnapping & Abduction,5475.0
+2021,CITY,Ghaziabad,Kidnapping & Abduction,50.0
+2021,CITY,Hyderabad,Kidnapping & Abduction,513.0
+2021,CITY,Indore,Kidnapping & Abduction,694.0
+2021,CITY,Jaipur,Kidnapping & Abduction,613.0
+2021,CITY,Kanpur,Kidnapping & Abduction,152.0
+2021,CITY,Kochi,Kidnapping & Abduction,13.0
+2021,CITY,Kolkata,Kidnapping & Abduction,346.0
+2021,CITY,Kozhikode,Kidnapping & Abduction,21.0
+2021,CITY,Lucknow,Kidnapping & Abduction,773.0
+2021,CITY,Mumbai,Kidnapping & Abduction,1590.0
+2021,CITY,Nagpur,Kidnapping & Abduction,415.0
+2021,CITY,Patna,Kidnapping & Abduction,549.0
+2021,CITY,Pune,Kidnapping & Abduction,571.0
+2021,CITY,Surat,Kidnapping & Abduction,270.0
+2021,CITY,Ahmedabad,Theft,2622.0
+2021,CITY,Bengaluru,Theft,6066.0
+2021,CITY,Chennai,Theft,4054.0
+2021,CITY,Coimbatore,Theft,554.0
+2021,CITY,Delhi,Theft,198133.0
+2021,CITY,Ghaziabad,Theft,3083.0
+2021,CITY,Hyderabad,Theft,2419.0
+2021,CITY,Indore,Theft,4215.0
+2021,CITY,Jaipur,Theft,7860.0
+2021,CITY,Kanpur,Theft,691.0
+2021,CITY,Kochi,Theft,230.0
+2021,CITY,Kolkata,Theft,1246.0
+2021,CITY,Kozhikode,Theft,227.0
+2021,CITY,Lucknow,Theft,1932.0
+2021,CITY,Mumbai,Theft,7820.0
+2021,CITY,Nagpur,Theft,2590.0
+2021,CITY,Patna,Theft,5350.0
+2021,CITY,Pune,Theft,2421.0
+2021,CITY,Surat,Theft,1555.0
+2021,CITY,Ahmedabad,Riots,42.0
+2021,CITY,Bengaluru,Riots,110.0
+2021,CITY,Chennai,Riots,100.0
+2021,CITY,Coimbatore,Riots,21.0
+2021,CITY,Delhi,Riots,68.0
+2021,CITY,Ghaziabad,Riots,8.0
+2021,CITY,Hyderabad,Riots,11.0
+2021,CITY,Indore,Riots,30.0
+2021,CITY,Jaipur,Riots,28.0
+2021,CITY,Kanpur,Riots,6.0
+2021,CITY,Kochi,Riots,5.0
+2021,CITY,Kolkata,Riots,86.0
+2021,CITY,Kozhikode,Riots,166.0
+2021,CITY,Lucknow,Riots,64.0
+2021,CITY,Mumbai,Riots,303.0
+2021,CITY,Nagpur,Riots,106.0
+2021,CITY,Patna,Riots,189.0
+2021,CITY,Pune,Riots,197.0
+2021,CITY,Surat,Riots,17.0
+2021,CITY,Ahmedabad,Criminal Breach of Trust,68.0
+2021,CITY,Bengaluru,Criminal Breach of Trust,163.0
+2021,CITY,Chennai,Criminal Breach of Trust,23.0
+2021,CITY,Coimbatore,Criminal Breach of Trust,3.0
+2021,CITY,Delhi,Criminal Breach of Trust,273.0
+2021,CITY,Ghaziabad,Criminal Breach of Trust,202.0
+2021,CITY,Hyderabad,Criminal Breach of Trust,181.0
+2021,CITY,Indore,Criminal Breach of Trust,47.0
+2021,CITY,Jaipur,Criminal Breach of Trust,102.0
+2021,CITY,Kanpur,Criminal Breach of Trust,134.0
+2021,CITY,Kochi,Criminal Breach of Trust,16.0
+2021,CITY,Kolkata,Criminal Breach of Trust,195.0
+2021,CITY,Kozhikode,Criminal Breach of Trust,17.0
+2021,CITY,Lucknow,Criminal Breach of Trust,1526.0
+2021,CITY,Mumbai,Criminal Breach of Trust,757.0
+2021,CITY,Nagpur,Criminal Breach of Trust,47.0
+2021,CITY,Patna,Criminal Breach of Trust,0.0
+2021,CITY,Pune,Criminal Breach of Trust,69.0
+2021,CITY,Surat,Criminal Breach of Trust,103.0
+2021,CITY,Ahmedabad,Cheating,467.0
+2021,CITY,Bengaluru,Cheating,2050.0
+2021,CITY,Chennai,Cheating,565.0
+2021,CITY,Coimbatore,Cheating,131.0
+2021,CITY,Delhi,Cheating,3141.0
+2021,CITY,Ghaziabad,Cheating,18.0
+2021,CITY,Hyderabad,Cheating,1824.0
+2021,CITY,Indore,Cheating,151.0
+2021,CITY,Jaipur,Cheating,2379.0
+2021,CITY,Kanpur,Cheating,296.0
+2021,CITY,Kochi,Cheating,385.0
+2021,CITY,Kolkata,Cheating,1839.0
+2021,CITY,Kozhikode,Cheating,231.0
+2021,CITY,Lucknow,Cheating,1572.0
+2021,CITY,Mumbai,Cheating,3497.0
+2021,CITY,Nagpur,Cheating,365.0
+2021,CITY,Patna,Cheating,877.0
+2021,CITY,Pune,Cheating,409.0
+2021,CITY,Surat,Cheating,458.0
+2021,CITY,Ahmedabad,Forgery,117.0
+2021,CITY,Bengaluru,Forgery,120.0
+2021,CITY,Chennai,Forgery,173.0
+2021,CITY,Coimbatore,Forgery,4.0
+2021,CITY,Delhi,Forgery,238.0
+2021,CITY,Ghaziabad,Forgery,161.0
+2021,CITY,Hyderabad,Forgery,78.0
+2021,CITY,Indore,Forgery,1.0
+2021,CITY,Jaipur,Forgery,300.0
+2021,CITY,Kanpur,Forgery,0.0
+2021,CITY,Kochi,Forgery,31.0
+2021,CITY,Kolkata,Forgery,40.0
+2021,CITY,Kozhikode,Forgery,17.0
+2021,CITY,Lucknow,Forgery,342.0
+2021,CITY,Mumbai,Forgery,432.0
+2021,CITY,Nagpur,Forgery,9.0
+2021,CITY,Patna,Forgery,0.0
+2021,CITY,Pune,Forgery,34.0
+2021,CITY,Surat,Forgery,99.0
+2021,CITY,Ahmedabad,Counterfeiting,7.0
+2021,CITY,Bengaluru,Counterfeiting,20.0
+2021,CITY,Chennai,Counterfeiting,6.0
+2021,CITY,Coimbatore,Counterfeiting,3.0
+2021,CITY,Delhi,Counterfeiting,36.0
+2021,CITY,Ghaziabad,Counterfeiting,1.0
+2021,CITY,Hyderabad,Counterfeiting,6.0
+2021,CITY,Indore,Counterfeiting,2.0
+2021,CITY,Jaipur,Counterfeiting,6.0
+2021,CITY,Kanpur,Counterfeiting,3.0
+2021,CITY,Kochi,Counterfeiting,2.0
+2021,CITY,Kolkata,Counterfeiting,3.0
+2021,CITY,Kozhikode,Counterfeiting,0.0
+2021,CITY,Lucknow,Counterfeiting,0.0
+2021,CITY,Mumbai,Counterfeiting,15.0
+2021,CITY,Nagpur,Counterfeiting,6.0
+2021,CITY,Patna,Counterfeiting,0.0
+2021,CITY,Pune,Counterfeiting,1.0
+2021,CITY,Surat,Counterfeiting,2.0
+2021,CITY,Ahmedabad,Arson,26.0
+2021,CITY,Bengaluru,Arson,39.0
+2021,CITY,Chennai,Arson,19.0
+2021,CITY,Coimbatore,Arson,8.0
+2021,CITY,Delhi,Arson,87.0
+2021,CITY,Ghaziabad,Arson,14.0
+2021,CITY,Hyderabad,Arson,59.0
+2021,CITY,Indore,Arson,35.0
+2021,CITY,Jaipur,Arson,15.0
+2021,CITY,Kanpur,Arson,0.0
+2021,CITY,Kochi,Arson,3.0
+2021,CITY,Kolkata,Arson,19.0
+2021,CITY,Kozhikode,Arson,11.0
+2021,CITY,Lucknow,Arson,14.0
+2021,CITY,Mumbai,Arson,35.0
+2021,CITY,Nagpur,Arson,41.0
+2021,CITY,Patna,Arson,0.0
+2021,CITY,Pune,Arson,21.0
+2021,CITY,Surat,Arson,11.0
+2021,CITY,Ahmedabad,Dowry Deaths,0.0
+2021,CITY,Bengaluru,Dowry Deaths,26.0
+2021,CITY,Chennai,Dowry Deaths,1.0
+2021,CITY,Coimbatore,Dowry Deaths,0.0
+2021,CITY,Delhi,Dowry Deaths,136.0
+2021,CITY,Ghaziabad,Dowry Deaths,18.0
+2021,CITY,Hyderabad,Dowry Deaths,15.0
+2021,CITY,Indore,Dowry Deaths,17.0
+2021,CITY,Jaipur,Dowry Deaths,34.0
+2021,CITY,Kanpur,Dowry Deaths,32.0
+2021,CITY,Kochi,Dowry Deaths,1.0
+2021,CITY,Kolkata,Dowry Deaths,5.0
+2021,CITY,Kozhikode,Dowry Deaths,0.0
+2021,CITY,Lucknow,Dowry Deaths,51.0
+2021,CITY,Mumbai,Dowry Deaths,12.0
+2021,CITY,Nagpur,Dowry Deaths,0.0
+2021,CITY,Patna,Dowry Deaths,20.0
+2021,CITY,Pune,Dowry Deaths,4.0
+2021,CITY,Surat,Dowry Deaths,3.0
+2022,CITY,Ahmedabad,Murder,100.0
+2022,CITY,Bengaluru,Murder,173.0
+2022,CITY,Chennai,Murder,101.0
+2022,CITY,Coimbatore,Murder,31.0
+2022,CITY,Delhi,Murder,501.0
+2022,CITY,Ghaziabad,Murder,61.0
+2022,CITY,Hyderabad,Murder,79.0
+2022,CITY,Indore,Murder,72.0
+2022,CITY,Jaipur,Murder,132.0
+2022,CITY,Kanpur,Murder,81.0
+2022,CITY,Kochi,Murder,16.0
+2022,CITY,Kolkata,Murder,34.0
+2022,CITY,Kozhikode,Murder,7.0
+2022,CITY,Lucknow,Murder,131.0
+2022,CITY,Mumbai,Murder,135.0
+2022,CITY,Nagpur,Murder,65.0
+2022,CITY,Patna,Murder,107.0
+2022,CITY,Pune,Murder,105.0
+2022,CITY,Surat,Murder,100.0
+2022,CITY,Ahmedabad,Kidnapping & Abduction,263.0
+2022,CITY,Bengaluru,Kidnapping & Abduction,946.0
+2022,CITY,Chennai,Kidnapping & Abduction,31.0
+2022,CITY,Coimbatore,Kidnapping & Abduction,9.0
+2022,CITY,Delhi,Kidnapping & Abduction,5585.0
+2022,CITY,Ghaziabad,Kidnapping & Abduction,55.0
+2022,CITY,Hyderabad,Kidnapping & Abduction,609.0
+2022,CITY,Indore,Kidnapping & Abduction,674.0
+2022,CITY,Jaipur,Kidnapping & Abduction,787.0
+2022,CITY,Kanpur,Kidnapping & Abduction,341.0
+2022,CITY,Kochi,Kidnapping & Abduction,19.0
+2022,CITY,Kolkata,Kidnapping & Abduction,452.0
+2022,CITY,Kozhikode,Kidnapping & Abduction,45.0
+2022,CITY,Lucknow,Kidnapping & Abduction,293.0
+2022,CITY,Mumbai,Kidnapping & Abduction,1754.0
+2022,CITY,Nagpur,Kidnapping & Abduction,460.0
+2022,CITY,Patna,Kidnapping & Abduction,664.0
+2022,CITY,Pune,Kidnapping & Abduction,693.0
+2022,CITY,Surat,Kidnapping & Abduction,304.0
+2022,CITY,Ahmedabad,Theft,3187.0
+2022,CITY,Bengaluru,Theft,7574.0
+2022,CITY,Chennai,Theft,3230.0
+2022,CITY,Coimbatore,Theft,1103.0
+2022,CITY,Delhi,Theft,205545.0
+2022,CITY,Ghaziabad,Theft,2973.0
+2022,CITY,Hyderabad,Theft,2995.0
+2022,CITY,Indore,Theft,3745.0
+2022,CITY,Jaipur,Theft,9467.0
+2022,CITY,Kanpur,Theft,1235.0
+2022,CITY,Kochi,Theft,296.0
+2022,CITY,Kolkata,Theft,1197.0
+2022,CITY,Kozhikode,Theft,342.0
+2022,CITY,Lucknow,Theft,2626.0
+2022,CITY,Mumbai,Theft,17876.0
+2022,CITY,Nagpur,Theft,2503.0
+2022,CITY,Patna,Theft,5545.0
+2022,CITY,Pune,Theft,3257.0
+2022,CITY,Surat,Theft,1764.0
+2022,CITY,Ahmedabad,Riots,31.0
+2022,CITY,Bengaluru,Riots,109.0
+2022,CITY,Chennai,Riots,84.0
+2022,CITY,Coimbatore,Riots,44.0
+2022,CITY,Delhi,Riots,66.0
+2022,CITY,Ghaziabad,Riots,16.0
+2022,CITY,Hyderabad,Riots,12.0
+2022,CITY,Indore,Riots,22.0
+2022,CITY,Jaipur,Riots,37.0
+2022,CITY,Kanpur,Riots,19.0
+2022,CITY,Kochi,Riots,3.0
+2022,CITY,Kolkata,Riots,44.0
+2022,CITY,Kozhikode,Riots,221.0
+2022,CITY,Lucknow,Riots,61.0
+2022,CITY,Mumbai,Riots,277.0
+2022,CITY,Nagpur,Riots,57.0
+2022,CITY,Patna,Riots,80.0
+2022,CITY,Pune,Riots,202.0
+2022,CITY,Surat,Riots,14.0
+2022,CITY,Ahmedabad,Criminal Breach of Trust,69.0
+2022,CITY,Bengaluru,Criminal Breach of Trust,147.0
+2022,CITY,Chennai,Criminal Breach of Trust,21.0
+2022,CITY,Coimbatore,Criminal Breach of Trust,1.0
+2022,CITY,Delhi,Criminal Breach of Trust,263.0
+2022,CITY,Ghaziabad,Criminal Breach of Trust,365.0
+2022,CITY,Hyderabad,Criminal Breach of Trust,217.0
+2022,CITY,Indore,Criminal Breach of Trust,78.0
+2022,CITY,Jaipur,Criminal Breach of Trust,102.0
+2022,CITY,Kanpur,Criminal Breach of Trust,143.0
+2022,CITY,Kochi,Criminal Breach of Trust,18.0
+2022,CITY,Kolkata,Criminal Breach of Trust,185.0
+2022,CITY,Kozhikode,Criminal Breach of Trust,12.0
+2022,CITY,Lucknow,Criminal Breach of Trust,1601.0
+2022,CITY,Mumbai,Criminal Breach of Trust,1093.0
+2022,CITY,Nagpur,Criminal Breach of Trust,44.0
+2022,CITY,Patna,Criminal Breach of Trust,0.0
+2022,CITY,Pune,Criminal Breach of Trust,67.0
+2022,CITY,Surat,Criminal Breach of Trust,180.0
+2022,CITY,Ahmedabad,Cheating,391.0
+2022,CITY,Bengaluru,Cheating,2462.0
+2022,CITY,Chennai,Cheating,643.0
+2022,CITY,Coimbatore,Cheating,258.0
+2022,CITY,Delhi,Cheating,2884.0
+2022,CITY,Ghaziabad,Cheating,311.0
+2022,CITY,Hyderabad,Cheating,3414.0
+2022,CITY,Indore,Cheating,284.0
+2022,CITY,Jaipur,Cheating,3345.0
+2022,CITY,Kanpur,Cheating,451.0
+2022,CITY,Kochi,Cheating,390.0
+2022,CITY,Kolkata,Cheating,1789.0
+2022,CITY,Kozhikode,Cheating,139.0
+2022,CITY,Lucknow,Cheating,1844.0
+2022,CITY,Mumbai,Cheating,3277.0
+2022,CITY,Nagpur,Cheating,381.0
+2022,CITY,Patna,Cheating,1310.0
+2022,CITY,Pune,Cheating,615.0
+2022,CITY,Surat,Cheating,418.0
+2022,CITY,Ahmedabad,Forgery,124.0
+2022,CITY,Bengaluru,Forgery,151.0
+2022,CITY,Chennai,Forgery,222.0
+2022,CITY,Coimbatore,Forgery,0.0
+2022,CITY,Delhi,Forgery,360.0
+2022,CITY,Ghaziabad,Forgery,314.0
+2022,CITY,Hyderabad,Forgery,15.0
+2022,CITY,Indore,Forgery,10.0
+2022,CITY,Jaipur,Forgery,175.0
+2022,CITY,Kanpur,Forgery,0.0
+2022,CITY,Kochi,Forgery,33.0
+2022,CITY,Kolkata,Forgery,36.0
+2022,CITY,Kozhikode,Forgery,25.0
+2022,CITY,Lucknow,Forgery,257.0
+2022,CITY,Mumbai,Forgery,715.0
+2022,CITY,Nagpur,Forgery,11.0
+2022,CITY,Patna,Forgery,0.0
+2022,CITY,Pune,Forgery,53.0
+2022,CITY,Surat,Forgery,72.0
+2022,CITY,Ahmedabad,Counterfeiting,3.0
+2022,CITY,Bengaluru,Counterfeiting,16.0
+2022,CITY,Chennai,Counterfeiting,6.0
+2022,CITY,Coimbatore,Counterfeiting,2.0
+2022,CITY,Delhi,Counterfeiting,34.0
+2022,CITY,Ghaziabad,Counterfeiting,10.0
+2022,CITY,Hyderabad,Counterfeiting,4.0
+2022,CITY,Indore,Counterfeiting,0.0
+2022,CITY,Jaipur,Counterfeiting,4.0
+2022,CITY,Kanpur,Counterfeiting,1.0
+2022,CITY,Kochi,Counterfeiting,4.0
+2022,CITY,Kolkata,Counterfeiting,3.0
+2022,CITY,Kozhikode,Counterfeiting,1.0
+2022,CITY,Lucknow,Counterfeiting,0.0
+2022,CITY,Mumbai,Counterfeiting,12.0
+2022,CITY,Nagpur,Counterfeiting,6.0
+2022,CITY,Patna,Counterfeiting,0.0
+2022,CITY,Pune,Counterfeiting,0.0
+2022,CITY,Surat,Counterfeiting,4.0
+2022,CITY,Ahmedabad,Arson,28.0
+2022,CITY,Bengaluru,Arson,51.0
+2022,CITY,Chennai,Arson,12.0
+2022,CITY,Coimbatore,Arson,5.0
+2022,CITY,Delhi,Arson,105.0
+2022,CITY,Ghaziabad,Arson,3.0
+2022,CITY,Hyderabad,Arson,60.0
+2022,CITY,Indore,Arson,28.0
+2022,CITY,Jaipur,Arson,17.0
+2022,CITY,Kanpur,Arson,0.0
+2022,CITY,Kochi,Arson,4.0
+2022,CITY,Kolkata,Arson,10.0
+2022,CITY,Kozhikode,Arson,7.0
+2022,CITY,Lucknow,Arson,0.0
+2022,CITY,Mumbai,Arson,34.0
+2022,CITY,Nagpur,Arson,31.0
+2022,CITY,Patna,Arson,0.0
+2022,CITY,Pune,Arson,13.0
+2022,CITY,Surat,Arson,11.0
+2022,CITY,Ahmedabad,Dowry Deaths,2.0
+2022,CITY,Bengaluru,Dowry Deaths,29.0
+2022,CITY,Chennai,Dowry Deaths,2.0
+2022,CITY,Coimbatore,Dowry Deaths,0.0
+2022,CITY,Delhi,Dowry Deaths,129.0
+2022,CITY,Ghaziabad,Dowry Deaths,32.0
+2022,CITY,Hyderabad,Dowry Deaths,11.0
+2022,CITY,Indore,Dowry Deaths,11.0
+2022,CITY,Jaipur,Dowry Deaths,33.0
+2022,CITY,Kanpur,Dowry Deaths,43.0
+2022,CITY,Kochi,Dowry Deaths,1.0
+2022,CITY,Kolkata,Dowry Deaths,4.0
+2022,CITY,Kozhikode,Dowry Deaths,0.0
+2022,CITY,Lucknow,Dowry Deaths,43.0
+2022,CITY,Mumbai,Dowry Deaths,6.0
+2022,CITY,Nagpur,Dowry Deaths,2.0
+2022,CITY,Patna,Dowry Deaths,22.0
+2022,CITY,Pune,Dowry Deaths,9.0
+2022,CITY,Surat,Dowry Deaths,2.0
+2023,CITY,Ahmedabad,Murder,109.0
+2023,CITY,Bengaluru,Murder,206.0
+2023,CITY,Chennai,Murder,105.0
+2023,CITY,Coimbatore,Murder,22.0
+2023,CITY,Ghaziabad,Murder,45.0
+2023,CITY,Hyderabad,Murder,94.0
+2023,CITY,Indore,Murder,51.0
+2023,CITY,Jaipur,Murder,129.0
+2023,CITY,Kanpur,Murder,97.0
+2023,CITY,Kochi,Murder,12.0
+2023,CITY,Kolkata,Murder,43.0
+2023,CITY,Kozhikode,Murder,6.0
+2023,CITY,Lucknow,Murder,98.0
+2023,CITY,Mumbai,Murder,124.0
+2023,CITY,Nagpur,Murder,79.0
+2023,CITY,Patna,Murder,91.0
+2023,CITY,Pune,Murder,101.0
+2023,CITY,Surat,Murder,89.0
+2023,CITY,Ahmedabad,Rape,109.0
+2023,CITY,Bengaluru,Rape,169.0
+2023,CITY,Chennai,Rape,20.0
+2023,CITY,Coimbatore,Rape,6.0
+2023,CITY,Ghaziabad,Rape,83.0
+2023,CITY,Hyderabad,Rape,173.0
+2023,CITY,Indore,Rape,186.0
+2023,CITY,Jaipur,Rape,573.0
+2023,CITY,Kanpur,Rape,86.0
+2023,CITY,Kochi,Rape,94.0
+2023,CITY,Kolkata,Rape,10.0
+2023,CITY,Kozhikode,Rape,44.0
+2023,CITY,Lucknow,Rape,151.0
+2023,CITY,Mumbai,Rape,387.0
+2023,CITY,Nagpur,Rape,132.0
+2023,CITY,Patna,Rape,49.0
+2023,CITY,Pune,Rape,196.0
+2023,CITY,Surat,Rape,50.0
+2023,CITY,Ahmedabad,Kidnapping & Abduction,296.0
+2023,CITY,Bengaluru,Kidnapping & Abduction,1158.0
+2023,CITY,Chennai,Kidnapping & Abduction,27.0
+2023,CITY,Coimbatore,Kidnapping & Abduction,16.0
+2023,CITY,Ghaziabad,Kidnapping & Abduction,33.0
+2023,CITY,Hyderabad,Kidnapping & Abduction,592.0
+2023,CITY,Indore,Kidnapping & Abduction,715.0
+2023,CITY,Jaipur,Kidnapping & Abduction,927.0
+2023,CITY,Kanpur,Kidnapping & Abduction,373.0
+2023,CITY,Kochi,Kidnapping & Abduction,16.0
+2023,CITY,Kolkata,Kidnapping & Abduction,281.0
+2023,CITY,Kozhikode,Kidnapping & Abduction,27.0
+2023,CITY,Lucknow,Kidnapping & Abduction,720.0
+2023,CITY,Mumbai,Kidnapping & Abduction,1798.0
+2023,CITY,Nagpur,Kidnapping & Abduction,520.0
+2023,CITY,Patna,Kidnapping & Abduction,806.0
+2023,CITY,Pune,Kidnapping & Abduction,787.0
+2023,CITY,Surat,Kidnapping & Abduction,266.0
+2023,CITY,Ahmedabad,Robbery,132.0
+2023,CITY,Bengaluru,Robbery,790.0
+2023,CITY,Chennai,Robbery,326.0
+2023,CITY,Coimbatore,Robbery,77.0
+2023,CITY,Ghaziabad,Robbery,40.0
+2023,CITY,Hyderabad,Robbery,102.0
+2023,CITY,Indore,Robbery,280.0
+2023,CITY,Jaipur,Robbery,160.0
+2023,CITY,Kanpur,Robbery,16.0
+2023,CITY,Kochi,Robbery,71.0
+2023,CITY,Kolkata,Robbery,14.0
+2023,CITY,Kozhikode,Robbery,59.0
+2023,CITY,Lucknow,Robbery,152.0
+2023,CITY,Mumbai,Robbery,758.0
+2023,CITY,Nagpur,Robbery,233.0
+2023,CITY,Patna,Robbery,94.0
+2023,CITY,Pune,Robbery,349.0
+2023,CITY,Surat,Robbery,37.0
+2023,CITY,Ahmedabad,Theft,5008.0
+2023,CITY,Bengaluru,Theft,10438.0
+2023,CITY,Chennai,Theft,3333.0
+2023,CITY,Coimbatore,Theft,1149.0
+2023,CITY,Ghaziabad,Theft,2950.0
+2023,CITY,Hyderabad,Theft,3240.0
+2023,CITY,Indore,Theft,4262.0
+2023,CITY,Jaipur,Theft,10003.0
+2023,CITY,Kanpur,Theft,1266.0
+2023,CITY,Kochi,Theft,398.0
+2023,CITY,Kolkata,Theft,958.0
+2023,CITY,Kozhikode,Theft,294.0
+2023,CITY,Lucknow,Theft,2454.0
+2023,CITY,Mumbai,Theft,9361.0
+2023,CITY,Nagpur,Theft,3505.0
+2023,CITY,Patna,Theft,6573.0
+2023,CITY,Pune,Theft,3568.0
+2023,CITY,Surat,Theft,2270.0
+2023,CITY,Ahmedabad,Riots,28.0
+2023,CITY,Bengaluru,Riots,165.0
+2023,CITY,Chennai,Riots,43.0
+2023,CITY,Coimbatore,Riots,12.0
+2023,CITY,Ghaziabad,Riots,19.0
+2023,CITY,Hyderabad,Riots,17.0
+2023,CITY,Indore,Riots,24.0
+2023,CITY,Jaipur,Riots,46.0
+2023,CITY,Kanpur,Riots,14.0
+2023,CITY,Kochi,Riots,3.0
+2023,CITY,Kolkata,Riots,40.0
+2023,CITY,Kozhikode,Riots,122.0
+2023,CITY,Lucknow,Riots,26.0
+2023,CITY,Mumbai,Riots,270.0
+2023,CITY,Nagpur,Riots,91.0
+2023,CITY,Patna,Riots,28.0
+2023,CITY,Pune,Riots,220.0
+2023,CITY,Surat,Riots,7.0
+2023,CITY,Ahmedabad,Cheating,430.0
+2023,CITY,Bengaluru,Cheating,3009.0
+2023,CITY,Chennai,Cheating,810.0
+2023,CITY,Coimbatore,Cheating,412.0
+2023,CITY,Ghaziabad,Cheating,453.0
+2023,CITY,Hyderabad,Cheating,1489.0
+2023,CITY,Indore,Cheating,242.0
+2023,CITY,Jaipur,Cheating,3320.0
+2023,CITY,Kanpur,Cheating,448.0
+2023,CITY,Kochi,Cheating,800.0
+2023,CITY,Kolkata,Cheating,1303.0
+2023,CITY,Kozhikode,Cheating,311.0
+2023,CITY,Lucknow,Cheating,481.0
+2023,CITY,Mumbai,Cheating,2423.0
+2023,CITY,Nagpur,Cheating,509.0
+2023,CITY,Patna,Cheating,1580.0
+2023,CITY,Pune,Cheating,747.0
+2023,CITY,Surat,Cheating,436.0
+2023,CITY,Ahmedabad,Forgery,132.0
+2023,CITY,Bengaluru,Forgery,162.0
+2023,CITY,Chennai,Forgery,68.0
+2023,CITY,Coimbatore,Forgery,0.0
+2023,CITY,Ghaziabad,Forgery,214.0
+2023,CITY,Hyderabad,Forgery,14.0
+2023,CITY,Indore,Forgery,6.0
+2023,CITY,Jaipur,Forgery,211.0
+2023,CITY,Kanpur,Forgery,0.0
+2023,CITY,Kochi,Forgery,39.0
+2023,CITY,Kolkata,Forgery,44.0
+2023,CITY,Kozhikode,Forgery,15.0
+2023,CITY,Lucknow,Forgery,389.0
+2023,CITY,Mumbai,Forgery,799.0
+2023,CITY,Nagpur,Forgery,10.0
+2023,CITY,Patna,Forgery,2.0
+2023,CITY,Pune,Forgery,22.0
+2023,CITY,Surat,Forgery,115.0
+2023,CITY,Ahmedabad,Counterfeiting,7.0
+2023,CITY,Bengaluru,Counterfeiting,20.0
+2023,CITY,Chennai,Counterfeiting,5.0
+2023,CITY,Coimbatore,Counterfeiting,0.0
+2023,CITY,Ghaziabad,Counterfeiting,2.0
+2023,CITY,Hyderabad,Counterfeiting,5.0
+2023,CITY,Indore,Counterfeiting,2.0
+2023,CITY,Jaipur,Counterfeiting,3.0
+2023,CITY,Kanpur,Counterfeiting,6.0
+2023,CITY,Kochi,Counterfeiting,6.0
+2023,CITY,Kolkata,Counterfeiting,8.0
+2023,CITY,Kozhikode,Counterfeiting,4.0
+2023,CITY,Lucknow,Counterfeiting,0.0
+2023,CITY,Mumbai,Counterfeiting,8.0
+2023,CITY,Nagpur,Counterfeiting,3.0
+2023,CITY,Patna,Counterfeiting,0.0
+2023,CITY,Pune,Counterfeiting,0.0
+2023,CITY,Surat,Counterfeiting,4.0
+2023,CITY,Ahmedabad,Arson,40.0
+2023,CITY,Bengaluru,Arson,45.0
+2023,CITY,Chennai,Arson,20.0
+2023,CITY,Coimbatore,Arson,9.0
+2023,CITY,Ghaziabad,Arson,5.0
+2023,CITY,Hyderabad,Arson,47.0
+2023,CITY,Indore,Arson,44.0
+2023,CITY,Jaipur,Arson,17.0
+2023,CITY,Kanpur,Arson,0.0
+2023,CITY,Kochi,Arson,4.0
+2023,CITY,Kolkata,Arson,10.0
+2023,CITY,Kozhikode,Arson,8.0
+2023,CITY,Lucknow,Arson,5.0
+2023,CITY,Mumbai,Arson,16.0
+2023,CITY,Nagpur,Arson,26.0
+2023,CITY,Patna,Arson,0.0
+2023,CITY,Pune,Arson,21.0
+2023,CITY,Surat,Arson,8.0
+2023,CITY,Ahmedabad,Dowry Deaths,5.0
+2023,CITY,Bengaluru,Dowry Deaths,25.0
+2023,CITY,Chennai,Dowry Deaths,0.0
+2023,CITY,Coimbatore,Dowry Deaths,0.0
+2023,CITY,Ghaziabad,Dowry Deaths,26.0
+2023,CITY,Hyderabad,Dowry Deaths,15.0
+2023,CITY,Indore,Dowry Deaths,21.0
+2023,CITY,Jaipur,Dowry Deaths,38.0
+2023,CITY,Kanpur,Dowry Deaths,45.0
+2023,CITY,Kochi,Dowry Deaths,1.0
+2023,CITY,Kolkata,Dowry Deaths,6.0
+2023,CITY,Kozhikode,Dowry Deaths,0.0
+2023,CITY,Lucknow,Dowry Deaths,45.0
+2023,CITY,Mumbai,Dowry Deaths,8.0
+2023,CITY,Nagpur,Dowry Deaths,6.0
+2023,CITY,Patna,Dowry Deaths,30.0
+2023,CITY,Pune,Dowry Deaths,6.0
+2023,CITY,Surat,Dowry Deaths,1.0

@@ -1,0 +1,15 @@
+crime_head,ipc_section,law_name,punishment
+Murder,302 IPC,Punishment for Murder,Death or life imprisonment and fine
+Rape,376 IPC,Punishment for Rape,"Rigorous imprisonment not less than 10 years, may extend to life"
+Kidnapping & Abduction,363 IPC,Punishment for Kidnapping,Imprisonment up to 7 years and fine
+Robbery,392 IPC,Punishment for Robbery,Rigorous imprisonment up to 10 years and fine
+Criminal Trespass/Burglary,457 IPC,House-breaking by night,Imprisonment up to 14 years and fine
+Theft,379 IPC,Punishment for Theft,Imprisonment up to 3 years or fine or both
+Riots,147 IPC,Punishment for Rioting,Imprisonment up to 2 years or fine or both
+Cheating,420 IPC,Cheating and dishonestly inducing delivery of property,Imprisonment up to 7 years and fine
+Criminal Breach of Trust,406 IPC,Punishment for Criminal Breach of Trust,Imprisonment up to 3 years or fine or both
+Arson,435 IPC,Mischief by fire,Imprisonment up to 7 years and fine
+Grievous Hurt,325 IPC,Punishment for Grievous Hurt,Imprisonment up to 7 years and fine
+Forgery,465 IPC,Punishment for Forgery,Imprisonment up to 2 years or fine or both
+Counterfeiting,489A IPC,Counterfeiting Currency,Life imprisonment or up to 10 years and fine
+Dowry Deaths,304B IPC,Dowry Death,"Imprisonment not less than 7 years, may extend to life"

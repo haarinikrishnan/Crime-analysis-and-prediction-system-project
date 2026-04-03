@@ -1,0 +1,211 @@
+text_id,crime_head,description
+1,Murder,The accused attacked the victim with a knife causing death
+2,Murder,A man was beaten severely and died due to injuries
+3,Murder,The victim was shot during a violent fight
+4,Murder,The accused strangled the victim leading to death
+5,Murder,A person was killed after being hit with a heavy object
+6,Murder,The victim died after a planned attack by the accused
+7,Murder,A deadly assault resulted in the victim’s death
+8,Murder,The accused caused fatal injuries during a fight
+9,Murder,The victim lost his life after a violent attack
+10,Murder,Life was lost due to intentional violence
+11,Murder, The victim succumbed to injuries after being violently attacked
+12,Murder,A fatal assault was carried out resulting in loss of life
+13,Murder,The accused inflicted deadly injuries during an argument
+14,Murder,The victim was found dead following a brutal attack
+15,Murder,A violent act by the accused led to the victim’s death
+16,Rape,The victim was sexually assaulted by the accused
+17,Rape,A woman was attacked and raped at night
+18,Rape,The accused forced himself on the victim against her will
+19,Rape,Sexual assault was committed by the offender
+20,Rape,The victim reported rape by a known person
+21,Rape,A woman was sexually abused after being threatened
+22,Rape,The accused committed rape during night hours
+23,Rape,The victim was assaulted while returning home
+24,Rape,Sexual violence was reported by the victim
+25,Rape,The accused raped the victim after overpowering her
+26,Rape,The accused sexually violated the victim against her consent
+27,Rape,The victim complained of sexual abuse by the offender
+28,Rape,A woman reported being assaulted sexually
+29,Rape,The accused committed sexual violence by force
+30,Rape,The victim was subjected to non-consensual sexual acts
+31,Kidnapping & Abduction,A child was kidnapped while returning from school
+32,Kidnapping & Abduction,The accused forcibly took the victim away
+33,Kidnapping & Abduction,A woman was abducted by unknown persons
+34,Kidnapping & Abduction,The victim was kidnapped for ransom
+35,Kidnapping & Abduction,The accused lured the child and kidnapped him
+36,Kidnapping & Abduction,A person was taken away against their will
+37,Kidnapping & Abduction,The victim was abducted during travel
+38,Kidnapping & Abduction,Kidnapping was reported by the victim’s family
+39,Kidnapping & Abduction,The accused held the victim illegally
+40,Kidnapping & Abduction,The victim was forcefully moved to another place
+41,Kidnapping & Abduction,The victim was secretly taken away by the accused
+42,Kidnapping & Abduction,A minor was unlawfully removed from lawful guardianship
+43,Kidnapping & Abduction,The accused abducted the victim without consent
+44,Kidnapping & Abduction,The victim was taken to an unknown location forcibly
+45,Kidnapping & Abduction,Family members reported the victim missing due to abduction
+46,Robbery,The accused robbed the victim using a weapon
+47,Robbery,Money was taken by threatening the victim
+48,Robbery,The victim was robbed while walking on the street
+49,Robbery,The accused used force to steal valuables
+50,Robbery,Robbery occurred during night hours
+51,Robbery,The victim was attacked and robbed
+52,Robbery,A gang robbed the victim on the road
+53,Robbery,Cash and valuables were stolen using violence
+54,Robbery,The accused snatched belongings forcefully
+55,Robbery,Robbery was committed using intimidation
+56,Robbery,Valuables were taken after threatening the victim
+57,Robbery,The accused committed theft using force and fear
+58,Robbery,The victim lost money after being assaulted
+59,Robbery,Robbers attacked and escaped with valuables
+60,Robbery,The accused forcibly took property from the victim
+61,Criminal Trespass / Burglary,The accused entered the house illegally at night
+62,Criminal Trespass / Burglary,Burglary occurred while the family was away
+63,Criminal Trespass / Burglary,The house was broken into and valuables stolen
+64,Criminal Trespass / Burglary,The accused trespassed into a locked building
+65,Criminal Trespass / Burglary,Entry was made by breaking doors
+66,Criminal Trespass / Burglary,The accused unlawfully entered private property
+67,Criminal Trespass / Burglary,Burglars broke into the house at midnight
+68,Criminal Trespass / Burglary,Forced entry was reported by the owner
+69,Criminal Trespass / Burglary,The accused entered the premises without permission
+70,Criminal Trespass / Burglary,House trespass was reported during nighttime
+71,Criminal Trespass / Burglary,The accused entered a private house without authorization
+72,Criminal Trespass / Burglary,Burglars gained access by breaking a window
+73,Criminal Trespass / Burglary,An illegal entry was made into residential premises
+74,Criminal Trespass / Burglary,The property was trespassed to commit theft
+75,Criminal Trespass / Burglary,The accused unlawfully stayed inside the house
+76,Theft,Mobile phone was stolen from the victim
+77,Theft,Gold ornaments were missing from the house
+78,Theft,A bag was stolen during bus travel
+79,Theft,The accused took valuables without permission
+80,Theft,Money was stolen from the victim’s wallet
+81,Theft,The vehicle was stolen from a parking area
+82,Theft,Household items were stolen
+83,Theft,The accused secretly took belongings
+84,Theft,The victim reported loss of personal property
+85,Theft,Theft occurred in a residential area
+86,Theft,Valuables were taken secretly without consent
+87,Theft,Personal belongings went missing from the victim
+88,Theft,The accused removed items without the owner’s knowledge
+89,Theft,The victim discovered property loss later
+90,Theft,Theft occurred without use of force
+91,Riots,Violence broke out between two groups
+92,Riots,Rioting caused damage to public property
+93,Riots,A mob attacked shops and vehicles
+94,Riots,Group clashes resulted in injuries
+95,Riots,Riots erupted during a protest
+96,Riots,Public disturbance occurred due to rioting
+97,Riots,Stones were thrown during group violence
+98,Riots,Riots caused panic in the area
+99,Riots,Large crowd engaged in violent acts
+100,Riots,Rioting led to destruction of property
+101,Riots,Violent clashes broke out among groups
+102,Riots,Law and order was disturbed due to mob violence
+103,Riots,Rioters damaged vehicles and buildings
+104,Riots,Group violence caused chaos in the locality
+105,Riots,Public peace was disrupted due to rioting
+106,Cheating,The accused cheated the victim with a fake job promise
+107,Cheating,Money was taken by giving false assurance
+108,Cheating,The victim was cheated in a business deal
+109,Cheating,Fraud was committed by misleading the victim
+110,Cheating,The accused gave false promises and took money
+111,Cheating,Online fraud caused financial loss
+112,Cheating,The victim was cheated using fake documents
+113,Cheating,False claims were used to cheat the victim
+114,Cheating,The accused dishonestly took money
+115,Cheating,Cheating was reported in a financial transaction
+116,Cheating,The accused deceived the victim for monetary gain
+117,Cheating,Financial loss occurred due to false representation
+118,Cheating,The victim was tricked into giving money
+119,Cheating,The accused used dishonest means to cheat
+120,Cheating,A fraudulent scheme was used to mislead the victim
+121,Criminal TBreach of Trust,he accused misused entrusted money
+122,Criminal TBreach of Trust,Funds were dishonestly used for personal benefit
+123,Criminal TBreach of Trust,The accused violated trust placed by the victim
+124,Criminal TBreach of Trust,Money given for safekeeping was misappropriated
+125,Criminal TBreach of Trust,Trust was broken by illegal use of property
+126,Criminal TBreach of Trust,The accused failed to return entrusted assets
+127,Criminal TBreach of Trust,Financial trust was breached intentionally
+128,Criminal TBreach of Trust,The victim’s money was misused
+129,Criminal TBreach of Trust,Property was used against agreement
+130,Criminal TBreach of Trust,Breach of trust caused financial loss
+131,Criminal TBreach of Trust,The accused dishonestly retained entrusted funds
+132,Criminal TBreach of Trust,Property given in trust was not returned
+133,Criminal TBreach of Trust,Entrusted assets were misused by the accused
+134,Criminal TBreach of Trust,Trust was violated for personal benefit
+135,Criminal TBreach of Trust,The accused acted against agreed responsibility
+136,Arson,The accused set fire to a building
+137,Arson,Property was burnt intentionally
+138,Arson,Fire was caused to damage property
+139,Arson,The accused burned the house deliberately
+140,Arson,Arson resulted in destruction of assets
+141,Arson,Fire was set during a dispute
+142,Arson,The building was damaged by fire
+143,Arson,Intentional fire caused heavy loss
+144,Arson,The accused started fire to cause damage
+145,Arson,Property was destroyed using fire
+146,Arson,Fire was intentionally started to damage property
+147,Arson,The accused caused fire to destroy assets
+148,Arson,An act of burning resulted in property loss
+149,Arson,Fire damage was caused deliberately
+150,Arson,The accused ignited materials to cause destruction
+151,Grievous Hurt,The victim suffered serious injuries
+152,Grievous Hurt,The accused caused severe bodily harm
+153,Grievous Hurt,Bones were broken during the assault
+154,Grievous Hurt,The victim was critically injured
+155,Grievous Hurt,Serious injury was caused using a weapon
+156,Grievous Hurt,The assault resulted in permanent damage
+157,Grievous Hurt,The accused inflicted grievous injuries
+158,Grievous Hurt,The victim required hospitalization
+159,Grievous Hurt,Heavy injuries were reported after attack
+160,Grievous Hurt,The accused caused serious physical harm
+161,Grievous Hurt,The victim sustained life-threatening injuries
+162,Grievous Hurt,Serious bodily harm was inflicted intentionally
+163,Grievous Hurt,The accused caused injuries requiring surgery
+164,Grievous Hurt,The victim suffered permanent physical damage
+165,Grievous Hurt,Severe injuries were inflicted during assault
+166,Forgery,Fake documents were created by the accused
+167,Forgery,The signature was forged illegally
+168,Forgery,Forged certificates were used
+169,Forgery,The accused prepared false documents
+170,Forgery,Fake identity papers were produced
+171,Forgery,Forgery was used to cheat the victim
+172,Forgery,Documents were altered dishonestly
+173,Forgery,The accused submitted forged records
+174,Forgery,False documents caused financial loss
+175,Forgery,Forgery was committed for illegal gain
+176,Forgery,The accused used falsified documents illegally
+177,Forgery,Fake records were prepared for wrongful gain
+178,Forgery,Forged papers were submitted as genuine
+179,Forgery,The accused tampered with official documents
+180,Forgery,False documentation was created to deceive
+181,Counterfeiting,Fake currency notes were circulated
+182,Counterfeiting,Counterfeit money was used in transactions
+183,Counterfeiting,The accused printed fake notes
+184,Counterfeiting,Fake currency was seized from the accused
+185,Counterfeiting,Counterfeit coins were in circulation
+186,Counterfeiting,The accused possessed fake currency
+187,Counterfeiting,Fake notes were used to buy goods
+188,Counterfeiting,Counterfeiting caused economic loss
+189,Counterfeiting,The accused distributed fake currency
+190,Counterfeiting,Counterfeit money was detected
+191,Counterfeiting,The accused was involved in producing fake currency
+192,Counterfeiting,Counterfeit notes were found in circulation.
+193,Counterfeiting,Fake money was knowingly used
+194,Counterfeiting,The accused handled forged currency notes
+195,Counterfeiting,Counterfeit currency was passed as genuine
+196,Dowry Deaths,A woman died due to dowry harassment
+197,Dowry Deaths,Death occurred after continuous dowry demands
+198,Dowry Deaths,The victim died under suspicious circumstances
+199,Dowry Deaths,Dowry-related cruelty led to death
+200,Dowry Deaths,The woman was harassed for dowry and died
+201,Dowry Deaths,Death occurred within years of marriage
+202,Dowry Deaths,Dowry pressure resulted in fatal outcome
+203,Dowry Deaths,The victim was tortured over dowry demands
+204,Dowry Deaths,The accused demanded dowry leading to death
+205,Dowry Deaths,Dowry harassment caused the woman’s death
+206,Dowry Deaths,The victim died following prolonged dowry harassment
+207,Dowry Deaths,Continuous cruelty over dowry led to death
+208,Dowry Deaths,A married woman died due to dowry-related abuse
+209,Dowry Deaths,Harassment for dowry resulted in the woman’s death
+210,Dowry Deaths,The victim lost her life after persistent dowry demands
