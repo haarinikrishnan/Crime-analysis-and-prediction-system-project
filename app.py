@@ -277,7 +277,7 @@ else:
 
     spacer()
     fig = px.imshow(heatmap_data, aspect="auto",
-                    title="Crime Heatmap Preview", text_auto=False)
+                    title="Crime Heatmap Preview", text_auto=False,color_continuous_scale="Blues")
     fig.update_traces(hovertemplate=(
         "Region: <b>%{y}</b><br>Crime: <b>%{x}</b><br>"
         "Cases: <b>%{z:,.0f}</b><extra></extra>"
