@@ -10,6 +10,7 @@ from layout import init_layout
 # ── Init layout (header + sidebar + css + theme) ──────────────────────
 t = init_layout(active_page="overview")
 
+
 # -------------------------------------------------
 # CHART STYLE HELPERS
 # -------------------------------------------------

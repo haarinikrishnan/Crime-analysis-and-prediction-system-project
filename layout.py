@@ -53,22 +53,22 @@ THEMES = {
     },
     "light": {
         # ── Content area only ────────────────────────────────────────
-        "bg_page":          "#f1f5f9",          # softer clean light base
-        "bg_radio":         "#e8edf2",          # radio container
+        "bg_page":          "#f1f5f9",
+        "bg_radio":         "#e8edf2",
         "bg_radio_label":   "#ffffff",
-        "text_primary":     "#1e293b",          # slightly softer than pure black
-        "text_muted":       "#64748b",          # neutral grey
-        "text_metric_grad": "linear-gradient(90deg,#2563eb,#0ea5e9)",  # blue only, no purple
+        "text_primary":     "#1e293b",
+        "text_muted":       "#64748b",
+        "text_metric_grad": "linear-gradient(90deg,#2563eb,#0ea5e9)",
         "border_radio":     "rgba(15,23,42,0.08)",
         "border_radio_lbl": "rgba(15,23,42,0.13)",
         "plot_bg":          "#ffffff",
-        "plot_paper":       "#ffffff",          # clean white chart bg
-        "plot_font":        "#334155",          # readable dark grey
-        "plot_grid":        "#e2e8f0",          # very light grid
+        "plot_paper":       "#ffffff",
+        "plot_font":        "#334155",
+        "plot_grid":        "#e2e8f0",
         "overlay_color":    "#f1f5f9",
         "page_bg_radial":   "radial-gradient(circle at top right, rgba(37,99,235,0.04), transparent 40%), radial-gradient(circle at bottom left, rgba(14,165,233,0.04), transparent 40%)",
         "main_bg_radial":   "radial-gradient(circle at top right, rgba(37,99,235,0.05), transparent 40%), radial-gradient(circle at bottom left, rgba(14,165,233,0.05), transparent 40%)",
-        "metric_card_bg":   "#ffffff",          # pure white cards — max contrast vs bg
+        "metric_card_bg":   "#ffffff",
         "toggle_icon":      "🌙",
         "toggle_text":      "Dark Mode",
     },
@@ -81,7 +81,6 @@ THEMES = {
 def init_layout(active_page: str = "overview"):
 
     # ── Theme state ───────────────────────────────────────────────────
-    # ── Theme: query param > session_state > default "dark" ─────────────
     if "_theme" not in st.session_state:
         st.session_state["_theme"] = "light"
 
@@ -110,7 +109,6 @@ def init_layout(active_page: str = "overview"):
     """, unsafe_allow_html=True)
 
     # ── localStorage JS — persists theme across all page navigations ──
-    # Reads stored theme and redirects with ?theme= if not already set
     st.markdown("""
     <script>
     (function() {
@@ -162,9 +160,7 @@ def init_layout(active_page: str = "overview"):
         background: {t["bg_page"]} !important;
     }}
 
-    /* ── FORCE ALL CONTENT TEXT to theme color ──────────────────────────
-       This overrides any hardcoded color:white in page HTML/markdown
-    ────────────────────────────────────────────────────────────────── */
+    /* ── FORCE ALL CONTENT TEXT to theme color ── */
     [data-testid="stAppViewContainer"] .main *:not(
         .header):not(.header *):not(
         .sidebar):not(.sidebar *):not(
@@ -173,7 +169,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]};
         -webkit-text-fill-color: {t["text_primary"]};
     }}
-    /* Re-apply muted for known muted elements */
     [data-testid="stAppViewContainer"] .main .metric-title,
     [data-testid="stAppViewContainer"] .main .metric-title *,
     [data-testid="stAppViewContainer"] .main [data-testid="stWidgetLabel"] p,
@@ -181,7 +176,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_muted"]} !important;
         -webkit-text-fill-color: {t["text_muted"]} !important;
     }}
-    /* metric-number keeps gradient */
     [data-testid="stAppViewContainer"] .main .metric-number,
     [data-testid="stAppViewContainer"] .main .metric-number * {{
         background: {t["text_metric_grad"]} !important;
@@ -189,7 +183,6 @@ def init_layout(active_page: str = "overview"):
         -webkit-text-fill-color: transparent !important;
         color: transparent !important;
     }}
-    /* active nav / buttons stay white */
     .menu-item.active, .menu-item.active *,
     .menu-item:hover, .menu-item:hover *,
     div[role="radiogroup"] label:has(input:checked) *,
@@ -300,8 +293,6 @@ def init_layout(active_page: str = "overview"):
         -webkit-mask-composite: xor; mask-composite: exclude;
     }}
     .metric-card:hover {{ transform: translateY(-8px) scale(1.02); box-shadow: 0 0 30px rgba(59,130,246,0.4); }}
-
-    /* metric-card inner text — force theme colors regardless of hardcoded inline styles */
     .metric-card .metric-title,
     .metric-card .metric-title *  {{
         font-size: 16px !important; opacity: 0.9 !important;
@@ -314,7 +305,6 @@ def init_layout(active_page: str = "overview"):
         background: {t["text_metric_grad"]} !important;
         -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;
     }}
-    /* any other text directly inside metric-card */
     .metric-card p, .metric-card span, .metric-card div:not(.metric-number):not(.metric-title) {{
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
@@ -406,11 +396,7 @@ def init_layout(active_page: str = "overview"):
 
     /* ═══════════════════════════════════════════════════════════════
        GLOBAL STREAMLIT WIDGET THEME OVERRIDES
-       Covers: titles, text, markdown, selectbox, input, multiselect,
-               dataframe, expander, tabs, slider, checkbox, table
     ═══════════════════════════════════════════════════════════════ */
-
-    /* ── Base text & headings ── */
     .main p, .main span, .main div,
     .block-container p, .block-container span,
     [data-testid="stMarkdownContainer"] p,
@@ -421,7 +407,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
     }}
-    /* ── Active tab must override global text color ── */
     [data-testid="stTabs"] [role="tab"][aria-selected="true"],
     [data-testid="stTabs"] [role="tab"][aria-selected="true"] p,
     [data-testid="stTabs"] [role="tab"][aria-selected="true"] span,
@@ -432,8 +417,6 @@ def init_layout(active_page: str = "overview"):
         color: #ffffff !important;
         -webkit-text-fill-color: #ffffff !important;
     }}
-
-    /* ── st.title / st.header / st.subheader ── */
     .main h1, .main h2, .main h3,
     .main h4, .main h5, .main h6,
     [data-testid="stMarkdownContainer"] h1,
@@ -443,15 +426,11 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
     }}
-
-    /* ── st.caption / st.text ── */
     [data-testid="stCaptionContainer"] p,
     [data-testid="stText"] {{
         color: {t["text_muted"]} !important;
         -webkit-text-fill-color: {t["text_muted"]} !important;
     }}
-
-    /* ── Widget labels (selectbox, input, slider etc.) ── */
     [data-testid="stWidgetLabel"] p,
     [data-testid="stWidgetLabel"] span,
     label[data-testid="stWidgetLabel"],
@@ -464,8 +443,6 @@ def init_layout(active_page: str = "overview"):
         -webkit-text-fill-color: {t["text_muted"]} !important;
         font-weight: 600 !important;
     }}
-
-    /* ── st.selectbox ── */
     [data-testid="stSelectbox"] > div > div {{
         background: {t["metric_card_bg"]} !important;
         border: 1px solid {t["border_radio"]} !important;
@@ -477,8 +454,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
     }}
-
-    /* ── Selectbox dropdown options ── */
     [data-testid="stSelectbox"] ul,
     [data-baseweb="popover"] ul,
     [data-baseweb="menu"] {{
@@ -494,8 +469,6 @@ def init_layout(active_page: str = "overview"):
         background: {t["active_nav_bg"]} !important;
         color: #ffffff !important;
     }}
-
-    /* ── st.text_input / st.number_input / st.text_area ── */
     [data-testid="stTextInput"] input,
     [data-testid="stNumberInput"] input,
     [data-testid="stTextArea"] textarea {{
@@ -510,8 +483,6 @@ def init_layout(active_page: str = "overview"):
         border-color: {t["accent_blue"]} !important;
         box-shadow: 0 0 0 2px rgba(59,130,246,0.25) !important;
     }}
-
-    /* ── st.multiselect ── */
     [data-testid="stMultiSelect"] > div {{
         background: {t["metric_card_bg"]} !important;
         border: 1px solid {t["border_radio"]} !important;
@@ -528,8 +499,6 @@ def init_layout(active_page: str = "overview"):
         color: #ffffff !important;
         -webkit-text-fill-color: #ffffff !important;
     }}
-
-    /* ── st.dataframe / st.table ── */
     [data-testid="stDataFrame"] {{
         background: {t["metric_card_bg"]} !important;
         border-radius: 12px !important;
@@ -551,8 +520,6 @@ def init_layout(active_page: str = "overview"):
     iframe[title="st_aggrid"] {{
         filter: {{"invert(0)" if theme == "dark" else "invert(1) hue-rotate(180deg)"}};
     }}
-
-    /* ── st.expander ── */
     [data-testid="stExpander"] {{
         background: {t["metric_card_bg"]} !important;
         border: 1px solid {t["border_radio"]} !important;
@@ -567,15 +534,12 @@ def init_layout(active_page: str = "overview"):
     [data-testid="stExpander"] svg {{
         fill: {t["text_muted"]} !important;
     }}
-
-    /* ── st.tabs ── */
     [data-testid="stTabs"] [role="tablist"] {{
         background: {t["bg_radio"]} !important;
         border-radius: 12px !important;
         padding: 4px !important;
         border: 1px solid {t["border_radio"]} !important;
     }}
-    /* inactive tabs */
     [data-testid="stTabs"] [role="tab"] {{
         color: {t["text_muted"]} !important;
         -webkit-text-fill-color: {t["text_muted"]} !important;
@@ -583,7 +547,6 @@ def init_layout(active_page: str = "overview"):
         font-weight: 600 !important;
         background: transparent !important;
     }}
-    /* active tab — must come AFTER inactive, highest specificity */
     [data-testid="stTabs"] [data-baseweb="tab"][aria-selected="true"],
     [data-testid="stTabs"] [role="tab"][aria-selected="true"] {{
         background: {t["active_nav_bg"]} !important;
@@ -606,8 +569,6 @@ def init_layout(active_page: str = "overview"):
         background: transparent !important;
         color: {t["text_primary"]} !important;
     }}
-
-    /* ── st.slider ── */
     [data-testid="stSlider"] [data-baseweb="slider"] div[role="slider"] {{
         background: {t["accent_blue"]} !important;
         border-color: {t["accent_blue"]} !important;
@@ -616,8 +577,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_muted"]} !important;
         -webkit-text-fill-color: {t["text_muted"]} !important;
     }}
-
-    /* ── st.checkbox ── */
     [data-testid="stCheckbox"] span {{
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
@@ -626,8 +585,6 @@ def init_layout(active_page: str = "overview"):
         background: {t["accent_blue"]} !important;
         border-color: {t["accent_blue"]} !important;
     }}
-
-    /* ── st.metric ── */
     [data-testid="stMetric"] label {{
         color: {t["text_muted"]} !important;
         -webkit-text-fill-color: {t["text_muted"]} !important;
@@ -636,8 +593,6 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
     }}
-
-    /* ── st.info / st.warning / st.error / st.success ── */
     [data-testid="stAlert"] {{
         background: {t["metric_card_bg"]} !important;
         border-radius: 10px !important;
@@ -647,13 +602,9 @@ def init_layout(active_page: str = "overview"):
         color: {t["text_primary"]} !important;
         -webkit-text-fill-color: {t["text_primary"]} !important;
     }}
-
-    /* ── st.divider ── */
     hr {{
         border-color: {t["border_radio"]} !important;
     }}
-
-    /* ── Sidebar & Header — always dark text colors, immune to content theme ── */
     .sidebar .menu-item,
     .sidebar .menu-item span,
     .sidebar .nav-icon,
@@ -688,8 +639,6 @@ def init_layout(active_page: str = "overview"):
         color: #e2e8f0 !important;
         -webkit-text-fill-color: #e2e8f0 !important;
     }}
-
-    /* ── Scrollbars ── */
     ::-webkit-scrollbar {{ width: 6px; height: 6px; }}
     ::-webkit-scrollbar-track {{ background: {t["bg_page"]}; }}
     ::-webkit-scrollbar-thumb {{
@@ -701,13 +650,218 @@ def init_layout(active_page: str = "overview"):
     }}
 
     /* ══ FINAL OVERRIDES — must be last to win ══ */
-    /* active tab white text — beats global color override */
     [data-testid="stTabs"] button[aria-selected="true"],
     [data-testid="stTabs"] button[aria-selected="true"] *,
     [data-testid="stTabs"] [role="tab"][aria-selected="true"],
     [data-testid="stTabs"] [role="tab"][aria-selected="true"] * {{
         color: #ffffff !important;
         -webkit-text-fill-color: #ffffff !important;
+    }}
+
+    /* ══════════════════════════════════════════════════════════════
+       RESPONSIVE MEDIA QUERIES — Browser resize & Mobile support
+    ══════════════════════════════════════════════════════════════ */
+
+    /* ── FIX 1: All horizontal blocks — wrap instead of compress ── */
+    [data-testid="stHorizontalBlock"] {{
+        flex-wrap: wrap !important;
+        gap: 14px !important;
+    }}
+
+    /* ── FIX 2: Metric cards — fixed size, no change, wrap neatly ── */
+    .metric-card {{
+        width: 100% !important;
+        height: 120px !important;
+        box-sizing: border-box !important;
+        margin-bottom: 4px !important;
+    }}
+
+    /* ── FIX 3: Graph columns — wrap to full width when screen shrinks ── */
+    [data-testid="stHorizontalBlock"]:has([data-testid="stPlotlyChart"]) > [data-testid="stColumn"] {{
+        min-width: 320px !important;
+        flex: 1 1 320px !important;
+        max-width: 100% !important;
+    }}
+
+    /* ── FIX 4: Charts — never compress ── */
+    [data-testid="stPlotlyChart"] {{
+        min-width: 280px !important;
+        width: 100% !important;
+    }}
+
+    /* ── FIX 5: Map — full width, no clip ── */
+    [data-testid="stDeckGlJsonChart"],
+    iframe[title*="streamlit_folium"],
+    iframe[title*="folium"] {{
+        min-width: 280px !important;
+        width: 100% !important;
+        overflow: visible !important;
+    }}
+
+    /* ── FIX 6: Radio group text — no clip ── */
+    div[role="radiogroup"] label > div:last-child p,
+    div[role="radiogroup"] label > div:last-child span {{
+        white-space: nowrap !important;
+        overflow: visible !important;
+    }}
+
+    /* ── Tablet: 768px – 1024px ── */
+    @media (max-width: 1024px) {{
+        .sidebar {{
+            width: 200px !important;
+        }}
+        [data-testid="stAppViewContainer"] {{
+            margin-left: 200px !important;
+        }}
+        .header {{
+            left: 200px !important;
+            font-size: 20px !important;
+        }}
+        [data-testid="stAppViewContainer"] .main .block-container {{
+            padding-left: 16px !important;
+            padding-right: 16px !important;
+        }}
+    }}
+
+    /* ── Mobile: max 768px — sidebar icon only ── */
+    @media (max-width: 768px) {{
+        .sidebar {{
+            width: 60px !important;
+            padding-top: 80px !important;
+            overflow: hidden !important;
+        }}
+        .menu-item span:last-child {{
+            display: none !important;
+        }}
+        .menu-item {{
+            justify-content: center !important;
+            padding: 12px 6px !important;
+            margin: 4px 4px !important;
+        }}
+        .theme-toggle-link span:last-child {{
+            display: none !important;
+        }}
+        .theme-toggle-link {{
+            justify-content: center !important;
+            padding: 9px 6px !important;
+            left: 4px !important;
+            right: 4px !important;
+        }}
+        [data-testid="stAppViewContainer"] {{
+            margin-left: 60px !important;
+        }}
+        .header {{
+            left: 60px !important;
+            font-size: 16px !important;
+            gap: 8px !important;
+            padding-left: 12px !important;
+        }}
+        .header img {{
+            height: 36px !important;
+        }}
+        [data-testid="stAppViewContainer"] .main .block-container {{
+            padding-left: 10px !important;
+            padding-right: 10px !important;
+            padding-top: 90px !important;
+        }}
+
+        /* ── Metric cards: 2 per row — size fixed, only wrap ── */
+        [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {{
+            min-width: calc(50% - 14px) !important;
+            max-width: calc(50% - 14px) !important;
+            flex: 0 0 calc(50% - 14px) !important;
+        }}
+
+        /* ── Insight cards gap — no attached look ── */
+        [data-testid="stHorizontalBlock"]:not(:has([data-testid="stPlotlyChart"])):not(:has(.metric-card)) {{
+            gap: 14px !important;
+            flex-direction: column !important;
+        }}
+        [data-testid="stHorizontalBlock"]:not(:has([data-testid="stPlotlyChart"])):not(:has(.metric-card)) > [data-testid="stColumn"] {{
+            min-width: 100% !important;
+            max-width: 100% !important;
+            flex: 1 1 100% !important;
+            margin-bottom: 4px !important;
+        }}
+
+        /* ── Graph columns: full width stacked ── */
+        [data-testid="stHorizontalBlock"]:has([data-testid="stPlotlyChart"]) > [data-testid="stColumn"] {{
+            min-width: 100% !important;
+            max-width: 100% !important;
+            flex: 1 1 100% !important;
+        }}
+
+        /* ── Insights page columns: stack vertically ── */
+        [data-testid="stHorizontalBlock"]:not(:has([data-testid="stPlotlyChart"])):not(:has(.metric-card)) > [data-testid="stColumn"] {{
+            min-width: 100% !important;
+            max-width: 100% !important;
+            flex: 1 1 100% !important;
+        }}
+
+        /* ── Prediction & Visualization page: center inputs, button stays small ── */
+        [data-testid="stNumberInput"],
+        [data-testid="stTextInput"],
+        [data-testid="stSelectbox"] {{
+            max-width: 420px !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            display: block !important;
+        }}
+        /* Button — keep original size, just center it */
+        [data-testid="stButton"] {{
+            display: flex !important;
+            justify-content: center !important;
+        }}
+        [data-testid="stButton"] > button {{
+            width: auto !important;
+            min-width: 160px !important;
+            max-width: 220px !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }}
+
+        div[role="radiogroup"] {{
+            flex-wrap: wrap !important;
+        }}
+        div[role="radiogroup"] label {{
+            padding: 8px 12px !important;
+            min-width: 55px !important;
+        }}
+    }}
+
+    /* ── Small Mobile: max 480px — no sidebar, full width ── */
+    @media (max-width: 480px) {{
+        .sidebar {{
+            width: 0px !important;
+            border: none !important;
+            overflow: hidden !important;
+        }}
+        [data-testid="stAppViewContainer"] {{
+            margin-left: 0px !important;
+        }}
+        .header {{
+            left: 0px !important;
+            font-size: 14px !important;
+            padding-left: 10px !important;
+            gap: 6px !important;
+        }}
+        .header img {{
+            height: 28px !important;
+        }}
+        [data-testid="stAppViewContainer"] .main .block-container {{
+            padding-left: 8px !important;
+            padding-right: 8px !important;
+        }}
+        /* All columns full width */
+        [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {{
+            min-width: 100% !important;
+            max-width: 100% !important;
+            flex: 1 1 100% !important;
+        }}
+        .metric-card {{
+            height: auto !important;
+            min-height: 100px !important;
+        }}
     }}
 
     </style>

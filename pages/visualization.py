@@ -427,12 +427,3 @@ else:
     except ImportError:
         st.warning("⚠️ pydeck not installed. Run: `pip install pydeck`")
 
-# ─────────────────────────────────────────────────────────────
-# FOOTER
-# ─────────────────────────────────────────────────────────────
-st.markdown('<hr class="neon-divider">', unsafe_allow_html=True)
-st.markdown("""
-<div style="text-align:center; color:rgba(200,200,255,0.3); font-size:0.78rem; padding-bottom:1rem;">
-  🔮 Crime Spatial Intelligence Dashboard &nbsp;|&nbsp; NCRB Data &nbsp;|&nbsp; India 2015–2023
-</div>
-""", unsafe_allow_html=True)
